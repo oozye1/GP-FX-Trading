@@ -284,8 +284,6 @@ def evaluate_individual(individual, df_train: pd.DataFrame) -> Tuple[float]:
     
     try:
         func = toolbox.compile(expr=individual)
-        # Attach expression to Strategy
-        # this wasn't staticmethod
         GPExposureStrategy.expression = staticmethod(func)
 
         # backtesting.py expects traded instrument columns only.
@@ -477,12 +475,9 @@ def main():
     df_all = load_all_pairs(DATA_DIR)
     train_df, val_df, test_df = split_dataset(df_all)
     
-    # 2) Register evaluation with global TRAIN slice
+    # 2) Run evolutionary search (this is the long step)
     print("\n PHASE 2: Genetic Programming Evolution")
     print("-" * 40)
-    toolbox.register("evaluate", evaluate_individual, df_train=train_df)
-
-    # 3) Run evolutionary search (this is the long step)
     hof = run_evolution(train_df)
 
     # 4) Validation of hall‑of‑fame
