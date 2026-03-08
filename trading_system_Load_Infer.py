@@ -26,9 +26,10 @@ from deap import base, creator, gp, tools
 
 # Import the same constants and setup from your main file
 from gp_strategy_progress import (
-    PAIRS, ARG_NAMES, INITIAL_CASH, COMMISSION_PCT, 
+    PAIRS, ARG_NAMES, INITIAL_CASH, COMMISSION_PCT,
     POSITION_GRID, NO_TRADE_BAND, pset, toolbox,
-    round_grid, pct_to_units, load_all_pairs, split_dataset
+    round_grid, pct_to_units, load_all_pairs, split_dataset,
+    prepare_backtest_df
 )
 
 # Override the initial cash amount
