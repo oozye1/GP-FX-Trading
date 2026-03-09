@@ -45,12 +45,12 @@ TEST_START  = "2024-07-05 00:00:00"
 TEST_END    = "2025-07-05 23:55:00"
 
 # GP hyper-parameters
-POP_SIZE  = 7500
-N_GEN     = 15
+POP_SIZE  = 200
+N_GEN     = 10
 P_CX      = 0.90
 P_MUT     = 0.15
-MAX_DEPTH = 8
-MAX_LEN   = 60
+MAX_DEPTH = 6
+MAX_LEN   = 40
 ELITISM   = 10          # number of HoF individuals re-injected each generation
 PARSIMONY_COEFF = 0.001 # penalty per tree node added to fitness
 
