@@ -1,0 +1,17 @@
+============================================================
+EURUSD FILTERED SCALPER (pip drop + RSI + BB)
+============================================================
+Spread: 0.5pip | Min trades/day: 2.0
+Session: 07:00-17:00 UTC | Bars: 5min
+Loading EURUSD_Candlestick_5_M_BID_05.07.2022-05.07.2025.csv...
+Total bars: 411,552
+
+Total combos: 622,080 across 6 indicator settings
+
+--- RSI=5, BB=10 ---
+F:\GENETIC TRADING\Genetics_Trading_Part_1\eurusd_filtered_scalper.py:94: RuntimeWarning: overflow encountered in scalar divide
+  rs = avg_gain / avg_loss
+F:\GENETIC TRADING\Genetics_Trading_Part_1\eurusd_filtered_scalper.py:94: RuntimeWarning: overflow encountered in scalar divide
+  rs = avg_gain / avg_loss
+F:\GENETIC TRADING\Genetics_Trading_Part_1\eurusd_filtered_scalper.py:94: RuntimeWarning: overflow encountered in scalar divide
+  rs = avg_gain / avg_loss

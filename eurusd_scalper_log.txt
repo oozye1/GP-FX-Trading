@@ -1,0 +1,106 @@
+============================================================
+EURUSD PIP SCALPER
+============================================================
+Fixed TP/SL, buy dips sell rips, multiple trades/day
+Spread: 0.5 pip
+
+Loading EURUSD data...
+Total bars: 411552
+
+Grid: 3564 combos for EURUSD pip scalper
+  200/3564 | best=-9999.0 pips | valid=0 | ETA 537s
+  400/3564 | best=-9999.0 pips | valid=0 | ETA 541s
+  600/3564 | best=-472.8 pips | valid=2 | ETA 503s
+  800/3564 | best=-472.8 pips | valid=2 | ETA 472s
+  1000/3564 | best=-472.8 pips | valid=2 | ETA 443s
+  1200/3564 | best=-472.8 pips | valid=3 | ETA 411s
+  1400/3564 | best=-472.8 pips | valid=3 | ETA 375s
+  1600/3564 | best=-472.8 pips | valid=3 | ETA 341s
+  1800/3564 | best=-472.8 pips | valid=3 | ETA 306s
+  2000/3564 | best=-128.9 pips | valid=4 | ETA 273s
+  2200/3564 | best=-22.5 pips | valid=29 | ETA 240s
+  2400/3564 | best=-10.1 pips | valid=59 | ETA 206s
+  2600/3564 | best=-10.1 pips | valid=65 | ETA 172s
+  2800/3564 | best=-10.1 pips | valid=81 | ETA 137s
+  3000/3564 | best=-10.1 pips | valid=99 | ETA 101s
+  3200/3564 | best=-10.1 pips | valid=131 | ETA 66s
+  3400/3564 | best=33.8 pips | valid=189 | ETA 30s
+  Done 646.3s | Valid: 230 | Best: 33.8 pips
+
+============================================================
+BEST PARAMS (WF score: 33.8 pips avg/window)
+============================================================
+  drop_pips: 15
+  tp_pips: 8
+  sl_pips: 10
+  lookback: 6
+  max_hold: 36
+  cooldown: 3
+
+Per-window:
+  W1 (2023-01): PnL=-14p, Trades=127, T/day=1.4, WR=57%, PF=0.97
+  W2 (2023-04): PnL=39p, Trades=94, T/day=1.0, WR=61%, PF=1.10
+  W3 (2023-07): PnL=58p, Trades=75, T/day=0.8, WR=63%, PF=1.20
+  W4 (2023-10): PnL=90p, Trades=89, T/day=1.0, WR=64%, PF=1.27
+  W5 (2024-01): PnL=10p, Trades=72, T/day=0.8, WR=60%, PF=1.03
+  W6 (2024-04): PnL=63p, Trades=72, T/day=0.8, WR=64%, PF=1.23
+
+=== HOLDOUT (Jul 2024 - Jul 2025) ===
+  Total PnL:     -5.8 pips
+  Trades:        291
+  Trades/Day:    0.8
+  Win Rate:      58.1%
+  Avg Win:       7.5 pips
+  Avg Loss:      -10.4 pips
+  Profit Factor: 1.00
+  Avg Hold:      25 min
+  PnL/Trade:     -0.02 pips
+  Exits:         TP=168, SL=119, TIME=4
+
+=== TRAIN (Jul 2022 - Jul 2024) ===
+  Total PnL:     253.5 pips
+  Trades:        710
+  Trades/Day:    1.0
+  Win Rate:      60.3%
+  Avg Win:       7.4 pips
+  Avg Loss:      -10.4 pips
+  Profit Factor: 1.09
+  Avg Hold:      27 min
+  PnL/Trade:     0.36 pips
+  Exits:         TP=421, SL=277, TIME=12
+
+============================================================
+TOP 10 (sorted by holdout PnL)
+============================================================
+
+  #1: Holdout 146 pips | WF=-26p | Trades=276 (0.8/day) | WR=61% | PF=1.13 | Hold=23min
+    Drop=12p, TP=8p, SL=10p, LB=3bars, MaxHold=24bars, CD=3bars
+
+  #2: Holdout 137 pips | WF=-26p | Trades=275 (0.8/day) | WR=61% | PF=1.12 | Hold=24min
+    Drop=12p, TP=8p, SL=10p, LB=3bars, MaxHold=36bars, CD=3bars
+
+  #3: Holdout 113 pips | WF=-31p | Trades=273 (0.7/day) | WR=68% | PF=1.09 | Hold=35min
+    Drop=15p, TP=8p, SL=15p, LB=6bars, MaxHold=36bars, CD=3bars
+
+  #4: Holdout 78 pips | WF=-29p | Trades=249 (0.7/day) | WR=69% | PF=1.07 | Hold=29min
+    Drop=12p, TP=8p, SL=20p, LB=3bars, MaxHold=12bars, CD=3bars
+
+  #5: Holdout 24 pips | WF=-9p | Trades=265 (0.7/day) | WR=68% | PF=1.02 | Hold=37min
+    Drop=15p, TP=8p, SL=20p, LB=6bars, MaxHold=24bars, CD=3bars
+
+  #6: Holdout 21 pips | WF=-10p | Trades=261 (0.7/day) | WR=72% | PF=1.02 | Hold=42min
+    Drop=15p, TP=8p, SL=20p, LB=6bars, MaxHold=36bars, CD=3bars
+
+  #7: Holdout 11 pips | WF=-23p | Trades=262 (0.7/day) | WR=55% | PF=1.01 | Hold=32min
+    Drop=15p, TP=12p, SL=15p, LB=6bars, MaxHold=12bars, CD=3bars
+
+  #8: Holdout 10 pips | WF=-33p | Trades=280 (0.8/day) | WR=64% | PF=1.01 | Hold=25min
+    Drop=15p, TP=8p, SL=15p, LB=6bars, MaxHold=12bars, CD=3bars
+
+  #9: Holdout 7 pips | WF=18p | Trades=294 (0.8/day) | WR=57% | PF=1.01 | Hold=20min
+    Drop=15p, TP=8p, SL=10p, LB=6bars, MaxHold=12bars, CD=3bars
+
+  #10: Holdout 4 pips | WF=-34p | Trades=373 (1.0/day) | WR=57% | PF=1.00 | Hold=22min
+    Drop=10p, TP=8p, SL=10p, LB=3bars, MaxHold=12bars, CD=3bars
+
+Saved best_eurusd_scalper.dill

@@ -1,0 +1,65 @@
+============================================================
+EURUSD ML SCALPER — AI Pattern Recognition
+============================================================
+Model: Gradient Boosting Classifier
+TP=6p, SL=8p, MaxHold=24bars
+Spread: 0.5pip | Session: 07:00-17:00 UTC
+Loading EURUSD_Candlestick_5_M_BID_05.07.2022-05.07.2025.csv...
+Total bars: 411,552
+
+Building features (candle patterns, momentum, volatility)...
+  54 features built in 0.7s
+  Features: ['body_ratio_0', 'direction_0', 'upper_wick_0', 'lower_wick_0', 'range_pips_0', 'body_ratio_1', 'direction_1', 'upper_wick_1', 'lower_wick_1', 'range_pips_1']... etc
+
+Generating labels (looking forward to check if trades would win)...
+  Long win rate (raw): 8.5%
+  Short win rate (raw): 11.7%
+  Labels generated in 7.2s
+
+============================================================
+WALK-FORWARD TRAINING
+============================================================
+
+--- TP=4, SL=6 ---
+  conf=0.52: WF avg=203p, wins=4/4, avg T/day=5.1, pnls=['282', '318', '102', '111']
+  conf=0.55: WF avg=210p, wins=4/4, avg T/day=5.1, pnls=['292', '328', '102', '117']
+  conf=0.58: WF avg=208p, wins=4/4, avg T/day=5.0, pnls=['325', '287', '97', '123']
+  conf=0.6: WF avg=259p, wins=4/4, avg T/day=5.0, pnls=['398', '356', '120', '160']
+  conf=0.65: WF avg=274p, wins=4/4, avg T/day=4.8, pnls=['346', '338', '161', '253']
+
+--- TP=5, SL=7 ---
+  conf=0.52: WF avg=228p, wins=4/4, avg T/day=4.2, pnls=['339', '192', '140', '244']
+  conf=0.55: WF avg=234p, wins=4/4, avg T/day=4.2, pnls=['273', '238', '170', '253']
+  conf=0.58: WF avg=267p, wins=4/4, avg T/day=4.1, pnls=['349', '280', '205', '234']
+  conf=0.6: WF avg=260p, wins=4/4, avg T/day=4.1, pnls=['384', '312', '156', '188']
+  conf=0.65: WF avg=273p, wins=4/4, avg T/day=3.8, pnls=['437', '234', '196', '226']
+
+--- TP=6, SL=8 ---
+  conf=0.52: WF avg=198p, wins=4/4, avg T/day=3.7, pnls=['359', '172', '113', '149']
+  conf=0.55: WF avg=206p, wins=4/4, avg T/day=3.6, pnls=['339', '239', '117', '127']
+  conf=0.58: WF avg=234p, wins=4/4, avg T/day=3.5, pnls=['321', '301', '170', '145']
+  conf=0.6: WF avg=218p, wins=4/4, avg T/day=3.4, pnls=['291', '254', '129', '198']
+  conf=0.65: WF avg=255p, wins=4/4, avg T/day=3.0, pnls=['274', '307', '227', '212']
+
+--- TP=6, SL=10 ---
+  conf=0.52: WF avg=210p, wins=4/4, avg T/day=3.4, pnls=['264', '361', '124', '91']
+  conf=0.55: WF avg=231p, wins=4/4, avg T/day=3.4, pnls=['300', '298', '132', '193']
+  conf=0.58: WF avg=227p, wins=4/4, avg T/day=3.4, pnls=['317', '295', '173', '121']
+  conf=0.6: WF avg=243p, wins=4/4, avg T/day=3.4, pnls=['276', '389', '165', '143']
+  conf=0.65: WF avg=225p, wins=4/4, avg T/day=3.1, pnls=['233', '378', '192', '96']
+
+--- TP=8, SL=10 ---
+  conf=0.52: WF avg=108p, wins=4/4, avg T/day=2.7, pnls=['133', '198', '38', '65']
+  conf=0.55: WF avg=115p, wins=4/4, avg T/day=2.5, pnls=['52', '240', '50', '115']
+  conf=0.58: WF avg=166p, wins=3/4, avg T/day=2.4, pnls=['-34', '286', '118', '296']
+  conf=0.6: WF avg=170p, wins=3/4, avg T/day=2.2, pnls=['-54', '228', '237', '267']
+  conf=0.65: WF avg=152p, wins=4/4, avg T/day=1.8, pnls=['99', '173', '161', '176']
+
+--- TP=8, SL=12 ---
+  conf=0.52: WF avg=119p, wins=4/4, avg T/day=2.5, pnls=['93', '181', '151', '51']
+  conf=0.55: WF avg=122p, wins=3/4, avg T/day=2.4, pnls=['118', '221', '-24', '173']
+  conf=0.58: WF avg=163p, wins=4/4, avg T/day=2.4, pnls=['109', '208', '90', '244']
+  conf=0.6: WF avg=198p, wins=4/4, avg T/day=2.2, pnls=['106', '287', '156', '244']
+  conf=0.65: WF avg=166p, wins=4/4, avg T/day=1.8, pnls=['140', '146', '182', '195']
+
+--- TP=10, SL=12 ---

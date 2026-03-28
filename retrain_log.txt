@@ -1,0 +1,80 @@
+Loading recent MT5 data...
+Bars: 50000, Range: 2025-07-11 to 2026-03-17
+Building features...
+  39 features
+
+============================================================
+WALK-FORWARD TRAINING (recent data)
+============================================================
+Training bars: 36704
+Holdout bars: 13296
+Walk-forward windows: 3
+  W0: train 2025-07-11 to 2025-10-10, test 2025-10-10 to 2025-11-06
+  W1: train 2025-08-07 to 2025-11-06, test 2025-11-06 to 2025-12-03
+  W2: train 2025-09-03 to 2025-12-03, test 2025-12-03 to 2025-12-30
+
+--- TP=3, SL=3 ---
+  conf=0.5: WF avg=-1333p, wins=0/3, worst=-1514p, spread=406p, pnls=['-1378', '-1514', '-1108']
+  conf=0.52: WF avg=-1281p, wins=0/3, worst=-1467p, spread=316p, pnls=['-1224', '-1467', '-1152']
+  conf=0.55: WF avg=-1016p, wins=0/3, worst=-1168p, spread=316p, pnls=['-1026', '-1168', '-853']
+  conf=0.58: WF avg=-774p, wins=0/3, worst=-1010p, spread=402p, pnls=['-702', '-1010', '-609']
+  conf=0.6: WF avg=-587p, wins=0/3, worst=-760p, spread=374p, pnls=['-614', '-760', '-386']
+
+--- TP=4, SL=3 ---
+  conf=0.5: WF avg=-804p, wins=0/3, worst=-917p, spread=298p, pnls=['-875', '-917', '-620']
+  conf=0.52: WF avg=-654p, wins=0/3, worst=-756p, spread=206p, pnls=['-658', '-756', '-550']
+  conf=0.55: WF avg=-448p, wins=0/3, worst=-504p, spread=112p, pnls=['-448', '-504', '-392']
+  conf=0.58: WF avg=-322p, wins=0/3, worst=-357p, spread=74p, pnls=['-326', '-357', '-284']
+  conf=0.6: WF avg=-219p, wins=0/3, worst=-262p, spread=112p, pnls=['-245', '-262', '-150']
+
+--- TP=5, SL=3 ---
+  conf=0.5: WF avg=-456p, wins=0/3, worst=-540p, spread=212p, pnls=['-540', '-498', '-328']
+  conf=0.52: WF avg=-375p, wins=0/3, worst=-442p, spread=176p, pnls=['-442', '-416', '-266']
+  conf=0.55: WF avg=-271p, wins=0/3, worst=-312p, spread=96p, pnls=['-284', '-312', '-216']
+  conf=0.58: WF avg=-202p, wins=0/3, worst=-226p, spread=54p, pnls=['-210', '-226', '-172']
+  conf=0.6: WF avg=-167p, wins=0/3, worst=-180p, spread=29p, pnls=['-180', '-171', '-150']
+
+--- TP=3, SL=4 ---
+  conf=0.5: WF avg=-1462p, wins=0/3, worst=-1608p, spread=231p, pnls=['-1378', '-1608', '-1399']
+  conf=0.52: WF avg=-1466p, wins=0/3, worst=-1548p, spread=231p, pnls=['-1535', '-1548', '-1316']
+  conf=0.55: WF avg=-1356p, wins=0/3, worst=-1536p, spread=489p, pnls=['-1486', '-1536', '-1048']
+  conf=0.58: WF avg=-1284p, wins=0/3, worst=-1392p, spread=278p, pnls=['-1346', '-1392', '-1115']
+  conf=0.6: WF avg=-1071p, wins=0/3, worst=-1292p, spread=436p, pnls=['-1064', '-1292', '-856']
+
+--- TP=4, SL=4 ---
+  conf=0.5: WF avg=-1166p, wins=0/3, worst=-1349p, spread=458p, pnls=['-1258', '-1349', '-892']
+  conf=0.52: WF avg=-1059p, wins=0/3, worst=-1204p, spread=377p, pnls=['-1148', '-1204', '-826']
+  conf=0.55: WF avg=-801p, wins=0/3, worst=-1112p, spread=508p, pnls=['-688', '-1112', '-603']
+  conf=0.58: WF avg=-699p, wins=0/3, worst=-1020p, spread=482p, pnls=['-538', '-1020', '-539']
+  conf=0.6: WF avg=-593p, wins=0/3, worst=-735p, spread=219p, pnls=['-528', '-735', '-516']
+
+--- TP=5, SL=4 ---
+  conf=0.5: WF avg=-738p, wins=0/3, worst=-819p, spread=180p, pnls=['-756', '-819', '-639']
+  conf=0.52: WF avg=-630p, wins=0/3, worst=-698p, spread=112p, pnls=['-608', '-698', '-585']
+  conf=0.55: WF avg=-484p, wins=0/3, worst=-500p, spread=36p, pnls=['-490', '-500', '-464']
+  conf=0.58: WF avg=-381p, wins=0/3, worst=-459p, spread=162p, pnls=['-297', '-459', '-387']
+  conf=0.6: WF avg=-290p, wins=0/3, worst=-310p, spread=54p, pnls=['-302', '-310', '-256']
+
+--- TP=4, SL=5 ---
+  conf=0.5: WF avg=-1137p, wins=0/3, worst=-1245p, spread=182p, pnls=['-1104', '-1245', '-1063']
+  conf=0.52: WF avg=-1034p, wins=0/3, worst=-1190p, spread=394p, pnls=['-1116', '-1190', '-796']
+  conf=0.55: WF avg=-915p, wins=0/3, worst=-1144p, spread=468p, pnls=['-926', '-1144', '-676']
+  conf=0.58: WF avg=-854p, wins=0/3, worst=-1100p, spread=502p, pnls=['-864', '-1100', '-599']
+  conf=0.6: WF avg=-766p, wins=0/3, worst=-942p, spread=317p, pnls=['-730', '-942', '-625']
+
+--- TP=5, SL=5 ---
+  conf=0.5: WF avg=-948p, wins=0/3, worst=-1210p, spread=536p, pnls=['-958', '-1210', '-674']
+  conf=0.52: WF avg=-904p, wins=0/3, worst=-1138p, spread=476p, pnls=['-909', '-1138', '-663']
+  conf=0.55: WF avg=-767p, wins=0/3, worst=-1066p, spread=536p, pnls=['-704', '-1066', '-530']
+  conf=0.58: WF avg=-615p, wins=0/3, worst=-843p, spread=420p, pnls=['-579', '-843', '-423']
+  conf=0.6: WF avg=-498p, wins=0/3, worst=-570p, spread=206p, pnls=['-558', '-570', '-364']
+
+============================================================
+TOP 10 MOST CONSISTENT CONFIGS
+============================================================
+
+============================================================
+HOLDOUT TEST (Jan-Mar 2026) - COMPLETELY UNSEEN
+============================================================
+
+DONE

@@ -1,0 +1,15 @@
+[2026-03-09 12:40:55] ============================================================
+[2026-03-09 12:40:55] AUTO-ITERATE: Running GP training configurations
+[2026-03-09 12:40:55] ============================================================
+[2026-03-09 12:40:55] 
+============================================================
+[2026-03-09 12:40:55] ITERATION 1/5: v2_anti_overfit
+[2026-03-09 12:40:55] ============================================================
+C:\Users\oozye\AppData\Roaming\Python\Python314\site-packages\deap\gp.py:257: RuntimeWarning: Ephemeral rand function cannot be pickled because its generating function is a lambda function. Use functools.partial instead.
+  warnings.warn("Ephemeral {name} function cannot be "
+C:\Users\oozye\AppData\Roaming\Python\Python314\site-packages\deap\creator.py:185: RuntimeWarning: A class named 'FitnessMin' has already been created and it will be overwritten. Consider deleting previous creation of that class or rename it.
+  warnings.warn("A class named '{0}' has already been created and it "
+C:\Users\oozye\AppData\Roaming\Python\Python314\site-packages\deap\creator.py:185: RuntimeWarning: A class named 'Individual' has already been created and it will be overwritten. Consider deleting previous creation of that class or rename it.
+  warnings.warn("A class named '{0}' has already been created and it "
+[2026-03-09 12:41:09] Loading data...
+[2026-03-09 12:41:13] Starting evolution: pop=200, gen=15, depth=5, nodes=30, parsimony=0.01, deadband=20

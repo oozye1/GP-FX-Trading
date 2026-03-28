@@ -1,0 +1,40 @@
+[2026-03-16 22:49:04] Connected to MT5
+[2026-03-16 22:49:04]   Account: 1521202534
+[2026-03-16 22:49:04]   Server:  FTMO-Demo2
+[2026-03-16 22:49:04]   Balance: 9524.40 USD
+[2026-03-16 22:49:04]   Leverage: 1:100
+[2026-03-16 22:49:04]   Mode: Demo
+[2026-03-16 22:49:04] Symbol: EURUSD (suffix='')
+[2026-03-16 22:49:04]   Lot size: 1.0
+[2026-03-16 22:49:04]   Digits: 5, Point: 1e-05
+[2026-03-16 22:49:04]   Dry run: False
+[2026-03-16 22:49:05] Model loaded: best_eurusd_ml_v6.dill (v6_bb_context)
+[2026-03-16 22:49:05]   LightGBM + XGBoost ensemble
+[2026-03-16 22:49:05]   Features: 39
+[2026-03-16 22:49:05]   Config: TP=4 SL=3 conf=0.6
+[2026-03-16 22:49:05]   Trading: TP=4 SL=3 conf=0.6
+[2026-03-16 22:49:05]   Max hold: 24 bars (120 min)
+[2026-03-16 22:49:05] 
+Bot started. Trading 24hrs whenever market is open.
+[2026-03-16 22:49:05] Bars needed: 200 (BB context features)
+[2026-03-16 22:49:20] New bar: 2026-03-17 01:45:00+00:00 | Close=1.15000
+[2026-03-16 22:49:20]   Building features (200 bars)...
+[2026-03-16 22:49:20]   Features built: (200, 39)
+[2026-03-16 22:50:05] New bar: 2026-03-17 01:50:00+00:00 | Close=1.14999
+[2026-03-16 22:50:05]   Building features (200 bars)...
+[2026-03-16 22:50:05]   Features built: (200, 39)
+[2026-03-16 22:55:05] New bar: 2026-03-17 01:55:00+00:00 | Close=1.14990
+[2026-03-16 22:55:05]   Building features (200 bars)...
+[2026-03-16 22:55:05]   Features built: (200, 39)
+[2026-03-16 23:00:06] New bar: 2026-03-17 02:00:00+00:00 | Close=1.14984
+[2026-03-16 23:00:06]   Building features (200 bars)...
+[2026-03-16 23:00:06]   Features built: (200, 39)
+[2026-03-16 23:05:06] New bar: 2026-03-17 02:05:00+00:00 | Close=1.14985
+[2026-03-16 23:05:06]   Building features (200 bars)...
+[2026-03-16 23:05:06]   Features built: (200, 39)
+[2026-03-16 23:10:06] New bar: 2026-03-17 02:10:00+00:00 | Close=1.14973
+[2026-03-16 23:10:06]   Building features (200 bars)...
+[2026-03-16 23:10:06]   Features built: (200, 39)
+[2026-03-16 23:15:06] New bar: 2026-03-17 02:15:00+00:00 | Close=1.14963
+[2026-03-16 23:15:06]   Building features (200 bars)...
+[2026-03-16 23:15:06]   Features built: (200, 39)

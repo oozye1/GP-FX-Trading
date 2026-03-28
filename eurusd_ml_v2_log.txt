@@ -1,0 +1,138 @@
+============================================================
+EURUSD ML SCALPER v2 - Enhanced AI Pattern Recognition
+============================================================
+Model: LightGBM
+Spread: 0.5pip | Session: 07:00-17:00 UTC
+Loading EURUSD_Candlestick_5_M_BID_05.07.2022-05.07.2025.csv...
+Total bars: 411,552
+
+Building features (v2: candle patterns, multi-TF, patterns)...
+  141 features built in 26.5s
+  Valid rows: 411,457 / 411,552
+
+============================================================
+WALK-FORWARD TRAINING
+============================================================
+
+--- TP=4, SL=6 ---
+  conf=0.55: WF avg=194p, wins=4/4, avg T/day=5.1, pnls=['279', '414', '16', '67']
+  conf=0.58: WF avg=224p, wins=4/4, avg T/day=5.0, pnls=['286', '363', '114', '133']
+  conf=0.6: WF avg=241p, wins=4/4, avg T/day=5.0, pnls=['319', '332', '144', '169']
+  conf=0.63: WF avg=253p, wins=4/4, avg T/day=4.9, pnls=['408', '320', '90', '196']
+  conf=0.65: WF avg=298p, wins=4/4, avg T/day=4.8, pnls=['450', '411', '88', '241']
+  conf=0.68: WF avg=296p, wins=4/4, avg T/day=4.5, pnls=['357', '390', '178', '258']
+  conf=0.7: WF avg=315p, wins=4/4, avg T/day=4.2, pnls=['345', '396', '272', '248']
+
+--- TP=5, SL=7 ---
+  conf=0.55: WF avg=248p, wins=4/4, avg T/day=4.2, pnls=['377', '286', '185', '142']
+  conf=0.58: WF avg=232p, wins=4/4, avg T/day=4.1, pnls=['405', '233', '137', '152']
+  conf=0.6: WF avg=212p, wins=4/4, avg T/day=4.0, pnls=['320', '228', '121', '179']
+  conf=0.63: WF avg=236p, wins=4/4, avg T/day=3.9, pnls=['324', '356', '106', '158']
+  conf=0.65: WF avg=258p, wins=4/4, avg T/day=3.8, pnls=['308', '367', '220', '138']
+  conf=0.68: WF avg=246p, wins=4/4, avg T/day=3.4, pnls=['374', '304', '177', '129']
+  conf=0.7: WF avg=243p, wins=4/4, avg T/day=3.2, pnls=['396', '263', '209', '105']
+
+--- TP=5, SL=8 ---
+  conf=0.55: WF avg=193p, wins=4/4, avg T/day=4.0, pnls=['376', '191', '67', '136']
+  conf=0.58: WF avg=181p, wins=4/4, avg T/day=4.0, pnls=['389', '156', '31', '148']
+  conf=0.6: WF avg=195p, wins=4/4, avg T/day=4.0, pnls=['369', '204', '40', '166']
+  conf=0.63: WF avg=208p, wins=4/4, avg T/day=3.9, pnls=['311', '229', '117', '175']
+  conf=0.65: WF avg=213p, wins=4/4, avg T/day=3.8, pnls=['348', '181', '166', '159']
+  conf=0.68: WF avg=171p, wins=4/4, avg T/day=3.6, pnls=['268', '222', '107', '87']
+  conf=0.7: WF avg=219p, wins=4/4, avg T/day=3.4, pnls=['352', '187', '152', '185']
+
+--- TP=6, SL=8 ---
+  conf=0.55: WF avg=271p, wins=4/4, avg T/day=3.6, pnls=['465', '305', '120', '196']
+  conf=0.58: WF avg=319p, wins=4/4, avg T/day=3.5, pnls=['474', '325', '218', '260']
+  conf=0.6: WF avg=283p, wins=4/4, avg T/day=3.5, pnls=['435', '242', '254', '200']
+  conf=0.63: WF avg=278p, wins=4/4, avg T/day=3.3, pnls=['355', '283', '260', '212']
+  conf=0.65: WF avg=235p, wins=4/4, avg T/day=3.1, pnls=['251', '273', '263', '152']
+  conf=0.68: WF avg=249p, wins=4/4, avg T/day=2.8, pnls=['380', '267', '195', '156']
+  conf=0.7: WF avg=224p, wins=4/4, avg T/day=2.4, pnls=['327', '230', '154', '187']
+
+--- TP=6, SL=10 ---
+  conf=0.55: WF avg=228p, wins=4/4, avg T/day=3.4, pnls=['223', '381', '133', '175']
+  conf=0.58: WF avg=266p, wins=4/4, avg T/day=3.3, pnls=['279', '304', '232', '252']
+  conf=0.6: WF avg=222p, wins=4/4, avg T/day=3.3, pnls=['284', '304', '177', '121']
+  conf=0.63: WF avg=240p, wins=4/4, avg T/day=3.2, pnls=['243', '359', '220', '138']
+  conf=0.65: WF avg=209p, wins=4/4, avg T/day=3.1, pnls=['224', '293', '233', '85']
+  conf=0.68: WF avg=297p, wins=4/4, avg T/day=2.9, pnls=['381', '312', '312', '183']
+  conf=0.7: WF avg=241p, wins=4/4, avg T/day=2.7, pnls=['264', '210', '251', '239']
+
+============================================================
+HOLDOUT TEST (Jul 2024 - Jul 2025) - COMPLETELY UNSEEN
+============================================================
+  TP=6 SL=8 conf=0.58: holdout=1321p, T/day=3.0, WR=68%, PF=1.47, MaxDD=137p (WF avg=319p) [7s]
+  TP=4 SL=6 conf=0.7: holdout=1337p, T/day=3.6, WR=75%, PF=1.64, MaxDD=54p (WF avg=315p) [8s]
+  TP=4 SL=6 conf=0.65: holdout=1315p, T/day=4.0, WR=74%, PF=1.54, MaxDD=74p (WF avg=298p) [8s]
+  TP=6 SL=10 conf=0.68: holdout=1040p, T/day=2.4, WR=72%, PF=1.44, MaxDD=143p (WF avg=297p) [8s]
+  TP=4 SL=6 conf=0.68: holdout=1250p, T/day=3.8, WR=74%, PF=1.54, MaxDD=70p (WF avg=296p) [7s]
+  TP=6 SL=8 conf=0.6: holdout=1377p, T/day=3.0, WR=69%, PF=1.50, MaxDD=103p (WF avg=283p) [7s]
+  TP=6 SL=8 conf=0.63: holdout=1295p, T/day=2.7, WR=70%, PF=1.52, MaxDD=92p (WF avg=278p) [8s]
+  TP=6 SL=8 conf=0.55: holdout=1247p, T/day=3.1, WR=68%, PF=1.42, MaxDD=105p (WF avg=271p) [8s]
+
+============================================================
+BEST HOLDOUT RESULT
+============================================================
+  Config: TP=6 SL=8 conf=0.6
+  WF avg: 283 pips/quarter
+
+=== HOLDOUT TP=6 SL=8 ===
+  Total PnL:     1377.0 pips
+  Trades:        1088
+  Trades/Day:    3.0
+  Win Rate:      69.2%
+  Avg Win:       5.4 pips
+  Avg Loss:      -8.1 pips
+  Profit Factor: 1.50
+  Avg Hold:      27 min
+  PnL/Trade:     1.27 pips
+  Max Drawdown:  103 pips
+  Exits:         TP=743, SL=307, TIME=38
+
+Top 20 features (LONG model):
+  intraday_range_pips            378
+  dist_from_session_open         299
+  volatility_96                  278
+  momentum_96                    262
+  minute_of_day                  215
+  volatility_6                   195
+  vol_of_vol                     193
+  atr_24                         182
+  vol_ratio_24_48                178
+  volatility_48                  175
+  volatility_12                  166
+  mom_accel_24                   145
+  day_of_week                    140
+  macd_signal                    137
+  volatility_24                  132
+  atr_6                          125
+  atr_12                         125
+  1h_range_pips                  107
+  zscore_96                      106
+  zscore_48                      99
+
+Top 20 features (SHORT model):
+  intraday_range_pips            307
+  dist_from_session_open         278
+  volatility_96                  267
+  momentum_96                    238
+  rsi_14                         227
+  volatility_48                  182
+  vol_ratio_24_48                174
+  atr_24                         163
+  minute_of_day                  160
+  mom_accel_24                   153
+  vol_of_vol                     145
+  volatility_24                  135
+  atr_12                         135
+  range_pips_0                   135
+  macd_signal                    126
+  volatility_6                   122
+  momentum_48                    115
+  day_of_week                    112
+  macd                           99
+  momentum_24                    99
+
+Saved best_eurusd_ml_v2.dill
+Saved feature names

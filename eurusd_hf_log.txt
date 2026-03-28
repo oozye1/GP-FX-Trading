@@ -1,0 +1,149 @@
+============================================================
+EURUSD HIGH-FREQ SCALPER (5-min bars)
+============================================================
+Spread: 0.5 pip | Min trades/day: 2.0
+Session: 07:00-17:00 UTC | Bars: 5min
+Loading EURUSD_Candlestick_5_M_BID_05.07.2022-05.07.2025.csv...
+Total bars: 411,552
+
+Pre-slicing walk-forward windows...
+  2023-01-02 to 2023-04-01: 25,920 bars
+  2023-04-02 to 2023-07-01: 26,208 bars
+  2023-07-02 to 2023-10-01: 26,496 bars
+  2023-10-02 to 2024-01-01: 26,496 bars
+  2024-01-02 to 2024-04-01: 26,208 bars
+  2024-04-02 to 2024-07-01: 26,208 bars
+
+Grid: 26,460 parameter combos
+
+--- PASS 1: 2.0+ trades/day ---
+  1,000/26,460 | best=-9999.0p | valid=0 | ETA 1839s
+  2,000/26,460 | best=-9999.0p | valid=0 | ETA 1763s
+  3,000/26,460 | best=-9999.0p | valid=0 | ETA 1690s
+  4,000/26,460 | best=-313.1p | valid=3 | ETA 1628s
+  5,000/26,460 | best=-313.1p | valid=3 | ETA 1559s
+  6,000/26,460 | best=-313.1p | valid=3 | ETA 1498s
+  7,000/26,460 | best=-313.1p | valid=4 | ETA 1456s
+  8,000/26,460 | best=-171.9p | valid=14 | ETA 1410s
+  9,000/26,460 | best=-171.9p | valid=14 | ETA 1354s
+  10,000/26,460 | best=-171.9p | valid=14 | ETA 1292s
+  11,000/26,460 | best=-146.1p | valid=20 | ETA 1219s
+  12,000/26,460 | best=-146.1p | valid=21 | ETA 1140s
+  13,000/26,460 | best=-146.1p | valid=21 | ETA 1061s
+  14,000/26,460 | best=-146.1p | valid=21 | ETA 982s
+  15,000/26,460 | best=-146.1p | valid=27 | ETA 903s
+  16,000/26,460 | best=-146.1p | valid=27 | ETA 825s
+  17,000/26,460 | best=-146.1p | valid=27 | ETA 746s
+  18,000/26,460 | best=-146.1p | valid=27 | ETA 667s
+  19,000/26,460 | best=-146.1p | valid=30 | ETA 589s
+  20,000/26,460 | best=-146.1p | valid=30 | ETA 511s
+  21,000/26,460 | best=-146.1p | valid=30 | ETA 432s
+  22,000/26,460 | best=-146.1p | valid=30 | ETA 353s
+  23,000/26,460 | best=-146.1p | valid=30 | ETA 274s
+  24,000/26,460 | best=-146.1p | valid=30 | ETA 195s
+  25,000/26,460 | best=-146.1p | valid=30 | ETA 116s
+  26,000/26,460 | best=-146.1p | valid=31 | ETA 36s
+  Done 2099s | Valid: 31
+
+============================================================
+BEST PARAMS (WF score: -146.1 pips)
+============================================================
+  drop_pips: 4
+  tp_pips: 8
+  sl_pips: 12
+  lookback: 2
+  max_hold: 36
+  cooldown: 3
+
+Per-window:
+  W1 (2023-01): PnL=45p, T=238, T/day=2.6, WR=63%, PF=1.04
+  W2 (2023-04): PnL=15p, T=197, T/day=2.2, WR=62%, PF=1.02
+  W3 (2023-07): PnL=-45p, T=196, T/day=2.1, WR=60%, PF=0.95
+  W4 (2023-10): PnL=44p, T=189, T/day=2.1, WR=62%, PF=1.05
+  W5 (2024-01): PnL=-227p, T=181, T/day=2.0, WR=54%, PF=0.76
+  W6 (2024-04): PnL=116p, T=176, T/day=1.9, WR=65%, PF=1.17
+
+============================================================
+HOLDOUT (Jul 2024 - Jul 2025) - UNSEEN DATA
+============================================================
+
+=== HOLDOUT ===
+  Total PnL:     -700.4 pips
+  Trades:        646
+  Trades/Day:    1.8
+  Win Rate:      55.6%
+  Avg Win:       7.4 pips
+  Avg Loss:      -11.7 pips
+  Profit Factor: 0.79
+  Avg Hold:      48 min
+  PnL/Trade:     -1.08 pips
+  Exits:         TP=349, SL=259, TIME=38
+  Sharpe/Trade:  -0.112
+
+============================================================
+TOP 20 BY HOLDOUT PnL
+============================================================
+
+  #1: Holdout -20p | WF=-172p | T=752 (2.1/day) | WR=47% | PF=0.99 | Hold=46min
+    Drop=3p TP=10p SL=8p LB=2bars MaxHold=48bars CD=3bars
+
+  #2: Holdout -121p | WF=-223p | T=753 (2.1/day) | WR=47% | PF=0.96 | Hold=44min
+    Drop=3p TP=10p SL=8p LB=2bars MaxHold=36bars CD=3bars
+
+  #3: Holdout -195p | WF=-309p | T=774 (2.1/day) | WR=46% | PF=0.94 | Hold=41min
+    Drop=3p TP=10p SL=8p LB=2bars MaxHold=24bars CD=3bars
+
+  #4: Holdout -227p | WF=-234p | T=746 (2.0/day) | WR=55% | PF=0.93 | Hold=41min
+    Drop=3p TP=10p SL=15p LB=2bars MaxHold=12bars CD=3bars
+
+  #5: Holdout -285p | WF=-266p | T=795 (2.2/day) | WR=46% | PF=0.92 | Hold=38min
+    Drop=3p TP=10p SL=8p LB=2bars MaxHold=18bars CD=3bars
+
+  #6: Holdout -287p | WF=-385p | T=721 (2.0/day) | WR=50% | PF=0.91 | Hold=36min
+    Drop=3p TP=10p SL=10p LB=1bars MaxHold=12bars CD=3bars
+
+  #7: Holdout -327p | WF=-313p | T=821 (2.2/day) | WR=54% | PF=0.91 | Hold=41min
+    Drop=2p TP=10p SL=15p LB=1bars MaxHold=12bars CD=2bars
+
+  #8: Holdout -344p | WF=-271p | T=714 (2.0/day) | WR=50% | PF=0.90 | Hold=47min
+    Drop=3p TP=10p SL=10p LB=2bars MaxHold=24bars CD=3bars
+
+  #9: Holdout -374p | WF=-473p | T=768 (2.1/day) | WR=53% | PF=0.89 | Hold=42min
+    Drop=3p TP=10p SL=15p LB=3bars MaxHold=12bars CD=3bars
+
+  #10: Holdout -399p | WF=-390p | T=793 (2.2/day) | WR=45% | PF=0.89 | Hold=46min
+    Drop=2p TP=10p SL=8p LB=2bars MaxHold=36bars CD=3bars
+
+  #11: Holdout -427p | WF=-502p | T=705 (1.9/day) | WR=49% | PF=0.86 | Hold=34min
+    Drop=6p TP=8p SL=8p LB=4bars MaxHold=36bars CD=3bars
+
+  #12: Holdout -440p | WF=-535p | T=714 (2.0/day) | WR=49% | PF=0.85 | Hold=32min
+    Drop=6p TP=8p SL=8p LB=4bars MaxHold=24bars CD=3bars
+
+  #13: Holdout -450p | WF=-316p | T=643 (1.8/day) | WR=59% | PF=0.82 | Hold=26min
+    Drop=8p TP=6p SL=10p LB=4bars MaxHold=18bars CD=2bars
+
+  #14: Holdout -482p | WF=-519p | T=705 (1.9/day) | WR=49% | PF=0.84 | Hold=35min
+    Drop=6p TP=8p SL=8p LB=4bars MaxHold=48bars CD=3bars
+
+  #15: Holdout -501p | WF=-400p | T=755 (2.1/day) | WR=61% | PF=0.83 | Hold=30min
+    Drop=5p TP=6p SL=10p LB=2bars MaxHold=24bars CD=2bars
+
+  #16: Holdout -504p | WF=-262p | T=749 (2.0/day) | WR=56% | PF=0.84 | Hold=34min
+    Drop=4p TP=8p SL=12p LB=2bars MaxHold=12bars CD=3bars
+
+  #17: Holdout -533p | WF=-400p | T=768 (2.1/day) | WR=60% | PF=0.82 | Hold=28min
+    Drop=5p TP=6p SL=10p LB=2bars MaxHold=18bars CD=2bars
+
+  #18: Holdout -570p | WF=-335p | T=850 (2.3/day) | WR=45% | PF=0.85 | Hold=37min
+    Drop=4p TP=10p SL=8p LB=3bars MaxHold=18bars CD=2bars
+
+  #19: Holdout -596p | WF=-419p | T=713 (1.9/day) | WR=63% | PF=0.80 | Hold=33min
+    Drop=5p TP=6p SL=12p LB=2bars MaxHold=24bars CD=2bars
+
+  #20: Holdout -626p | WF=-151p | T=668 (1.8/day) | WR=56% | PF=0.81 | Hold=44min
+    Drop=4p TP=8p SL=12p LB=2bars MaxHold=24bars CD=3bars
+
+Saved best_eurusd_hf_scalper.dill
+  2.1 trades/day | -20 pips holdout | WR 47% | PF 0.99
+Saved 31 valid results

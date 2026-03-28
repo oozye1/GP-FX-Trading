@@ -1,0 +1,100 @@
+GP-FX SCALPING v2 — Expectancy + Profit Factor
+Pop=800, Gen=40, Depth=6, Nodes=40
+DeadBand=0.03, MinTrades=50, MaxHold=36 bars
+Inputs: 40 (16 OHLC + 24 MR)
+
+Loading data...
+Train: 157248 | Val: 53280 | Test: 105408
+
+Benchmark: 85.2ms/eval | ETA: 42 min
+
+Gen 01/40 | best=0.029348 | avg=880000.12 | 76.6s (ETA 6192s)
+Gen 02/40 | best=0.029348 | avg=766250.23 | 79.5s (ETA 4527s)
+Gen 03/40 | best=0.029348 | avg=652500.15 | 79.1s (ETA 3914s)
+Gen 04/40 | best=0.029248 | avg=506250.14 | 81.0s (ETA 3585s)
+Gen 05/40 | best=0.025348 | avg=445000.12 | 81.8s (ETA 3361s)
+Gen 06/40 | best=0.025348 | avg=405000.10 | 76.2s (ETA 3153s)
+Gen 07/40 | best=0.025056 | avg=408750.08 | 73.6s (ETA 2970s)
+Gen 08/40 | best=0.025056 | avg=416250.07 | 74.6s (ETA 2818s)
+Gen 09/40 | best=0.025056 | avg=408750.07 | 81.5s (ETA 2707s)
+Gen 10/40 | best=0.025056 | avg=392500.06 | 73.8s (ETA 2579s)
+Gen 11/40 | best=0.025056 | avg=376250.05 | 75.6s (ETA 2466s)
+Gen 12/40 | best=0.025056 | avg=355000.03 | 73.3s (ETA 2354s)
+Gen 13/40 | best=0.025056 | avg=381250.04 | 76.7s (ETA 2254s)
+Gen 14/40 | best=0.023350 | avg=351250.04 | 79.7s (ETA 2164s)
+Gen 15/40 | best=0.023350 | avg=397500.04 | 75.0s (ETA 2067s)
+Gen 16/40 | best=0.023350 | avg=393750.02 | 77.7s (ETA 1977s)
+Gen 17/40 | best=0.023350 | avg=396250.03 | 78.1s (ETA 1889s)
+Gen 18/40 | best=0.023350 | avg=388750.03 | 77.0s (ETA 1800s)
+Gen 19/40 | best=0.023350 | avg=341250.03 | 75.5s (ETA 1711s)
+Gen 20/40 | best=0.023350 | avg=381250.03 | 80.2s (ETA 1629s)
+Gen 21/40 | best=0.023350 | avg=363750.03 | 79.0s (ETA 1545s)
+Gen 22/40 | best=0.023350 | avg=351250.04 | 77.2s (ETA 1460s)
+Gen 23/40 | best=0.023350 | avg=347500.03 | 77.5s (ETA 1377s)
+Gen 24/40 | best=0.023350 | avg=343750.05 | 78.7s (ETA 1294s)
+Gen 25/40 | best=0.023350 | avg=356250.03 | 76.4s (ETA 1210s)
+Gen 26/40 | best=0.023350 | avg=358750.02 | 73.6s (ETA 1126s)
+Gen 27/40 | best=0.023350 | avg=358750.04 | 75.8s (ETA 1043s)
+Gen 28/40 | best=0.023350 | avg=358750.03 | 75.5s (ETA 961s)
+Gen 29/40 | best=0.023350 | avg=342500.03 | 79.0s (ETA 880s)
+Gen 30/40 | best=0.023350 | avg=362500.04 | 78.7s (ETA 800s)
+Gen 31/40 | best=0.023350 | avg=356250.03 | 78.7s (ETA 720s)
+Gen 32/40 | best=0.023350 | avg=346250.03 | 79.4s (ETA 640s)
+Gen 33/40 | best=0.023350 | avg=340000.03 | 77.4s (ETA 559s)
+Gen 34/40 | best=0.023350 | avg=362500.03 | 71.9s (ETA 478s)
+Gen 35/40 | best=0.023350 | avg=357500.03 | 71.5s (ETA 397s)
+Gen 36/40 | best=0.023350 | avg=337500.04 | 72.7s (ETA 317s)
+Gen 37/40 | best=0.023350 | avg=337500.03 | 71.6s (ETA 237s)
+Gen 38/40 | best=0.023350 | avg=358750.03 | 79.9s (ETA 158s)
+Gen 39/40 | best=0.023350 | avg=371250.03 | 80.7s (ETA 79s)
+Gen 40/40 | best=0.023350 | avg=356250.05 | 73.1s (ETA 0s)
+
+Validating top 15 candidates...
+  HoF #1: train_fit=0.023350, val_fit=0.027915, nodes=5
+  HoF #2: train_fit=0.024123, val_fit=0.023883, nodes=7
+  HoF #3: train_fit=0.024123, val_fit=0.023883, nodes=7
+  HoF #4: train_fit=0.024123, val_fit=0.023883, nodes=7
+  HoF #5: train_fit=0.024789, val_fit=0.025254, nodes=7
+  HoF #6: train_fit=0.024789, val_fit=0.025254, nodes=7
+  HoF #7: train_fit=0.024797, val_fit=0.024179, nodes=7
+  HoF #8: train_fit=0.024921, val_fit=0.025807, nodes=5
+  HoF #9: train_fit=0.025056, val_fit=0.024356, nodes=7
+  HoF #10: train_fit=0.025056, val_fit=0.024356, nodes=7
+  HoF #11: train_fit=0.025056, val_fit=0.024356, nodes=7
+  HoF #12: train_fit=0.025056, val_fit=0.024356, nodes=7
+  HoF #13: train_fit=0.025056, val_fit=0.024356, nodes=7
+  HoF #14: train_fit=0.025056, val_fit=0.024356, nodes=7
+  HoF #15: train_fit=0.025056, val_fit=0.024356, nodes=7
+
+Best on validation: HoF #2, fitness=0.023883
+
+============================================================
+
+=== TEST (out-of-sample) ===
+  Return:       -45.90%
+  Sharpe:       -1.301
+  Max DD:       -60.68%
+  Trades:       3450
+  Win Rate:     43.5%
+  Profit Factor:0.81
+  Expectancy:   -1.53 pips/trade
+  Avg Hold:     153 min
+  Avg Win:      15.4 pips
+  Avg Loss:     -14.6 pips
+  Tree Size:    7 nodes
+
+=== TRAIN (in-sample) ===
+  Return:       343.84%
+  Sharpe:       2.623
+  Max DD:       -13.72%
+  Trades:       5034
+  Win Rate:     43.8%
+  Profit Factor:1.54
+  Expectancy:   3.20 pips/trade
+  Avg Hold:     156 min
+  Avg Win:      21.0 pips
+  Avg Loss:     -10.6 pips
+  Tree Size:    7 nodes
+
+Saved best_scalper.dill
+Expression: xabove(mrev(min2(USDJPY_ZScore, EURUSD_ROC5), EURUSD_ROC5), GBPUSD_ROC5)

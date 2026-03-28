@@ -1,0 +1,20 @@
+============================================================
+EURUSD SNAP SCALPER (Z-score mean reversion)
+============================================================
+Spread: 0.5pip | Session: 07:00-17:00 UTC
+Logic: price stretches from mean -> snap back
+Adapts to volatility automatically (no fixed pip targets)
+Loading EURUSD_Candlestick_5_M_BID_05.07.2022-05.07.2025.csv...
+Total bars: 411,552
+
+Pre-slicing walk-forward windows...
+  2023-01-02 to 2023-04-01: 25,920 bars
+  2023-04-02 to 2023-07-01: 26,208 bars
+  2023-07-02 to 2023-10-01: 26,496 bars
+  2023-10-02 to 2024-01-01: 26,496 bars
+  2024-01-02 to 2024-04-01: 26,208 bars
+  2024-04-02 to 2024-07-01: 26,208 bars
+
+Grid: 24,480 parameter combos
+
+--- Searching: 2+ trades/day ---

@@ -1,0 +1,106 @@
+============================================================
+MEAN REVERSION v2 — Fast, All Pairs, All Day
+============================================================
+RSI(5) + Z-score(10) on all 4 pairs
+Walk-forward: 4/6 windows must be profitable
+
+Loading data...
+Total bars: 411543
+
+============================================================
+PORTFOLIO (all 4 pairs equal weight)
+============================================================
+
+Grid: 480 combos for portfolio
+  100/480 | best=-4.448 | valid=1 | ETA 247s
+  200/480 | best=-4.121 | valid=3 | ETA 188s
+  300/480 | best=-3.784 | valid=8 | ETA 124s
+  400/480 | best=-3.784 | valid=11 | ETA 57s
+  Done 341.9s | Valid: 13 | Best: -3.784
+
+Best portfolio params:
+  rsi_oversold: 35
+  rsi_overbought: 70
+  entry_z: 1.5
+  exit_z: 0.3
+  WF Score: -3.784
+
+Per-window:
+  W1 (2023-01): Ret=-15.1%, Sharpe=-4.10, Trades/day=44.9
+  W2 (2023-04): Ret=4.5%, Sharpe=1.45, Trades/day=44.2
+  W3 (2023-07): Ret=-8.0%, Sharpe=-2.27, Trades/day=46.3
+  W4 (2023-10): Ret=-0.2%, Sharpe=0.02, Trades/day=43.2
+  W5 (2024-01): Ret=2.7%, Sharpe=0.74, Trades/day=46.1
+  W6 (2024-04): Ret=1.7%, Sharpe=0.56, Trades/day=45.0
+
+=== HOLDOUT PORTFOLIO (Jul 2024 - Jul 2025) ===
+  Portfolio Return: -6.51%
+  Sharpe:           -0.335
+  Max DD:           -23.87%
+  Total Trades:     13216
+  Trades/Day:       36.1
+    EURUSD: Ret=-21.8%, Sharpe=-0.80, Trades=3318, WR=31%, AvgWin=9.4p, AvgLoss=-5.0p, Hold=159min
+    GBPUSD: Ret=2.6%, Sharpe=0.22, Trades=3194, WR=31%, AvgWin=11.4p, AvgLoss=-4.9p, Hold=165min
+    AUDUSD: Ret=15.2%, Sharpe=0.74, Trades=3395, WR=32%, AvgWin=13.4p, AvgLoss=-5.5p, Hold=155min
+    USDJPY: Ret=-24.6%, Sharpe=-0.65, Trades=3309, WR=31%, AvgWin=16.4p, AvgLoss=-8.3p, Hold=159min
+
+=== TRAIN PORTFOLIO (Jul 2022 - Jul 2024) ===
+  Portfolio Return: -29.71%
+  Sharpe:           -1.070
+  Max DD:           -35.67%
+  Total Trades:     28780
+  Trades/Day:       39.5
+    EURUSD: Ret=-44.0%, Sharpe=-1.46, Trades=7198, WR=31%, AvgWin=9.1p, AvgLoss=-5.1p, Hold=145min
+    GBPUSD: Ret=-29.5%, Sharpe=-0.66, Trades=7232, WR=31%, AvgWin=11.3p, AvgLoss=-5.7p, Hold=145min
+    AUDUSD: Ret=-11.3%, Sharpe=-0.14, Trades=7150, WR=32%, AvgWin=13.4p, AvgLoss=-6.4p, Hold=146min
+    USDJPY: Ret=-40.8%, Sharpe=-0.60, Trades=7200, WR=31%, AvgWin=15.7p, AvgLoss=-7.8p, Hold=145min
+
+============================================================
+PER-PAIR SEARCH
+============================================================
+
+Grid: 480 combos for EURUSD
+  100/480 | best=-999.000 | valid=0 | ETA 68s
+  200/480 | best=-999.000 | valid=0 | ETA 51s
+  300/480 | best=-999.000 | valid=0 | ETA 33s
+  400/480 | best=-999.000 | valid=0 | ETA 15s
+  Done 89.8s | Valid: 0 | Best: -999.000
+  EURUSD: No valid params found
+
+Grid: 480 combos for GBPUSD
+  100/480 | best=-1.145 | valid=1 | ETA 69s
+  200/480 | best=-1.145 | valid=1 | ETA 52s
+  300/480 | best=-1.145 | valid=1 | ETA 33s
+  400/480 | best=-1.145 | valid=1 | ETA 15s
+  Done 88.3s | Valid: 1 | Best: -1.145
+  GBPUSD: WF=-1.145, Holdout Ret=11.9%, Sharpe=0.55, Trades=3939, Trades/day=10.8, WR=32%, Hold=134min
+
+Grid: 480 combos for AUDUSD
+  100/480 | best=0.156 | valid=26 | ETA 68s
+  200/480 | best=0.156 | valid=45 | ETA 51s
+  300/480 | best=0.189 | valid=69 | ETA 33s
+  400/480 | best=0.251 | valid=91 | ETA 15s
+  Done 87.7s | Valid: 109 | Best: 0.251
+  AUDUSD: WF=0.251, Holdout Ret=27.8%, Sharpe=1.15, Trades=3675, Trades/day=10.0, WR=31%, Hold=143min
+
+Grid: 480 combos for USDJPY
+  100/480 | best=-3.365 | valid=7 | ETA 66s
+  200/480 | best=-3.365 | valid=16 | ETA 50s
+  300/480 | best=-3.356 | valid=26 | ETA 32s
+  400/480 | best=-3.311 | valid=34 | ETA 14s
+  Done 86.4s | Valid: 44 | Best: -3.311
+  USDJPY: WF=-3.311, Holdout Ret=-33.9%, Sharpe=-0.97, Trades=4209, Trades/day=11.5, WR=32%, Hold=125min
+
+============================================================
+TOP 10 RESULTS (sorted by holdout Sharpe)
+============================================================
+  #1 AUDUSD: Holdout Sharpe=1.15, Ret=27.8%, Trades=3675, Trades/day=10.0
+    RSI: 40/65, Entry Z: 1.5, Exit Z: 0.1
+  #2 GBPUSD: Holdout Sharpe=0.55, Ret=11.9%, Trades=3939, Trades/day=10.8
+    RSI: 30/55, Entry Z: 0.8, Exit Z: 0.5
+  #3 PORTFOLIO: Holdout Sharpe=-0.34, Ret=-6.5%, Trades=13216, Trades/day=36.1
+    RSI: 35/70, Entry Z: 1.5, Exit Z: 0.3
+  #4 USDJPY: Holdout Sharpe=-0.97, Ret=-33.9%, Trades=4209, Trades/day=11.5
+    RSI: 40/65, Entry Z: 1.0, Exit Z: 0.3
+
+Saved best_mean_reversion_params.dill (AUDUSD)

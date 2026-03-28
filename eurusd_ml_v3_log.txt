@@ -1,0 +1,177 @@
+============================================================
+EURUSD ML SCALPER v3 - Ensemble (LGB + XGB)
+============================================================
+Spread: 0.5pip | Session: 07:00-17:00 UTC
+Walk-forward: 5 windows, min 4 wins
+Loading EURUSD_Candlestick_5_M_BID_05.07.2022-05.07.2025.csv...
+Total bars: 411,552
+
+Building features (v3: +skew/kurt, range ratios, VWAP, pivots)...
+  156 features built in 27.0s
+  Valid rows: 411,457 / 411,552
+
+============================================================
+WALK-FORWARD TRAINING (ENSEMBLE)
+============================================================
+
+--- TP=3, SL=5 ---
+  conf=0.55: WF avg=212p, wins=5/5, avg T/day=6.1, worst=47p, pnls=['354', '180', '314', '47', '162']
+  conf=0.58: WF avg=232p, wins=5/5, avg T/day=6.1, worst=66p, pnls=['405', '217', '336', '66', '136']
+  conf=0.6: WF avg=234p, wins=5/5, avg T/day=6.0, worst=66p, pnls=['408', '202', '331', '66', '161']
+  conf=0.63: WF avg=247p, wins=5/5, avg T/day=6.0, worst=96p, pnls=['425', '174', '296', '96', '241']
+  conf=0.65: WF avg=250p, wins=5/5, avg T/day=5.9, worst=146p, pnls=['393', '178', '321', '146', '212']
+  conf=0.68: WF avg=267p, wins=5/5, avg T/day=5.7, worst=156p, pnls=['480', '186', '318', '156', '195']
+  conf=0.7: WF avg=284p, wins=5/5, avg T/day=5.5, worst=192p, pnls=['431', '210', '344', '192', '242']
+
+--- TP=4, SL=6 ---
+  conf=0.55: WF avg=210p, wins=5/5, avg T/day=5.1, worst=100p, pnls=['251', '275', '310', '115', '100']
+  conf=0.58: WF avg=228p, wins=5/5, avg T/day=5.1, worst=111p, pnls=['254', '268', '366', '111', '141']
+  conf=0.6: WF avg=263p, wins=5/5, avg T/day=5.1, worst=163p, pnls=['307', '308', '358', '163', '182']
+  conf=0.63: WF avg=287p, wins=5/5, avg T/day=5.0, worst=176p, pnls=['303', '340', '322', '176', '294']
+  conf=0.65: WF avg=281p, wins=5/5, avg T/day=4.9, worst=157p, pnls=['318', '325', '351', '157', '254']
+  conf=0.68: WF avg=286p, wins=5/5, avg T/day=4.6, worst=140p, pnls=['302', '382', '412', '140', '196']
+  conf=0.7: WF avg=287p, wins=5/5, avg T/day=4.5, worst=219p, pnls=['274', '367', '344', '231', '219']
+
+--- TP=4, SL=7 ---
+  conf=0.55: WF avg=184p, wins=5/5, avg T/day=4.9, worst=83p, pnls=['175', '166', '327', '167', '83']
+  conf=0.58: WF avg=185p, wins=5/5, avg T/day=4.9, worst=86p, pnls=['183', '162', '324', '170', '86']
+  conf=0.6: WF avg=177p, wins=5/5, avg T/day=4.8, worst=82p, pnls=['241', '152', '246', '164', '82']
+  conf=0.63: WF avg=235p, wins=5/5, avg T/day=4.8, worst=141p, pnls=['322', '292', '249', '172', '141']
+  conf=0.65: WF avg=259p, wins=5/5, avg T/day=4.8, worst=162p, pnls=['332', '314', '276', '210', '162']
+  conf=0.68: WF avg=244p, wins=5/5, avg T/day=4.7, worst=102p, pnls=['341', '319', '255', '205', '102']
+  conf=0.7: WF avg=281p, wins=5/5, avg T/day=4.6, worst=152p, pnls=['274', '394', '381', '205', '152']
+
+--- TP=5, SL=7 ---
+  conf=0.55: WF avg=222p, wins=5/5, avg T/day=4.3, worst=58p, pnls=['225', '291', '218', '58', '320']
+  conf=0.58: WF avg=232p, wins=5/5, avg T/day=4.2, worst=55p, pnls=['266', '330', '226', '55', '284']
+  conf=0.6: WF avg=230p, wins=5/5, avg T/day=4.2, worst=31p, pnls=['296', '383', '189', '31', '251']
+  conf=0.63: WF avg=271p, wins=5/5, avg T/day=4.1, worst=114p, pnls=['271', '478', '288', '114', '205']
+  conf=0.65: WF avg=255p, wins=5/5, avg T/day=4.0, worst=144p, pnls=['212', '428', '279', '144', '212']
+  conf=0.68: WF avg=224p, wins=5/5, avg T/day=3.7, worst=128p, pnls=['156', '346', '252', '128', '238']
+  conf=0.7: WF avg=223p, wins=5/5, avg T/day=3.5, worst=39p, pnls=['287', '298', '249', '39', '241']
+
+--- TP=5, SL=8 ---
+  conf=0.55: WF avg=168p, wins=5/5, avg T/day=4.1, worst=53p, pnls=['255', '177', '207', '53', '150']
+  conf=0.58: WF avg=180p, wins=5/5, avg T/day=4.1, worst=58p, pnls=['312', '190', '206', '58', '133']
+  conf=0.6: WF avg=194p, wins=5/5, avg T/day=4.1, worst=48p, pnls=['299', '242', '244', '48', '135']
+  conf=0.63: WF avg=226p, wins=5/5, avg T/day=4.0, worst=12p, pnls=['344', '323', '278', '12', '173']
+  conf=0.65: WF avg=237p, wins=5/5, avg T/day=3.9, worst=37p, pnls=['305', '344', '272', '37', '230']
+  conf=0.68: WF avg=216p, wins=5/5, avg T/day=3.8, worst=145p, pnls=['178', '329', '272', '156', '145']
+  conf=0.7: WF avg=149p, wins=5/5, avg T/day=3.6, worst=33p, pnls=['192', '165', '228', '128', '33']
+
+--- TP=6, SL=8 ---
+  conf=0.55: WF avg=217p, wins=5/5, avg T/day=3.8, worst=80p, pnls=['245', '313', '207', '80', '239']
+  conf=0.58: WF avg=229p, wins=5/5, avg T/day=3.7, worst=131p, pnls=['214', '351', '278', '131', '172']
+  conf=0.6: WF avg=262p, wins=5/5, avg T/day=3.6, worst=88p, pnls=['273', '378', '342', '88', '230']
+  conf=0.63: WF avg=201p, wins=5/5, avg T/day=3.5, worst=86p, pnls=['221', '287', '310', '102', '86']
+  conf=0.65: WF avg=192p, wins=5/5, avg T/day=3.3, worst=89p, pnls=['257', '289', '203', '123', '89']
+  conf=0.68: WF avg=183p, wins=5/5, avg T/day=3.1, worst=96p, pnls=['131', '216', '285', '187', '96']
+  conf=0.7: WF avg=214p, wins=5/5, avg T/day=2.9, worst=110p, pnls=['252', '296', '248', '110', '163']
+
+--- TP=6, SL=10 ---
+  conf=0.55: WF avg=145p, wins=4/5, avg T/day=3.5, worst=-1p, pnls=['96', '232', '242', '-1', '158']
+  conf=0.58: WF avg=144p, wins=5/5, avg T/day=3.5, worst=35p, pnls=['114', '168', '210', '35', '193']
+  conf=0.6: WF avg=143p, wins=5/5, avg T/day=3.4, worst=49p, pnls=['105', '217', '157', '49', '186']
+  conf=0.63: WF avg=132p, wins=4/5, avg T/day=3.4, worst=-20p, pnls=['114', '200', '223', '-20', '144']
+  conf=0.65: WF avg=145p, wins=5/5, avg T/day=3.3, worst=40p, pnls=['137', '235', '179', '40', '134']
+  conf=0.68: WF avg=176p, wins=5/5, avg T/day=3.1, worst=89p, pnls=['110', '312', '270', '97', '89']
+  conf=0.7: WF avg=187p, wins=5/5, avg T/day=3.0, worst=50p, pnls=['50', '280', '234', '185', '187']
+
+--- TP=7, SL=9 ---
+  conf=0.55: WF avg=88p, wins=4/5, avg T/day=3.2, worst=-47p, pnls=['-47', '118', '122', '48', '200']
+  conf=0.58: WF avg=117p, wins=5/5, avg T/day=3.1, worst=18p, pnls=['18', '101', '194', '64', '210']
+  conf=0.6: WF avg=114p, wins=5/5, avg T/day=3.0, worst=67p, pnls=['67', '88', '190', '72', '153']
+  conf=0.63: WF avg=118p, wins=5/5, avg T/day=2.9, worst=24p, pnls=['24', '132', '160', '106', '168']
+  conf=0.65: WF avg=131p, wins=4/5, avg T/day=2.8, worst=-73p, pnls=['-73', '193', '280', '172', '83']
+  conf=0.68: WF avg=132p, wins=5/5, avg T/day=2.4, worst=16p, pnls=['16', '191', '179', '85', '187']
+  conf=0.7: WF avg=106p, wins=4/5, avg T/day=2.2, worst=-42p, pnls=['-42', '142', '166', '72', '191']
+
+============================================================
+HOLDOUT TEST (Jul 2024 - Jul 2025) - COMPLETELY UNSEEN
+============================================================
+
+Testing top 10 configs on holdout...
+  TP=4 SL=6 conf=0.7: holdout=1186p, T/day=3.6, WR=74%, PF=1.53, MaxDD=49p (WF score=253, worst=219p) [37s]
+  TP=3 SL=5 conf=0.7: holdout=842p, T/day=4.5, WR=75%, PF=1.37, MaxDD=83p (WF score=238, worst=192p) [43s]
+  TP=4 SL=6 conf=0.63: holdout=1053p, T/day=4.1, WR=72%, PF=1.39, MaxDD=122p (WF score=232, worst=176p) [40s]
+  TP=4 SL=6 conf=0.65: holdout=1157p, T/day=4.0, WR=73%, PF=1.45, MaxDD=73p (WF score=219, worst=157p) [40s]
+  TP=4 SL=7 conf=0.7: holdout=1247p, T/day=3.7, WR=76%, PF=1.54, MaxDD=85p (WF score=217, worst=152p) [37s]
+  TP=4 SL=6 conf=0.6: holdout=1095p, T/day=4.2, WR=72%, PF=1.40, MaxDD=86p (WF score=213, worst=163p) [37s]
+  TP=4 SL=6 conf=0.68: holdout=1148p, T/day=3.8, WR=73%, PF=1.48, MaxDD=54p (WF score=213, worst=140p) [37s]
+  TP=3 SL=5 conf=0.68: holdout=779p, T/day=4.6, WR=74%, PF=1.33, MaxDD=114p (WF score=212, worst=156p) [40s]
+  TP=4 SL=7 conf=0.65: holdout=1114p, T/day=4.0, WR=75%, PF=1.42, MaxDD=69p (WF score=210, worst=162p) [40s]
+  TP=5 SL=7 conf=0.65: holdout=1234p, T/day=3.3, WR=71%, PF=1.48, MaxDD=69p (WF score=200, worst=144p) [38s]
+
+============================================================
+BEST HOLDOUT RESULT
+============================================================
+  Config: TP=4 SL=7 conf=0.7
+  WF score: 217 (avg=281p, worst=152p)
+
+=== HOLDOUT TP=4 SL=7 ===
+  Total PnL:     1247.4 pips
+  Trades:        1338
+  Trades/Day:    3.7
+  Win Rate:      76.2%
+  Avg Win:       3.5 pips
+  Avg Loss:      -7.3 pips
+  Profit Factor: 1.54
+  Avg Hold:      18 min
+  PnL/Trade:     0.93 pips
+  Max Drawdown:  85 pips
+  Exits:         TP=1017, SL=302, TIME=19
+
+Top 20 features (LGB LONG):
+  intraday_range_pips            798
+  dist_from_session_open         660
+  ret_skew_48                    626
+  volatility_96                  606
+  momentum_96                    555
+  ret_kurt_48                    485
+  vol_of_vol                     470
+  volatility_12                  434
+  vol_ratio_24_48                428
+  atr_24                         410
+  ret_kurt_24                    409
+  minute_of_day                  396
+  volatility_48                  394
+  ret_skew_24                    364
+  ret_kurt_12                    357
+  volatility_24                  341
+  volatility_6                   336
+  atr_12                         304
+  pos_in_range_96                302
+  mom_accel_24                   296
+
+Top 20 features (XGB LONG):
+  rsi_21                         0.2013
+  1h_range_pips                  0.1354
+  vol_ratio_24_48                0.0930
+  ret_kurt_12                    0.0915
+  ret_kurt_24                    0.0597
+  vol_of_vol                     0.0240
+  volatility_12                  0.0173
+  volatility_96                  0.0173
+  ret_kurt_48                    0.0139
+  vol_ratio_6_48                 0.0110
+  volatility_24                  0.0097
+  intraday_range_pips            0.0055
+  volatility_6                   0.0043
+  15m_range_pips                 0.0041
+  atr_12                         0.0035
+  range_pips_0                   0.0034
+  atr_6                          0.0033
+  hour_cos                       0.0033
+  dist_from_session_open         0.0033
+  hour                           0.0031
+
+Saved best_eurusd_ml_v3.dill
+
+--- 2nd best holdout ---
+  TP=5 SL=7 conf=0.65: 1234p, T/day=3.3, WR=71%, PF=1.48
+--- 3rd best holdout ---
+  TP=4 SL=6 conf=0.7: 1186p, T/day=3.6, WR=74%, PF=1.53
+
+============================================================
+DONE
+============================================================

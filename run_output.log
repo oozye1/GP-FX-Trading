@@ -1,0 +1,18 @@
+<string>:23: SyntaxWarning: "\!" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\!"? A raw string is also an option.
+C:\Users\oozye\AppData\Roaming\Python\Python314\site-packages\deap\gp.py:257: RuntimeWarning: Ephemeral rand function cannot be pickled because its generating function is a lambda function. Use functools.partial instead.
+  warnings.warn("Ephemeral {name} function cannot be "
+Loading data...
+Starting evolution...
+Gen 01/3 | min 1.0860 | avg 940000.2025 | evals 96 | 109s
+Gen 02/3 | min 0.9453 | avg 840000.4465 | evals 138 | 112s
+Gen 03/3 | min 0.9269 | avg 760000.4082 | evals 184 | 117s
+Done\! HoF size: 10
+Best fitness: 0.9269
+
+=== TEST ===
+  Total Return [%]: -16.40161547493148
+  Sharpe Ratio: -0.3120502329207619
+  Sortino Ratio: -0.43098969941167964
+  Max Drawdown [%]: 18.84980622702837
+  Total Trades: 160
+  Win Rate [%]: 46.540880503144656

@@ -1,0 +1,252 @@
+[2026-03-17 08:34:05] Connected to MT5
+[2026-03-17 08:34:05]   Account: 1521202534
+[2026-03-17 08:34:05]   Server:  FTMO-Demo2
+[2026-03-17 08:34:05]   Balance: 9524.40 USD
+[2026-03-17 08:34:05]   Mode: Demo
+[2026-03-17 08:34:05] Symbol: EURUSD
+[2026-03-17 08:34:05]   Lot size: 1.0
+[2026-03-17 08:34:05]   Dry run: False
+[2026-03-17 08:34:07] Model: best_eurusd_ml_v6.dill (v6_bb_context)
+[2026-03-17 08:34:07]   Config: TP=4 SL=3 conf=0.6
+[2026-03-17 08:34:07]   Max hold: 24 bars
+[2026-03-17 08:34:07] 
+[2026-03-17 08:34:07] v7 MULTI-TIMEFRAME: 5min setup + 1min entry confirmation
+[2026-03-17 08:34:07]   5min: BB context model identifies BUY/SELL zones
+[2026-03-17 08:34:07]   1min: Confirms entry with momentum/wick/engulfing patterns
+[2026-03-17 08:34:07]   Polling every 10s for 1min confirmation
+[2026-03-17 08:35:18] Connected to MT5
+[2026-03-17 08:35:18]   Account: 1521202534
+[2026-03-17 08:35:18]   Server:  FTMO-Demo2
+[2026-03-17 08:35:18]   Balance: 9524.40 USD
+[2026-03-17 08:35:18]   Mode: Demo
+[2026-03-17 08:35:18] Symbol: EURUSD
+[2026-03-17 08:35:18]   Lot size: 1.0
+[2026-03-17 08:35:18]   Dry run: False
+[2026-03-17 08:35:19] Model: best_eurusd_ml_v6.dill (v6_bb_context)
+[2026-03-17 08:35:19]   Config: TP=4 SL=3 conf=0.6
+[2026-03-17 08:35:19]   Max hold: 24 bars
+[2026-03-17 08:35:19] 
+[2026-03-17 08:35:19] v7 MULTI-TIMEFRAME: 5min setup + 1min entry confirmation
+[2026-03-17 08:35:19]   5min: BB context model identifies BUY/SELL zones
+[2026-03-17 08:35:19]   1min: Confirms entry with momentum/wick/engulfing patterns
+[2026-03-17 08:35:19]   Polling every 10s for 1min confirmation
+ngulfing patterns
+[2026-03-17 08:35:19]   Polling every 10s for 1min confirmation
+[2026-03-17 22:35:29] Connected to MT5
+[2026-03-17 22:35:29]   Account: 1521202534
+[2026-03-17 22:35:29]   Server:  FTMO-Demo2
+[2026-03-17 22:35:29]   Balance: 9440.25 USD
+[2026-03-17 22:35:29]   Mode: Demo
+[2026-03-17 22:35:29] Symbol: EURUSD
+[2026-03-17 22:35:29]   Lot size: 0.1
+[2026-03-17 22:35:29]   Dry run: False
+[2026-03-17 22:35:36] Model: best_eurusd_ml_v6.dill (v6_bb_context)
+[2026-03-17 22:35:36]   Config: TP=4 SL=3 conf=0.6
+[2026-03-17 22:35:36]   Max hold: 24 bars
+[2026-03-17 22:35:36] 
+[2026-03-17 22:35:36] v7 MULTI-TIMEFRAME: 5min setup + 1min entry confirmation
+[2026-03-17 22:35:36]   5min: BB context model identifies BUY/SELL zones
+[2026-03-17 22:35:36]   1min: Confirms entry with momentum/wick/engulfing patterns
+[2026-03-17 22:35:36]   Polling every 10s for 1min confirmation
+[2026-03-18 07:49:44] Connected to MT5
+[2026-03-18 07:49:44]   Account: 1521202534
+[2026-03-18 07:49:44]   Server:  FTMO-Demo2
+[2026-03-18 07:49:44]   Balance: 9440.25 USD
+[2026-03-18 07:49:44]   Mode: Demo
+[2026-03-18 07:49:44] Symbol: EURUSD
+[2026-03-18 07:49:44]   Lot size: 0.1
+[2026-03-18 07:49:44]   Dry run: False
+[2026-03-18 07:49:46] Model: best_eurusd_ml_v6.dill (v6_bb_context)
+[2026-03-18 07:49:46]   Config: TP=4 SL=3 conf=0.6
+[2026-03-18 07:49:46]   Max hold: 24 bars
+[2026-03-18 07:49:46] 
+[2026-03-18 07:49:46] v7 MULTI-TIMEFRAME: 5min setup + 1min entry confirmation
+[2026-03-18 07:49:46]   5min: BB context model identifies BUY/SELL zones
+[2026-03-18 07:49:46]   1min: Confirms entry with momentum/wick/engulfing patterns
+[2026-03-18 07:49:46]   Polling every 10s for 1min confirmation
+[2026-03-18 07:49:46] 5MIN [2026-03-18 10:45:00+00:00] HOLD | long=0.042 short=0.042 (need>0.6) | price=1.15268
+[2026-03-18 07:50:06] 5MIN [2026-03-18 10:50:00+00:00] HOLD | long=0.063 short=0.019 (need>0.6) | price=1.15265
+[2026-03-18 07:55:06] 5MIN [2026-03-18 10:55:00+00:00] HOLD | long=0.047 short=0.025 (need>0.6) | price=1.15278
+[2026-03-18 08:00:06] 5MIN [2026-03-18 11:00:00+00:00] HOLD | long=0.052 short=0.034 (need>0.6) | price=1.15267
+[2026-03-18 08:05:06] 5MIN [2026-03-18 11:05:00+00:00] HOLD | long=0.040 short=0.024 (need>0.6) | price=1.15293
+[2026-03-18 08:05:40] Connected to MT5
+[2026-03-18 08:05:40]   Account: 1521202534
+[2026-03-18 08:05:40]   Server:  FTMO-Demo2
+[2026-03-18 08:05:40]   Balance: 9440.25 USD
+[2026-03-18 08:05:40]   Mode: Demo
+[2026-03-18 08:05:40] Symbol: XAUUSD
+[2026-03-18 08:05:40]   Lot size: 0.1
+[2026-03-18 08:05:40]   Dry run: False
+[2026-03-18 08:05:41] Model: best_eurusd_ml_v6.dill (v6_bb_context)
+[2026-03-18 08:05:41]   Config: TP=4 SL=3 conf=0.6
+[2026-03-18 08:05:41]   Max hold: 24 bars
+[2026-03-18 08:05:41] 
+[2026-03-18 08:05:41] v7 MULTI-TIMEFRAME: 5min setup + 1min entry confirmation
+[2026-03-18 08:05:41]   5min: BB context model identifies BUY/SELL zones
+[2026-03-18 08:05:41]   1min: Confirms entry with momentum/wick/engulfing patterns
+[2026-03-18 08:05:41]   Polling every 10s for 1min confirmation
+[2026-03-18 08:05:41] 5MIN [2026-03-18 11:05:00+00:00] HOLD | long=0.031 short=0.050 (need>0.6) | price=4994.43000
+[2026-03-18 08:07:16] Connected to MT5
+[2026-03-18 08:07:16]   Account: 1521202534
+[2026-03-18 08:07:16]   Server:  FTMO-Demo2
+[2026-03-18 08:07:16]   Balance: 9440.25 USD
+[2026-03-18 08:07:16]   Mode: Demo
+[2026-03-18 08:07:16] Symbol: XAUUSD
+[2026-03-18 08:07:16]   Lot size: 0.1
+[2026-03-18 08:07:16]   Dry run: False
+[2026-03-18 08:07:18] Model: best_eurusd_ml_v6.dill (v6_bb_context)
+[2026-03-18 08:07:18]   Config: TP=25 SL=15 conf=0.6
+[2026-03-18 08:07:18]   Max hold: 24 bars
+[2026-03-18 08:07:18] 
+[2026-03-18 08:07:18] v7 MULTI-TIMEFRAME: 5min setup + 1min entry confirmation
+[2026-03-18 08:07:18]   5min: BB context model identifies BUY/SELL zones
+[2026-03-18 08:07:18]   1min: Confirms entry with momentum/wick/engulfing patterns
+[2026-03-18 08:07:18]   Polling every 10s for 1min confirmation
+[2026-03-18 08:07:18] 5MIN [2026-03-18 11:05:00+00:00] HOLD | long=0.027 short=0.051 (need>0.6) | price=4991.77000
+[2026-03-18 08:10:08] 5MIN [2026-03-18 11:10:00+00:00] HOLD | long=0.034 short=0.031 (need>0.6) | price=4992.24000
+[2026-03-18 08:15:08] 5MIN [2026-03-18 11:15:00+00:00] HOLD | long=0.038 short=0.043 (need>0.6) | price=4993.60000
+[2026-03-18 08:20:08] 5MIN [2026-03-18 11:20:00+00:00] HOLD | long=0.040 short=0.035 (need>0.6) | price=4991.00000
+[2026-03-18 08:25:23] Connected to MT5
+[2026-03-18 08:25:23]   Account: 1521202534
+[2026-03-18 08:25:23]   Server:  FTMO-Demo2
+[2026-03-18 08:25:23]   Balance: 9440.25 USD
+[2026-03-18 08:25:23]   Mode: Demo
+[2026-03-18 08:25:23] Symbol: EURUSD
+[2026-03-18 08:25:23]   Lot size: 0.1
+[2026-03-18 08:25:23]   Dry run: False
+[2026-03-18 08:25:25] Model: best_eurusd_ml_v6.dill (v6_bb_context)
+[2026-03-18 08:25:25]   Config: TP=4 SL=3 conf=0.6
+[2026-03-18 08:25:25]   Max hold: 24 bars
+[2026-03-18 08:25:25] 
+[2026-03-18 08:25:25] v7 MULTI-TIMEFRAME: 5min setup + 1min entry confirmation
+[2026-03-18 08:25:25]   5min: BB context model identifies BUY/SELL zones
+[2026-03-18 08:25:25]   1min: Confirms entry with momentum/wick/engulfing patterns
+[2026-03-18 08:25:25]   Polling every 10s for 1min confirmation
+[2026-03-18 08:25:25] 5MIN [2026-03-18 11:25:00+00:00] HOLD | long=0.053 short=0.026 (need>0.6) | price=1.15213
+[2026-03-18 08:28:31] Connected to MT5
+[2026-03-18 08:28:31]   Account: 1521202534
+[2026-03-18 08:28:31]   Server:  FTMO-Demo2
+[2026-03-18 08:28:31]   Balance: 9440.25 USD
+[2026-03-18 08:28:31]   Mode: Demo
+[2026-03-18 08:28:31] Symbol: EURUSD
+[2026-03-18 08:28:31]   Lot size: 0.1
+[2026-03-18 08:28:31]   Dry run: False
+[2026-03-18 08:28:32] Model: best_eurusd_ml_v6.dill (v6_bb_context)
+[2026-03-18 08:28:32]   Config: TP=4 SL=3 conf=0.15
+[2026-03-18 08:28:32]   Max hold: 24 bars
+[2026-03-18 08:28:32] 
+[2026-03-18 08:28:32] v7 MULTI-TIMEFRAME: 5min setup + 1min entry confirmation
+[2026-03-18 08:28:32]   5min: BB context model identifies BUY/SELL zones
+[2026-03-18 08:28:32]   1min: Confirms entry with momentum/wick/engulfing patterns
+[2026-03-18 08:28:32]   Polling every 10s for 1min confirmation
+[2026-03-18 08:28:32] 5MIN [2026-03-18 11:25:00+00:00] HOLD | long=0.041 short=0.042 (need>0.15) | price=1.15202
+[2026-03-18 08:30:02] 5MIN [2026-03-18 11:30:00+00:00] HOLD | long=0.055 short=0.019 (need>0.15) | price=1.15206
+[2026-03-18 08:35:02] 5MIN [2026-03-18 11:35:00+00:00] HOLD | long=0.044 short=0.030 (need>0.15) | price=1.15246
+[2026-03-18 08:40:03] 5MIN [2026-03-18 11:40:00+00:00] HOLD | long=0.032 short=0.027 (need>0.15) | price=1.15249
+[2026-03-18 08:45:03] 5MIN [2026-03-18 11:45:00+00:00] ** BUY ZONE ** | conf=0.295 vs 0.213 | price=1.15263
+[2026-03-18 08:45:03] 1MIN CONFIRMED: BUY | reason: higher lows forming | 5min_conf=0.295 | spread=0.1p
+[2026-03-18 08:45:03] ORDER: BUY 0.1 lot EURUSD @ 1.15264 SL=1.15234 TP=1.15304 (spread: 0.1p)
+[2026-03-18 08:45:03]   ORDER OK: ticket=107685725
+[2026-03-18 08:50:03] 5MIN [2026-03-18 11:50:00+00:00] ** SELL ZONE ** | conf=0.362 vs 0.314 | price=1.15306
+[2026-03-18 08:50:03]   1MIN check: SELL zone active | no SELL confirmation (body=1.2p)
+[2026-03-18 08:50:13]   1MIN check: SELL zone active | no SELL confirmation (body=0.5p)
+[2026-03-18 08:50:23]   1MIN check: SELL zone active | no SELL confirmation (body=0.9p)
+[2026-03-18 08:50:33]   1MIN check: SELL zone active | no SELL confirmation (body=1.4p)
+[2026-03-18 08:50:43]   1MIN check: SELL zone active | no SELL confirmation (body=1.4p)
+[2026-03-18 08:50:53]   1MIN check: SELL zone active | no SELL confirmation (body=1.4p)
+[2026-03-18 08:51:03]   1MIN check: SELL zone active | no SELL confirmation (body=0.2p)
+[2026-03-18 08:51:13]   1MIN check: SELL zone active | no SELL confirmation (body=0.3p)
+[2026-03-18 08:51:23]   1MIN check: SELL zone active | no SELL confirmation (body=0.4p)
+[2026-03-18 08:51:33]   1MIN check: SELL zone active | no SELL confirmation (body=0.6p)
+[2026-03-18 08:51:43]   1MIN check: SELL zone active | no SELL confirmation (body=0.7p)
+[2026-03-18 08:51:53]   1MIN check: SELL zone active | no SELL confirmation (body=1.1p)
+[2026-03-18 08:52:03] 1MIN CONFIRMED: SELL | reason: rejection off high | 5min_conf=0.362 | spread=0.4p
+[2026-03-18 08:52:03] ORDER: SELL 0.1 lot EURUSD @ 1.15310 SL=1.15340 TP=1.15270 (spread: 0.4p)
+[2026-03-18 08:52:03]   ORDER OK: ticket=107686998
+[2026-03-18 08:55:03] 5MIN [2026-03-18 11:55:00+00:00] ** SELL ZONE ** | conf=0.366 vs 0.251 | price=1.15330
+[2026-03-18 08:55:03] 1MIN CONFIRMED: SELL | reason: lower highs forming | 5min_conf=0.366 | spread=0.2p
+[2026-03-18 08:55:03] ORDER: SELL 0.1 lot EURUSD @ 1.15330 SL=1.15360 TP=1.15290 (spread: 0.2p)
+[2026-03-18 08:55:03]   ORDER OK: ticket=107687218
+[2026-03-18 09:00:04] 5MIN [2026-03-18 12:00:00+00:00] ** SELL ZONE ** | conf=0.320 vs 0.253 | price=1.15321
+[2026-03-18 09:05:04] 5MIN [2026-03-18 12:05:00+00:00] ** BUY ZONE ** | conf=0.320 vs 0.277 | price=1.15317
+[2026-03-18 09:10:04] 5MIN [2026-03-18 12:10:00+00:00] ** SELL ZONE ** | conf=0.300 vs 0.294 | price=1.15319
+[2026-03-18 09:13:54]   1MIN check: SELL zone active | no SELL confirmation (body=-0.9p)
+[2026-03-18 09:14:04] 1MIN CONFIRMED: SELL | reason: lower highs forming | 5min_conf=0.300 | spread=0.3p
+[2026-03-18 09:14:04] ORDER: SELL 0.1 lot EURUSD @ 1.15281 SL=1.15311 TP=1.15241 (spread: 0.3p)
+[2026-03-18 09:14:04]   ORDER OK: ticket=107688553
+[2026-03-18 09:15:04] 5MIN [2026-03-18 12:15:00+00:00] HOLD | long=0.075 short=0.073 (need>0.15) | price=1.15264
+[2026-03-18 09:20:04] 5MIN [2026-03-18 12:20:00+00:00] HOLD | long=0.093 short=0.077 (need>0.15) | price=1.15319
+[2026-03-18 09:25:04] 5MIN [2026-03-18 12:25:00+00:00] ** BUY ZONE ** | conf=0.164 vs 0.119 | price=1.15351
+[2026-03-18 09:25:04] 1MIN CONFIRMED: BUY | reason: higher lows forming | 5min_conf=0.164 | spread=0.2p
+[2026-03-18 09:25:04] ORDER: BUY 0.1 lot EURUSD @ 1.15353 SL=1.15323 TP=1.15393 (spread: 0.2p)
+[2026-03-18 09:25:04]   ORDER OK: ticket=107689920
+[2026-03-18 09:30:04] 5MIN [2026-03-18 12:30:00+00:00] ** BUY ZONE ** | conf=0.170 vs 0.125 | price=1.15349
+[2026-03-18 09:30:04] 1MIN CONFIRMED: BUY | reason: higher lows forming | 5min_conf=0.170 | spread=0.1p
+[2026-03-18 09:30:04] ORDER: BUY 0.1 lot EURUSD @ 1.15350 SL=1.15320 TP=1.15390 (spread: 0.1p)
+[2026-03-18 09:30:05]   ORDER OK: ticket=107690327
+[2026-03-18 09:35:05] 5MIN [2026-03-18 12:35:00+00:00] HOLD | long=0.149 short=0.132 (need>0.15) | price=1.15341
+[2026-03-18 09:40:05] 5MIN [2026-03-18 12:40:00+00:00] ** BUY ZONE ** | conf=0.295 vs 0.288 | price=1.15346
+[2026-03-18 09:44:25] 1MIN CONFIRMED: BUY | reason: higher lows forming | 5min_conf=0.295 | spread=0.4p
+[2026-03-18 09:44:25] ORDER: BUY 0.1 lot EURUSD @ 1.15396 SL=1.15366 TP=1.15436 (spread: 0.4p)
+[2026-03-18 09:44:25]   ORDER OK: ticket=107691111
+[2026-03-18 09:45:05] 5MIN [2026-03-18 12:45:00+00:00] ** SELL ZONE ** | conf=0.382 vs 0.304 | price=1.15392
+[2026-03-18 09:47:55] 1MIN CONFIRMED: SELL | reason: momentum shift (bullish to bearish) | 5min_conf=0.382 | spread=0.2p
+[2026-03-18 09:47:55] ORDER: SELL 0.1 lot EURUSD @ 1.15365 SL=1.15395 TP=1.15325 (spread: 0.2p)
+[2026-03-18 09:47:55]   ORDER OK: ticket=107691318
+[2026-03-18 09:50:05] 5MIN [2026-03-18 12:50:00+00:00] ** SELL ZONE ** | conf=0.310 vs 0.243 | price=1.15371
+[2026-03-18 09:55:06] 5MIN [2026-03-18 12:55:00+00:00] ** SELL ZONE ** | conf=0.311 vs 0.239 | price=1.15368
+[2026-03-18 10:00:06] 5MIN [2026-03-18 13:00:00+00:00] ** SELL ZONE ** | conf=0.338 vs 0.247 | price=1.15388
+[2026-03-18 10:02:06]   1MIN check: SELL zone active | no SELL confirmation (body=-0.1p)
+[2026-03-18 10:02:16]   1MIN check: SELL zone active | no SELL confirmation (body=-0.3p)
+[2026-03-18 10:02:26]   1MIN check: SELL zone active | no SELL confirmation (body=-0.4p)
+[2026-03-18 10:02:36]   1MIN check: SELL zone active | no SELL confirmation (body=-0.3p)
+[2026-03-18 10:02:46]   1MIN check: SELL zone active | no SELL confirmation (body=-0.4p)
+[2026-03-18 10:02:56]   1MIN check: SELL zone active | no SELL confirmation (body=-0.3p)
+[2026-03-18 10:03:06]   1MIN check: SELL zone active | no SELL confirmation (body=0.4p)
+[2026-03-18 10:03:16] 1MIN CONFIRMED: SELL | reason: rejection wick (long upper wick, bearish close) | 5min_conf=0.338 | spread=0.4p
+[2026-03-18 10:03:16] ORDER: SELL 0.1 lot EURUSD @ 1.15387 SL=1.15417 TP=1.15347 (spread: 0.4p)
+[2026-03-18 10:03:16]   ORDER OK: ticket=107692146
+[2026-03-18 10:05:06] 5MIN [2026-03-18 13:05:00+00:00] ** SELL ZONE ** | conf=0.285 vs 0.251 | price=1.15384
+[2026-03-18 10:07:16]   1MIN check: SELL zone active | no SELL confirmation (body=1.5p)
+[2026-03-18 10:07:26]   1MIN check: SELL zone active | no SELL confirmation (body=2.0p)
+[2026-03-18 10:07:36]   1MIN check: SELL zone active | no SELL confirmation (body=1.9p)
+[2026-03-18 10:07:46]   1MIN check: SELL zone active | no SELL confirmation (body=2.3p)
+[2026-03-18 10:07:56]   1MIN check: SELL zone active | no SELL confirmation (body=2.2p)
+[2026-03-18 10:08:06]   1MIN check: SELL zone active | no SELL confirmation (body=0.0p)
+[2026-03-18 10:08:16]   1MIN check: SELL zone active | no SELL confirmation (body=-0.1p)
+[2026-03-18 10:08:26]   1MIN check: SELL zone active | no SELL confirmation (body=0.0p)
+[2026-03-18 10:08:36]   1MIN check: SELL zone active | no SELL confirmation (body=0.0p)
+[2026-03-18 10:08:46]   1MIN check: SELL zone active | no SELL confirmation (body=-0.1p)
+[2026-03-18 10:08:56]   1MIN check: SELL zone active | no SELL confirmation (body=0.1p)
+[2026-03-18 10:09:06]   1MIN check: SELL zone active | no SELL confirmation (body=0.3p)
+[2026-03-18 10:09:16]   1MIN check: SELL zone active | no SELL confirmation (body=0.2p)
+[2026-03-18 10:09:26]   1MIN check: SELL zone active | no SELL confirmation (body=0.5p)
+[2026-03-18 10:09:36]   1MIN check: SELL zone active | no SELL confirmation (body=0.3p)
+[2026-03-18 10:09:46]   1MIN check: SELL zone active | no SELL confirmation (body=0.3p)
+[2026-03-18 10:09:56]   1MIN check: SELL zone active | no SELL confirmation (body=0.4p)
+[2026-03-18 10:10:06] 5MIN [2026-03-18 13:10:00+00:00] ** BUY ZONE ** | conf=0.369 vs 0.303 | price=1.15434
+[2026-03-18 10:10:06] 1MIN CONFIRMED: BUY | reason: higher lows forming | 5min_conf=0.369 | spread=0.2p
+[2026-03-18 10:10:06] ORDER: BUY 0.1 lot EURUSD @ 1.15436 SL=1.15406 TP=1.15476 (spread: 0.2p)
+[2026-03-18 10:10:06]   ORDER OK: ticket=107692838
+[2026-03-18 10:15:06] 5MIN [2026-03-18 13:15:00+00:00] ** SELL ZONE ** | conf=0.368 vs 0.293 | price=1.15423
+[2026-03-18 10:20:07] 5MIN [2026-03-18 13:20:00+00:00] ** BUY ZONE ** | conf=0.256 vs 0.255 | price=1.15409
+[2026-03-18 10:20:27]   1MIN check: BUY zone active | no BUY confirmation (body=-0.4p)
+[2026-03-18 10:20:37]   1MIN check: BUY zone active | no BUY confirmation (body=-0.3p)
+[2026-03-18 10:20:47]   1MIN check: BUY zone active | no BUY confirmation (body=-0.1p)
+[2026-03-18 10:20:57]   1MIN check: BUY zone active | no BUY confirmation (body=-0.1p)
+[2026-03-18 10:21:07]   1MIN check: BUY zone active | no BUY confirmation (body=0.0p)
+[2026-03-18 10:21:17]   1MIN check: BUY zone active | no BUY confirmation (body=-0.3p)
+[2026-03-18 10:21:27]   1MIN check: BUY zone active | no BUY confirmation (body=-0.8p)
+[2026-03-18 10:21:37]   1MIN check: BUY zone active | no BUY confirmation (body=-0.8p)
+[2026-03-18 10:21:47]   1MIN check: BUY zone active | no BUY confirmation (body=-0.8p)
+[2026-03-18 10:21:57]   1MIN check: BUY zone active | no BUY confirmation (body=-0.9p)
+[2026-03-18 10:22:07]   1MIN check: BUY zone active | no BUY confirmation (body=-0.2p)
+[2026-03-18 10:22:17]   1MIN check: BUY zone active | no BUY confirmation (body=-0.2p)
+[2026-03-18 10:22:27]   1MIN check: BUY zone active | no BUY confirmation (body=-0.2p)
+[2026-03-18 10:22:37]   1MIN check: BUY zone active | no BUY confirmation (body=-0.3p)
+[2026-03-18 10:22:47]   1MIN check: BUY zone active | no BUY confirmation (body=-0.6p)
+[2026-03-18 10:22:57]   1MIN check: BUY zone active | no BUY confirmation (body=-0.5p)
+[2026-03-18 10:23:07] 1MIN CONFIRMED: BUY | reason: rejection wick (long lower wick, bullish close) | 5min_conf=0.256 | spread=0.1p
+[2026-03-18 10:23:07] ORDER: BUY 0.1 lot EURUSD @ 1.15400 SL=1.15370 TP=1.15440 (spread: 0.1p)
+[2026-03-18 10:23:07]   ORDER OK: ticket=107693782
+[2026-03-18 10:25:07] 5MIN [2026-03-18 13:25:00+00:00] ** BUY ZONE ** | conf=0.166 vs 0.124 | price=1.15389

@@ -1,0 +1,371 @@
+[2026-03-17 09:37:51] ============================================================
+[2026-03-17 09:37:51] BB SCALPER — Pure Rules, No ML
+[2026-03-17 09:37:52] ============================================================
+[2026-03-17 09:37:52] Account: 1521202534 | Balance: $9524.40 | Demo
+[2026-03-17 09:37:52] Symbol: EURUSD | Lot: 1.0 | Dry run: False
+[2026-03-17 09:37:52] Strategy: BB(20, 2.0) mean reversion + 1min confirmation
+[2026-03-17 09:37:52] TP=4p | SL=3p | Max spread=1.5p
+[2026-03-17 09:37:52] Band walk detection: 4 bars | Don't fade walks
+[2026-03-17 09:37:52] Polling every 8s on 1-min bars
+[2026-03-17 09:37:52] 
+[2026-03-17 09:39:19] ============================================================
+[2026-03-17 09:39:19] BB SCALPER � Pure Rules, No ML
+[2026-03-17 09:39:19] ============================================================
+[2026-03-17 09:39:19] Account: 1521202534 | Balance: $9524.40 | Demo
+[2026-03-17 09:39:19] Symbol: EURUSD | Lot: 1.0 | Dry run: False
+[2026-03-17 09:39:19] Strategy: BB(20, 2.0) mean reversion + 1min confirmation
+[2026-03-17 09:39:19] TP=4p | SL=3p | Max spread=1.5p
+[2026-03-17 09:39:19] Band walk detection: 4 bars | Don't fade walks
+[2026-03-17 09:39:19] Polling every 8s on 1-min bars
+[2026-03-17 09:39:19] 
+[2026-03-17 10:16:01] SIGNAL: BUY | BB pos=0.05 | 1min: strong bull bar | spread=0.2p | walk=None
+[2026-03-17 10:16:01]   ORDER: BUY 1.0 lot @ 1.15071 SL=1.15041 TP=1.15111 (spread=0.2p)
+[2026-03-17 10:16:01]   ORDER OK: ticket=107532236
+[2026-03-17 10:19:05] SIGNAL: BUY | BB pos=-0.03 | 1min: bullish engulfing | spread=0.4p | walk=None
+[2026-03-17 10:19:05]   ORDER: BUY 1.0 lot @ 1.15059 SL=1.15029 TP=1.15099 (spread=0.4p)
+[2026-03-17 10:19:05]   ORDER OK: ticket=107532737
+[2026-03-17 10:49:06] SIGNAL: BUY | BB pos=0.08 | 1min: strong bull bar | spread=0.2p | walk=None
+[2026-03-17 10:49:06]   ORDER: BUY 1.0 lot @ 1.15057 SL=1.15027 TP=1.15097 (spread=0.2p)
+[2026-03-17 10:49:06]   ORDER OK: ticket=107537515
+[2026-03-17 11:24:02] SIGNAL: SELL | BB pos=0.90 | 1min: lower highs | spread=0.3p | walk=None
+[2026-03-17 11:24:02]   ORDER: SELL 1.0 lot @ 1.15155 SL=1.15185 TP=1.15115 (spread=0.3p)
+[2026-03-17 11:24:02]   ORDER OK: ticket=107541324
+[2026-03-17 11:27:07] SIGNAL: SELL | BB pos=0.87 | 1min: momentum shift | spread=0.2p | walk=None
+[2026-03-17 11:27:07]   ORDER: SELL 1.0 lot @ 1.15160 SL=1.15190 TP=1.15120 (spread=0.2p)
+[2026-03-17 11:27:07]   ORDER OK: ticket=107541622
+[2026-03-17 12:02:59] SIGNAL: BUY | BB pos=0.13 | 1min: higher lows | spread=0.1p | walk=None
+[2026-03-17 12:02:59]   ORDER: BUY 1.0 lot @ 1.15058 SL=1.15028 TP=1.15098 (spread=0.2p)
+[2026-03-17 12:03:00]   ORDER OK: ticket=107545758
+[2026-03-17 12:11:00] SIGNAL: SELL | BB pos=1.01 | 1min: lower highs | spread=0.2p | walk=None
+[2026-03-17 12:11:00]   ORDER: SELL 1.0 lot @ 1.15212 SL=1.15242 TP=1.15172 (spread=0.2p)
+[2026-03-17 12:11:00]   ORDER OK: ticket=107548033
+[2026-03-17 13:33:01] SIGNAL: SELL | BB pos=0.87 | 1min: rejection wick | spread=0.4p | walk=None
+[2026-03-17 13:33:01]   ORDER: SELL 1.0 lot @ 1.15379 SL=1.15409 TP=1.15339 (spread=0.4p)
+[2026-03-17 13:33:01]   ORDER OK: ticket=107565723
+[2026-03-17 13:39:01] SIGNAL: SELL | BB pos=0.89 | 1min: strong bear bar | spread=0.2p | walk=None
+[2026-03-17 13:39:01]   ORDER: SELL 1.0 lot @ 1.15403 SL=1.15433 TP=1.15363 (spread=0.2p)
+[2026-03-17 13:39:02]   ORDER OK: ticket=107567726
+ategy: BB(20, 2.0) mean reversion + 1min confirmation
+[2026-03-17 12:43:17] TP=4p | SL=3p | Max spread=1.5p
+[2026-03-17 12:43:17] Band walk detection: 4 bars | Don't fade walks
+[2026-03-17 12:43:17] Polling every 8s on 1-min bars
+[2026-03-17 12:43:17] 
+[2026-03-17 13:39:01] SIGNAL: SELL | BB pos=0.89 | 1min: strong bear bar | spread=0.2p | walk=None
+[2026-03-17 13:39:02]   ORDER: SELL 1.0 lot @ 1.15403 SL=1.15433 TP=1.15363 (spread=0.2p)
+[2026-03-17 13:39:02]   ORDER OK: ticket=107567727
+:36] ============================================================
+[2026-03-17 12:44:36] Account: 1521202534 | Balance: $9633.40 | Demo
+[2026-03-17 12:44:36] Symbol: EURUSD | Lot: 1.0 | Dry run: False
+[2026-03-17 12:44:36] Strategy: BB(20, 2.0) mean reversion + 1min confirmation
+[2026-03-17 12:44:36] TP=4p | SL=3p | Max spread=1.5p
+[2026-03-17 12:44:36] Band walk detection: 4 bars | Don't fade walks
+[2026-03-17 12:44:36] Polling every 8s on 1-min bars
+[2026-03-17 12:44:36] 
+[2026-03-17 12:49:00] SIGNAL: SELL | BB pos=0.90 | 1min: strong bear bar | spread=0.1p | walk=None
+[2026-03-17 12:49:00]   ORDER: SELL 1.0 lot @ 1.15214 SL=1.15244 TP=1.15174 (spread=0.1p)
+[2026-03-17 12:49:00]   ORDER OK: ticket=107555399
+[2026-03-17 12:54:04] SIGNAL: SELL | BB pos=0.96 | 1min: strong bear bar | spread=0.3p | walk=None
+[2026-03-17 12:54:04]   ORDER: SELL 1.0 lot @ 1.15233 SL=1.15263 TP=1.15193 (spread=0.3p)
+[2026-03-17 12:54:05]   ORDER OK: ticket=107556462
+[2026-03-17 13:03:47] ============================================================
+[2026-03-17 13:03:47] BB SCALPER — Pure Rules, No ML
+[2026-03-17 13:03:47] ============================================================
+[2026-03-17 13:03:47] Account: 1521202534 | Balance: $9562.40 | Demo
+[2026-03-17 13:03:47] Symbol: EURUSD | Lot: 1.0 | Dry run: False
+[2026-03-17 13:03:47] Strategy: BB(20, 2.0) mean reversion + 1min confirmation
+[2026-03-17 13:03:47] TP=4p | SL=3p | Max spread=1.5p
+[2026-03-17 13:03:47] Band walk detection: 3 bars | Don't fade walks
+[2026-03-17 13:03:47] Polling every 8s on 1-min bars
+[2026-03-17 13:03:47] 
+[2026-03-17 13:33:01] SIGNAL: SELL | BB pos=0.87 | 1min: rejection wick | spread=0.4p | walk=None
+[2026-03-17 13:33:01]   ORDER: SELL 1.0 lot @ 1.15379 SL=1.15409 TP=1.15339 (spread=0.4p)
+[2026-03-17 13:33:01]   ORDER OK: ticket=107565723
+[2026-03-17 13:39:01] SIGNAL: SELL | BB pos=0.89 | 1min: strong bear bar | spread=0.2p | walk=None
+[2026-03-17 13:39:01]   ORDER: SELL 1.0 lot @ 1.15403 SL=1.15433 TP=1.15363 (spread=0.2p)
+[2026-03-17 13:39:01] SIGNAL: SELL | BB pos=0.89 | 1min: strong bear bar | spread=0.2p | walk=None
+[2026-03-17 13:39:02]   ORDER: SELL 1.0 lot @ 1.15403 SL=1.15433 TP=1.15363 (spread=0.2p)
+[2026-03-17 13:39:02]   ORDER OK: ticket=107567727
+[2026-03-17 14:02:55] ============================================================
+[2026-03-17 14:02:55] BB SCALPER — Pure Rules, No ML
+[2026-03-17 14:02:55] ============================================================
+[2026-03-17 14:02:55] Account: 1521202534 | Balance: $9594.40 | Demo
+[2026-03-17 14:02:55] Symbol: EURUSD | Lot: 1.0 | Dry run: False
+[2026-03-17 14:02:55] Strategy: BB(20, 2.0) mean reversion + 1min confirmation
+[2026-03-17 14:02:55] TP=4p | SL=3p | Max spread=1.5p
+[2026-03-17 14:02:55] Band walk detection: 3 bars | Don't fade walks
+[2026-03-17 14:02:55] Polling every 8s on 1-min bars
+[2026-03-17 14:02:55] 
+[2026-03-17 14:23:03] SIGNAL: BUY | BB pos=0.16 | 1min: strong bull bar | spread=0.2p | walk=None
+[2026-03-17 14:23:03]   ORDER: BUY 1.0 lot @ 1.15243 SL=1.15213 TP=1.15283 (spread=0.2p)
+[2026-03-17 14:23:03]   ORDER OK: ticket=107581989
+[2026-03-17 14:41:57] ============================================================
+[2026-03-17 14:41:57] BB SCALPER — Pure Rules, No ML
+[2026-03-17 14:41:57] ============================================================
+[2026-03-17 14:41:57] Account: 1521202534 | Balance: $9559.40 | Demo
+[2026-03-17 14:41:58] Symbol: EURUSD | Lot: 1.0 | Dry run: False
+[2026-03-17 14:41:58] Strategy: BB(20, 2.0) mean reversion + 1min confirmation
+[2026-03-17 14:41:58] TP=4p | SL=3p | Max spread=1.5p
+[2026-03-17 14:41:58] Band walk detection: 3 bars | Don't fade walks
+[2026-03-17 14:41:58] Polling every 8s on 1-min bars
+[2026-03-17 14:41:58] 
+[2026-03-17 15:35:10] ============================================================
+[2026-03-17 15:35:10] BB SCALPER — Pure Rules, No ML
+[2026-03-17 15:35:10] ============================================================
+[2026-03-17 15:35:10] Account: 1521202534 | Balance: $9559.40 | Demo
+[2026-03-17 15:35:10] Symbol: EURUSD | Lot: 1.0 | Dry run: False
+[2026-03-17 15:35:10] Strategy: BB(20, 2.0) mean reversion + 1min confirmation
+[2026-03-17 15:35:10] TP=4p | SL=3p | Max spread=1.5p
+[2026-03-17 15:35:10] Band walk detection: 3 bars | Don't fade walks
+[2026-03-17 15:35:10] Polling every 8s on 1-min bars
+[2026-03-17 15:35:10] 
+[2026-03-17 15:38:40] ============================================================
+[2026-03-17 15:38:40] BB SCALPER — Pure Rules, No ML
+[2026-03-17 15:38:40] ============================================================
+[2026-03-17 15:38:40] Account: 1521202534 | Balance: $9559.40 | Demo
+[2026-03-17 15:38:40] Symbol: EURUSD | Lot: 1.0 | Dry run: False
+[2026-03-17 15:38:40] Strategy: BB(20, 2.0) mean reversion + 1min confirmation
+[2026-03-17 15:38:40] TP=4p | SL=3p | Max spread=1.5p
+[2026-03-17 15:38:40] Band walk detection: 3 bars | Don't fade walks
+[2026-03-17 15:38:40] Polling every 8s on 1-min bars
+[2026-03-17 15:38:40] 
+[2026-03-17 15:39:34] ============================================================
+[2026-03-17 15:39:34] BB SCALPER — Pure Rules, No ML
+[2026-03-17 15:39:34] ============================================================
+[2026-03-17 15:39:34] Account: 1521202534 | Balance: $9559.40 | Demo
+[2026-03-17 15:39:34] Symbol: EURUSD | Lot: 1.0 | Dry run: False
+[2026-03-17 15:39:34] Strategy: BB(20, 2.0) mean reversion + 1min confirmation
+[2026-03-17 15:39:34] TP=4p | SL=3p | Max spread=1.5p
+[2026-03-17 15:39:34] Band walk detection: 3 bars | Don't fade walks
+[2026-03-17 15:39:34] Polling every 8s on 1-min bars
+[2026-03-17 15:39:34] 
+[2026-03-17 16:03:07] ============================================================
+[2026-03-17 16:03:07] BB SCALPER — Pure Rules, No ML
+[2026-03-17 16:03:07] ============================================================
+[2026-03-17 16:03:07] Account: 1521202534 | Balance: $9559.40 | Demo
+[2026-03-17 16:03:07] Symbol: EURUSD | Lot: 1.0 | Dry run: False
+[2026-03-17 16:03:07] Strategy: BB(20, 2.0) mean reversion + 1min confirmation
+[2026-03-17 16:03:07] TP=4p | SL=3p | Max spread=1.5p
+[2026-03-17 16:03:07] Band walk detection: 3 bars | Don't fade walks
+[2026-03-17 16:03:07] Polling every 8s on 1-min bars
+[2026-03-17 16:03:07] 
+[2026-03-17 16:13:37] ============================================================
+[2026-03-17 16:13:37] BB SCALPER — Pure Rules, No ML
+[2026-03-17 16:13:37] ============================================================
+[2026-03-17 16:13:37] Account: 1521202534 | Balance: $9559.40 | Demo
+[2026-03-17 16:13:37] Symbol: EURUSD | Lot: 1.0 | Dry run: False
+[2026-03-17 16:13:37] Strategy: BB(20, 2.0) mean reversion + 1min confirmation
+[2026-03-17 16:13:37] TP=4p | SL=3p | Max spread=1.5p
+[2026-03-17 16:13:37] Band walk detection: 3 bars | Don't fade walks
+[2026-03-17 16:13:37] Polling every 8s on 1-min bars
+[2026-03-17 16:13:37] 
+[2026-03-17 16:18:47] ============================================================
+[2026-03-17 16:18:47] BB SCALPER — Pure Rules, No ML
+[2026-03-17 16:18:47] ============================================================
+[2026-03-17 16:18:47] Account: 1521202534 | Balance: $9559.40 | Demo
+[2026-03-17 16:18:47] Symbol: EURUSD | Lot: 0.1 | Dry run: True
+[2026-03-17 16:18:47] Strategy: BB(20, 2.0) mean reversion + 1min confirmation
+[2026-03-17 16:18:47] TP=4p | SL=3p | Max spread=1.5p
+[2026-03-17 16:18:47] Band walk detection: 3 bars | Don't fade walks
+[2026-03-17 16:18:47] Polling every 8s on 1-min bars
+[2026-03-17 16:18:47] 
+[2026-03-17 16:23:20] ============================================================
+[2026-03-17 16:23:20] BB SCALPER — Pure Rules, No ML
+[2026-03-17 16:23:20] ============================================================
+[2026-03-17 16:23:20] Account: 1521202534 | Balance: $9559.40 | Demo
+[2026-03-17 16:23:20] Symbol: EURUSD | Lot: 1.0 | Dry run: False
+[2026-03-17 16:23:20] Strategy: BB(20, 2.0) mean reversion + 1min confirmation
+[2026-03-17 16:23:20] TP=4p | SL=3p | Max spread=1.5p
+[2026-03-17 16:23:20] Band walk detection: 3 bars | Don't fade walks
+[2026-03-17 16:23:20] Polling every 8s on 1-min bars
+[2026-03-17 16:23:20] 
+[2026-03-17 16:36:00] SIGNAL: BUY | BB pos=0.24 | 1min: above prev low | spread=0.3p | walk=None | EMA=-0.0p | BBexp=False
+[2026-03-17 16:36:00]   ORDER: BUY 1.0 lot @ 1.15284 SL=1.15254 TP=1.15324 (spread=0.3p)
+[2026-03-17 16:36:01]   ORDER OK: ticket=107613053
+[2026-03-17 16:58:01] SIGNAL: BUY | BB pos=0.16 | 1min: bullish bar | spread=0.3p | walk=None | EMA=-0.3p | BBexp=False
+[2026-03-17 16:58:01]   ORDER: BUY 1.0 lot @ 1.15289 SL=1.15259 TP=1.15329 (spread=0.3p)
+[2026-03-17 16:58:01]   ORDER OK: ticket=107614955
+[2026-03-17 17:20:41] SIGNAL: BUY | BB pos=0.26 | 1min: above prev low | spread=0.3p | walk=None | EMA=-0.1p | BBexp=False
+[2026-03-17 17:20:41]   ORDER: BUY 1.0 lot @ 1.15285 SL=1.15255 TP=1.15325 (spread=0.3p)
+[2026-03-17 17:20:42]   ORDER OK: ticket=107617288
+[2026-03-17 17:22:15] ============================================================
+[2026-03-17 17:22:15] BB SCALPER — Pure Rules, No ML
+[2026-03-17 17:22:15] ============================================================
+[2026-03-17 17:22:15] Account: 1521202534 | Balance: $9586.90 | Demo
+[2026-03-17 17:22:15] Symbol: EURUSD | Lot: 1.0 | Dry run: False
+[2026-03-17 17:22:15] Strategy: BB(20, 2.0) mean reversion + 1min confirmation
+[2026-03-17 17:22:15] TP=4p | SL=3p | Max spread=1.5p
+[2026-03-17 17:22:15] Band walk detection: 3 bars | Don't fade walks
+[2026-03-17 17:22:15] Polling every 8s on 1-min bars
+[2026-03-17 17:22:15] 
+[2026-03-17 17:23:03] SIGNAL: SELL | BB pos=0.74 | 1min: below prev high | spread=0.1p | walk=None | EMA=+0.2p | dynTP=3.1p
+[2026-03-17 17:23:03]   ORDER: SELL 1.0 lot @ 1.15302 SL=1.15332 TP=1.15281 (TP=2.1p, spread=0.1p)
+[2026-03-17 17:23:03]   ORDER OK: ticket=107617589
+[2026-03-17 17:23:55] ============================================================
+[2026-03-17 17:23:55] BB SCALPER — Pure Rules, No ML
+[2026-03-17 17:23:55] ============================================================
+[2026-03-17 17:23:55] Account: 1521202534 | Balance: $9568.40 | Demo
+[2026-03-17 17:23:55] Symbol: EURUSD | Lot: 1.0 | Dry run: False
+[2026-03-17 17:23:55] Strategy: BB(20, 2.0) mean reversion + 1min confirmation
+[2026-03-17 17:23:55] TP=4p | SL=3p | Max spread=1.5p
+[2026-03-17 17:23:55] Band walk detection: 3 bars | Don't fade walks
+[2026-03-17 17:23:55] Polling every 8s on 1-min bars
+[2026-03-17 17:23:55] 
+[2026-03-17 17:24:03] SIGNAL: SELL | BB pos=0.99 | 1min: below prev high | spread=0.2p | walk=None | EMA=+0.5p | dynTP=5.1p
+[2026-03-17 17:24:03]   ORDER: SELL 1.0 lot @ 1.15319 SL=1.15349 TP=1.15278 (TP=4.1p, spread=0.2p)
+[2026-03-17 17:24:03]   ORDER OK: ticket=107617733
+[2026-03-17 17:29:21] ============================================================
+[2026-03-17 17:29:21] BB SCALPER — Pure Rules, No ML
+[2026-03-17 17:29:21] ============================================================
+[2026-03-17 17:29:21] Account: 1521202534 | Balance: $9581.40 | Demo
+[2026-03-17 17:29:21] Symbol: EURUSD | Lot: 1.0 | Dry run: False
+[2026-03-17 17:29:21] Strategy: BB(20, 2.0) mean reversion + 1min confirmation
+[2026-03-17 17:29:21] TP=2p | SL=3p | Max spread=1.5p
+[2026-03-17 17:29:21] Band walk detection: 3 bars | Don't fade walks
+[2026-03-17 17:29:21] Polling every 8s on 1-min bars
+[2026-03-17 17:29:21] 
+[2026-03-17 17:45:50] ============================================================
+[2026-03-17 17:45:50] BB SCALPER — Pure Rules, No ML
+[2026-03-17 17:45:50] ============================================================
+[2026-03-17 17:45:50] Account: 1521202534 | Balance: $9581.40 | Demo
+[2026-03-17 17:45:50] Symbol: EURUSD | Lot: 1.0 | Dry run: False
+[2026-03-17 17:45:50] Strategy: BB(20, 2.0) mean reversion + 1min confirmation
+[2026-03-17 17:45:50] TP=2p | SL=3p | Max spread=1.5p
+[2026-03-17 17:45:50] Band walk detection: 3 bars | Don't fade walks
+[2026-03-17 17:45:50] Polling every 8s on 1-min bars
+[2026-03-17 17:45:50] 
+[2026-03-17 17:50:06] SIGNAL: SELL | BB pos=0.76 | 1min: below prev high | spread=0.2p | walk=None | EMA=+0.5p | dynTP=4.6p
+[2026-03-17 17:50:06]   ORDER: SELL 1.0 lot @ 1.15383 SL=1.15413 TP=1.15363 (TP=2.0p, spread=0.2p)
+[2026-03-17 17:50:06]   ORDER OK: ticket=107621596
+[2026-03-17 18:01:02] SIGNAL: SELL | BB pos=0.81 | 1min: below prev high | spread=0.2p | walk=None | EMA=+0.4p | dynTP=5.4p
+[2026-03-17 18:01:02]   ORDER: SELL 1.0 lot @ 1.15402 SL=1.15432 TP=1.15382 (TP=2.0p, spread=0.2p)
+[2026-03-17 18:01:02]   ORDER OK: ticket=107622724
+[2026-03-17 18:06:06] SIGNAL: SELL | BB pos=0.89 | 1min: below prev high | spread=0.2p | walk=upper_walk | EMA=+0.7p | dynTP=9.0p
+[2026-03-17 18:06:06]   ORDER: SELL 1.0 lot @ 1.15440 SL=1.15470 TP=1.15420 (TP=2.0p, spread=0.2p)
+[2026-03-17 18:06:06]   ORDER OK: ticket=107623277
+[2026-03-17 18:09:02] ============================================================
+[2026-03-17 18:09:02] BB SCALPER — Pure Rules, No ML
+[2026-03-17 18:09:02] ============================================================
+[2026-03-17 18:09:02] Account: 1521202534 | Balance: $9508.90 | Demo
+[2026-03-17 18:09:02] Symbol: EURUSD | Lot: 1.0 | Dry run: False
+[2026-03-17 18:09:02] Strategy: BB(20, 2.0) mean reversion + 1min confirmation
+[2026-03-17 18:09:02] TP=2p | SL=3p | Max spread=1.5p
+[2026-03-17 18:09:02] Band walk detection: 3 bars | Don't fade walks
+[2026-03-17 18:09:02] Polling every 8s on 1-min bars
+[2026-03-17 18:09:02] 
+[2026-03-17 18:09:10] SIGNAL: SELL | BB pos=0.90 | 1min: bearish bar | spread=0.2p | walk=upper_walk | EMA=+0.9p | dynTP=10.5p
+[2026-03-17 18:09:10]   ORDER: SELL 1.0 lot @ 1.15460 SL=1.15490 TP=1.15440 (TP=2.0p, spread=0.2p)
+[2026-03-17 18:09:11]   ORDER OK: ticket=107623580
+[2026-03-17 18:09:32] ============================================================
+[2026-03-17 18:09:32] BB SCALPER — Pure Rules, No ML
+[2026-03-17 18:09:32] ============================================================
+[2026-03-17 18:09:32] Account: 1521202534 | Balance: $9474.40 | Demo
+[2026-03-17 18:09:32] Symbol: EURUSD | Lot: 1.0 | Dry run: False
+[2026-03-17 18:09:32] Strategy: BB(20, 2.0) mean reversion + 1min confirmation
+[2026-03-17 18:09:32] TP=2p | SL=3p | Max spread=1.5p
+[2026-03-17 18:09:32] Band walk detection: 3 bars | Don't fade walks
+[2026-03-17 18:09:32] Polling every 8s on 1-min bars
+[2026-03-17 18:09:32] 
+[2026-03-17 18:09:32] SIGNAL: SELL | BB pos=0.88 | 1min: bearish bar | spread=0.3p | walk=upper_walk | EMA=+0.9p | dynTP=10.2p
+[2026-03-17 18:09:32]   ORDER: SELL 1.0 lot @ 1.15457 SL=1.15487 TP=1.15437 (TP=2.0p, spread=0.3p)
+[2026-03-17 18:09:32]   ORDER OK: ticket=107623609
+[2026-03-17 18:29:59] ============================================================
+[2026-03-17 18:29:59] BB SCALPER — Pure Rules, No ML
+[2026-03-17 18:29:59] ============================================================
+[2026-03-17 18:29:59] Account: 1521202534 | Balance: $9489.40 | Demo
+[2026-03-17 18:29:59] Symbol: EURUSD | Lot: 1.0 | Dry run: False
+[2026-03-17 18:29:59] Strategy: BB(20, 2.0) mean reversion + 1min confirmation
+[2026-03-17 18:29:59] TP=2p | SL=3p | Max spread=1.5p
+[2026-03-17 18:29:59] Band walk detection: 3 bars | Don't fade walks
+[2026-03-17 18:29:59] Polling every 8s on 1-min bars
+[2026-03-17 18:29:59] 
+[2026-03-17 18:29:59] SIGNAL: BUY | BB pos=0.13 | 1min: above prev low | spread=0.2p | walk=lower_walk | EMA=-0.2p | dynTP=3.8p
+[2026-03-17 18:29:59]   ORDER: BUY 1.0 lot @ 1.15434 SL=1.15404 TP=1.15454 (TP=2.0p, spread=0.2p)
+[2026-03-17 18:30:00]   ORDER OK: ticket=107625521
+[2026-03-17 18:35:04] SIGNAL: BUY | BB pos=0.09 | 1min: rejection wick | spread=0.3p | walk=lower_walk | EMA=-0.5p | dynTP=7.5p
+[2026-03-17 18:35:04]   ORDER: BUY 1.0 lot @ 1.15405 SL=1.15375 TP=1.15425 (TP=2.0p, spread=0.3p)
+[2026-03-17 18:35:04]   ORDER OK: ticket=107626088
+[2026-03-17 18:47:04] SIGNAL: SELL | BB pos=0.87 | 1min: bearish bar | spread=0.2p | walk=None | EMA=+0.3p | dynTP=3.9p
+[2026-03-17 18:47:04]   ORDER: SELL 1.0 lot @ 1.15427 SL=1.15457 TP=1.15407 (TP=2.0p, spread=0.2p)
+[2026-03-17 18:47:04]   ORDER OK: ticket=107626787
+[2026-03-17 18:58:00] SIGNAL: BUY | BB pos=0.26 | 1min: bullish bar | spread=0.2p | walk=None | EMA=-0.2p | dynTP=2.4p
+[2026-03-17 18:58:00]   ORDER: BUY 1.0 lot @ 1.15404 SL=1.15374 TP=1.15419 (TP=1.5p, spread=0.2p)
+[2026-03-17 18:58:00]   ORDER OK: ticket=107627575
+[2026-03-17 18:58:46] ============================================================
+[2026-03-17 18:58:46] BB SCALPER — Pure Rules, No ML
+[2026-03-17 18:58:46] ============================================================
+[2026-03-17 18:58:46] Account: 1521202534 | Balance: $9469.90 | Demo
+[2026-03-17 18:58:46] Symbol: EURUSD | Lot: 1.0 | Dry run: False
+[2026-03-17 18:58:46] Strategy: BB(20, 2.0) mean reversion + 1min confirmation
+[2026-03-17 18:58:46] TP=2p | SL=3p | Max spread=1.5p
+[2026-03-17 18:58:46] Band walk detection: 3 bars | Don't fade walks
+[2026-03-17 18:58:46] Polling every 8s on 1-min bars
+[2026-03-17 18:58:46] 
+[2026-03-17 19:33:05] SIGNAL: BUY | BB pos=-0.02 | 1min: rejection wick | spread=0.4p | walk=lower_walk | EMA=-0.5p | dynTP=5.6p
+[2026-03-17 19:33:05]   ORDER: BUY 1.0 lot @ 1.15366 SL=1.15336 TP=1.15386 (TP=2.0p, spread=0.4p)
+[2026-03-17 19:33:05]   ORDER OK: ticket=107631565
+[2026-03-17 20:05:05] SIGNAL: SELL | BB pos=1.06 | 1min: below prev high | spread=0.2p | walk=None | EMA=+0.6p | dynTP=5.8p
+[2026-03-17 20:05:05]   ORDER: SELL 1.0 lot @ 1.15392 SL=1.15422 TP=1.15372 (TP=2.0p, spread=0.2p)
+[2026-03-17 20:05:05]   ORDER OK: ticket=107634529
+[2026-03-17 20:27:38] SIGNAL: BUY | BB pos=0.23 | 1min: above prev low | spread=0.3p | walk=None | EMA=-0.1p | dynTP=1.9p
+[2026-03-17 20:27:38]   ORDER: BUY 1.0 lot @ 1.15368 SL=1.15338 TP=1.15383 (TP=1.5p, spread=0.3p)
+[2026-03-17 20:27:38]   ORDER OK: ticket=107636066
+[2026-03-17 20:41:06] SIGNAL: SELL | BB pos=0.88 | 1min: bearish bar | spread=0.7p | walk=None | EMA=+0.2p | dynTP=2.1p
+[2026-03-17 20:41:06]   ORDER: SELL 1.0 lot @ 1.15382 SL=1.15412 TP=1.15367 (TP=1.5p, spread=0.7p)
+[2026-03-17 20:41:06]   ORDER OK: ticket=107636476
+[2026-03-17 20:48:26] SIGNAL: SELL | BB pos=0.96 | 1min: below prev high | spread=0.7p | walk=upper_walk | EMA=+0.3p | dynTP=3.9p
+[2026-03-17 20:48:26]   ORDER: SELL 1.0 lot @ 1.15400 SL=1.15430 TP=1.15380 (TP=2.0p, spread=0.7p)
+[2026-03-17 20:48:26]   ORDER OK: ticket=107636781
+[2026-03-17 21:35:13] ============================================================
+[2026-03-17 21:35:13] BB SCALPER — Pure Rules, No ML — XAUUSD
+[2026-03-17 21:35:13] ============================================================
+[2026-03-17 21:35:13] Account: 1521202534 | Balance: $9440.25 | Demo
+[2026-03-17 21:35:13] Symbol: XAUUSD | Lot: 1.0 | Dry run: False
+[2026-03-17 21:35:13] Strategy: BB(20, 2.0) mean reversion + 1min confirmation
+[2026-03-17 21:35:13] TP=$2.0 | SL=$1.5 | Max spread=$1.0
+[2026-03-17 21:35:13] Cooldown: 3min | Polling every 8s
+[2026-03-17 21:35:13] 
+[2026-03-17 22:05:05] SIGNAL: BUY | BB pos=-0.30 | 1min: strong bull bar | spread=$0.86
+[2026-03-17 22:05:05]   ORDER: BUY 1.0 lot @ 5001.65 SL=5000.15 TP=5003.65 (spread=$0.86)
+[2026-03-17 22:05:05]   ORDER FAILED: OrderSendResult(retcode=10019, deal=0, order=0, volume=0.0, price=0.0, bid=0.0, ask=0.0, comment='No money', request_id=0, retcode_external=0, request=TradeRequest(action=1, magic=272000, order=0, symbol='XAUUSD', volume=1.0, price=5001.65, stoplimit=0.0, sl=5000.15, tp=5003.65, deviation=0, type=0, type_filling=1, type_time=0, expiration=0, comment='BB scalp', position=0, position_by=0))
+[2026-03-17 22:31:06] SIGNAL: BUY | BB pos=0.05 | 1min: strong bull bar | spread=$0.85
+[2026-03-17 22:31:06]   ORDER: BUY 1.0 lot @ 5000.20 SL=4998.70 TP=5002.20 (spread=$0.85)
+[2026-03-17 22:31:06]   ORDER FAILED: OrderSendResult(retcode=10019, deal=0, order=0, volume=0.0, price=0.0, bid=0.0, ask=0.0, comment='No money', request_id=0, retcode_external=0, request=TradeRequest(action=1, magic=272000, order=0, symbol='XAUUSD', volume=1.0, price=5000.2, stoplimit=0.0, sl=4998.7, tp=5002.2, deviation=0, type=0, type_filling=1, type_time=0, expiration=0, comment='BB scalp', position=0, position_by=0))
+[2026-03-18 07:42:31] ============================================================
+[2026-03-18 07:42:31] BB SCALPER — Pure Rules, No ML — XAUUSD
+[2026-03-18 07:42:31] ============================================================
+[2026-03-18 07:42:31] Account: 1521202534 | Balance: $9440.25 | Demo
+[2026-03-18 07:42:31] Symbol: XAUUSD | Lot: 1.0 | Dry run: False
+[2026-03-18 07:42:31] Strategy: BB(20, 2.0) mean reversion + 1min confirmation
+[2026-03-18 07:42:31] TP=$2.0 | SL=$1.5 | Max spread=$1.0
+[2026-03-18 07:42:31] Cooldown: 3min | Polling every 8s
+[2026-03-18 07:42:31] 
+[2026-03-18 07:42:31] SIGNAL: BUY | BB pos=0.10 | 1min: rejection wick | spread=$0.59
+[2026-03-18 07:42:31]   ORDER: BUY 1.0 lot @ 5005.70 SL=5004.20 TP=5007.70 (spread=$0.59)
+[2026-03-18 07:42:31]   ORDER FAILED: OrderSendResult(retcode=10019, deal=0, order=0, volume=0.0, price=0.0, bid=0.0, ask=0.0, comment='No money', request_id=0, retcode_external=0, request=TradeRequest(action=1, magic=272000, order=0, symbol='XAUUSD', volume=1.0, price=5005.7, stoplimit=0.0, sl=5004.2, tp=5007.7, deviation=0, type=0, type_filling=1, type_time=0, expiration=0, comment='BB scalp', position=0, position_by=0))
+[2026-03-18 07:43:03] SIGNAL: BUY | BB pos=0.20 | 1min: momentum shift | spread=$0.55
+[2026-03-18 07:43:03]   ORDER: BUY 1.0 lot @ 5006.02 SL=5004.52 TP=5008.02 (spread=$0.55)
+[2026-03-18 07:43:03]   ORDER FAILED: OrderSendResult(retcode=10019, deal=0, order=0, volume=0.0, price=0.0, bid=0.0, ask=0.0, comment='No money', request_id=0, retcode_external=0, request=TradeRequest(action=1, magic=272000, order=0, symbol='XAUUSD', volume=1.0, price=5006.02, stoplimit=0.0, sl=5004.52, tp=5008.02, deviation=0, type=0, type_filling=1, type_time=0, expiration=0, comment='BB scalp', position=0, position_by=0))
+[2026-03-18 07:47:52] ============================================================
+[2026-03-18 07:47:52] BB SCALPER — Pure Rules, No ML — XAUUSD
+[2026-03-18 07:47:52] ============================================================
+[2026-03-18 07:47:52] Account: 1521202534 | Balance: $9440.25 | Demo
+[2026-03-18 07:47:52] Symbol: XAUUSD | Lot: 1.0 | Dry run: False
+[2026-03-18 07:47:52] Strategy: BB(20, 2.0) mean reversion + 1min confirmation
+[2026-03-18 07:47:52] TP=$2.0 | SL=$1.5 | Max spread=$1.0
+[2026-03-18 07:47:52] Cooldown: 3min | Polling every 8s
+[2026-03-18 07:47:52] 
+[2026-03-18 07:49:04] SIGNAL: BUY | BB pos=0.04 | 1min: strong bull bar | spread=$0.63
+[2026-03-18 07:49:04]   ORDER: BUY 1.0 lot @ 4997.50 SL=4996.00 TP=4999.50 (spread=$0.63)
+[2026-03-18 07:49:04]   ORDER FAILED: OrderSendResult(retcode=10019, deal=0, order=0, volume=0.0, price=0.0, bid=0.0, ask=0.0, comment='No money', request_id=0, retcode_external=0, request=TradeRequest(action=1, magic=272000, order=0, symbol='XAUUSD', volume=1.0, price=4997.5, stoplimit=0.0, sl=4996.0, tp=4999.5, deviation=0, type=0, type_filling=1, type_time=0, expiration=0, comment='BB scalp', position=0, position_by=0))
+[2026-03-18 07:50:00] SIGNAL: BUY | BB pos=0.07 | 1min: strong bull bar | spread=$0.64
+[2026-03-18 07:50:00]   ORDER: BUY 1.0 lot @ 4996.54 SL=4995.04 TP=4998.54 (spread=$0.64)
+[2026-03-18 07:50:00]   ORDER FAILED: OrderSendResult(retcode=10019, deal=0, order=0, volume=0.0, price=0.0, bid=0.0, ask=0.0, comment='No money', request_id=0, retcode_external=0, request=TradeRequest(action=1, magic=272000, order=0, symbol='XAUUSD', volume=1.0, price=4996.54, stoplimit=0.0, sl=4995.04, tp=4998.54, deviation=0, type=0, type_filling=1, type_time=0, expiration=0, comment='BB scalp', position=0, position_by=0))
+[2026-03-18 07:53:04] SIGNAL: BUY | BB pos=0.16 | 1min: momentum shift | spread=$0.63
+[2026-03-18 07:53:04]   ORDER: BUY 1.0 lot @ 4994.26 SL=4992.76 TP=4996.26 (spread=$0.63)
+[2026-03-18 07:53:04]   ORDER FAILED: OrderSendResult(retcode=10019, deal=0, order=0, volume=0.0, price=0.0, bid=0.0, ask=0.0, comment='No money', request_id=0, retcode_external=0, request=TradeRequest(action=1, magic=272000, order=0, symbol='XAUUSD', volume=1.0, price=4994.26, stoplimit=0.0, sl=4992.76, tp=4996.26, deviation=0, type=0, type_filling=1, type_time=0, expiration=0, comment='BB scalp', position=0, position_by=0))
+[2026-03-18 07:54:00] SIGNAL: BUY | BB pos=0.19 | 1min: higher lows | spread=$0.63
+[2026-03-18 07:54:00]   ORDER: BUY 1.0 lot @ 4994.37 SL=4992.87 TP=4996.37 (spread=$0.63)
+[2026-03-18 07:54:00]   ORDER FAILED: OrderSendResult(retcode=10019, deal=0, order=0, volume=0.0, price=0.0, bid=0.0, ask=0.0, comment='No money', request_id=0, retcode_external=0, request=TradeRequest(action=1, magic=272000, order=0, symbol='XAUUSD', volume=1.0, price=4994.37, stoplimit=0.0, sl=4992.87, tp=4996.37, deviation=0, type=0, type_filling=1, type_time=0, expiration=0, comment='BB scalp', position=0, position_by=0))
+[2026-03-18 07:56:00] SIGNAL: BUY | BB pos=0.17 | 1min: rejection wick | spread=$0.60
+[2026-03-18 07:56:00]   ORDER: BUY 1.0 lot @ 4991.53 SL=4990.03 TP=4993.53 (spread=$0.60)
+[2026-03-18 07:56:00]   ORDER FAILED: OrderSendResult(retcode=10019, deal=0, order=0, volume=0.0, price=0.0, bid=0.0, ask=0.0, comment='No money', request_id=0, retcode_external=0, request=TradeRequest(action=1, magic=272000, order=0, symbol='XAUUSD', volume=1.0, price=4991.53, stoplimit=0.0, sl=4990.03, tp=4993.53, deviation=0, type=0, type_filling=1, type_time=0, expiration=0, comment='BB scalp', position=0, position_by=0))

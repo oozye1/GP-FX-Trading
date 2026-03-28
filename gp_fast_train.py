@@ -32,14 +32,14 @@ VAL_START,   VAL_END   = "2024-01-02", "2024-07-04"
 TEST_START,  TEST_END  = "2024-07-05", "2025-07-05"
 
 POP_SIZE   = 500
-N_GEN      = 25
+N_GEN      = 30
 P_CX       = 0.90
 P_MUT      = 0.15
-MAX_DEPTH  = 6
-MAX_LEN    = 40
+MAX_DEPTH  = 4
+MAX_LEN    = 20
 ELITISM    = 10
-PARSIMONY  = 0.005
-DEAD_BAND  = 0.10  # 10% change required to trade (as fraction)
+PARSIMONY  = 0.02
+DEAD_BAND  = 0.15  # 15% change required to trade (as fraction)
 COMMISSION = 0.00003  # round-trip commission estimate
 
 # ─────────────────────────────────────────────────────────────────────────────
@@ -295,7 +295,7 @@ def detailed_backtest(individual, input_arrays, close, returns, label):
         for i in range(len(trade_indices) - 1):
             start, end = trade_indices[i], trade_indices[i+1]
             trade_rets.append(np.sum(strat_returns[start:end]))
-        win_rate = np.mean([1 for r in trade_rets if r > 0]) / len(trade_rets) * 100 if trade_rets else 0
+        win_rate = sum(1 for r in trade_rets if r > 0) / len(trade_rets) * 100 if trade_rets else 0
     else:
         win_rate = 0
 

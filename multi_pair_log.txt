@@ -1,0 +1,229 @@
+C:\Users\oozye\AppData\Roaming\Python\Python314\site-packages\deap\gp.py:257: RuntimeWarning: Ephemeral rand function cannot be pickled because its generating function is a lambda function. Use functools.partial instead.
+  warnings.warn("Ephemeral {name} function cannot be "
+GP-FX Multi-Pair Trading
+Pairs: ['EURUSD', 'GBPUSD', 'AUDUSD', 'USDJPY']
+Pop=500, Gen=30, Depth=4, Nodes=20
+
+Loading data...
+Train: 157248 | Val: 53280 | Test: 105408
+
+============================================================
+TRAINING: EURUSD
+============================================================
+  [EURUSD] Gen 01/30 | best=0.2504 | avg=892000.92 | 41.0s (ETA 2452s)
+  [EURUSD] Gen 02/30 | best=0.2504 | avg=790001.78 | 40.5s (ETA 1751s)
+  [EURUSD] Gen 03/30 | best=0.1817 | avg=670001.70 | 49.9s (ETA 1575s)
+  [EURUSD] Gen 04/30 | best=0.1817 | avg=452001.77 | 46.7s (ETA 1441s)
+  [EURUSD] Gen 05/30 | best=0.1817 | avg=394001.32 | 42.7s (ETA 1322s)
+  [EURUSD] Gen 06/30 | best=0.1817 | avg=314001.05 | 44.3s (ETA 1235s)
+  [EURUSD] Gen 07/30 | best=0.1817 | avg=292001.12 | 43.7s (ETA 1158s)
+  [EURUSD] Gen 08/30 | best=0.1817 | avg=268001.30 | 43.9s (ETA 1090s)
+  [EURUSD] Gen 09/30 | best=0.1817 | avg=308000.81 | 45.1s (ETA 1030s)
+  [EURUSD] Gen 10/30 | best=0.1817 | avg=278000.94 | 46.0s (ETA 975s)
+  [EURUSD] Gen 11/30 | best=0.1705 | avg=280001.13 | 46.0s (ETA 921s)
+  [EURUSD] Gen 12/30 | best=0.1705 | avg=282000.94 | 44.1s (ETA 866s)
+  [EURUSD] Gen 13/30 | best=0.1705 | avg=280001.38 | 44.4s (ETA 813s)
+  [EURUSD] Gen 14/30 | best=0.1705 | avg=298000.74 | 45.6s (ETA 763s)
+  [EURUSD] Gen 15/30 | best=0.1705 | avg=288001.09 | 44.0s (ETA 711s)
+  [EURUSD] Gen 16/30 | best=0.1705 | avg=278000.91 | 44.8s (ETA 662s)
+  [EURUSD] Gen 17/30 | best=0.1705 | avg=270001.13 | 44.0s (ETA 612s)
+  [EURUSD] Gen 18/30 | best=0.1705 | avg=274001.28 | 47.1s (ETA 565s)
+  [EURUSD] Gen 19/30 | best=0.1705 | avg=248001.79 | 46.7s (ETA 518s)
+  [EURUSD] Gen 20/30 | best=0.1705 | avg=234001.49 | 44.4s (ETA 469s)
+  [EURUSD] Gen 21/30 | best=0.1688 | avg=246001.37 | 43.7s (ETA 421s)
+  [EURUSD] Gen 22/30 | best=0.1688 | avg=248001.63 | 43.6s (ETA 373s)
+  [EURUSD] Gen 23/30 | best=0.1688 | avg=252001.25 | 44.4s (ETA 326s)
+  [EURUSD] Gen 24/30 | best=0.1688 | avg=268001.15 | 42.8s (ETA 278s)
+  [EURUSD] Gen 25/30 | best=0.1348 | avg=270001.03 | 44.4s (ETA 231s)
+  [EURUSD] Gen 26/30 | best=0.1332 | avg=248001.06 | 45.7s (ETA 185s)
+  [EURUSD] Gen 27/30 | best=0.1332 | avg=274001.13 | 43.4s (ETA 139s)
+  [EURUSD] Gen 28/30 | best=0.1332 | avg=298001.10 | 43.3s (ETA 92s)
+  [EURUSD] Gen 29/30 | best=0.1332 | avg=262001.08 | 43.7s (ETA 46s)
+  [EURUSD] Gen 30/30 | best=0.1332 | avg=292001.43 | 44.8s (ETA 0s)
+
+EURUSD validation best: HoF #10, fitness=1.9291
+
+============================================================
+TRAINING: GBPUSD
+============================================================
+  [GBPUSD] Gen 01/30 | best=0.2953 | avg=892000.61 | 43.1s (ETA 2612s)
+  [GBPUSD] Gen 02/30 | best=0.2372 | avg=794000.95 | 43.1s (ETA 1865s)
+  [GBPUSD] Gen 03/30 | best=0.2372 | avg=678001.15 | 43.4s (ETA 1590s)
+  [GBPUSD] Gen 04/30 | best=0.2211 | avg=500001.65 | 44.7s (ETA 1439s)
+  [GBPUSD] Gen 05/30 | best=0.1943 | avg=336001.19 | 43.6s (ETA 1325s)
+  [GBPUSD] Gen 06/30 | best=0.1772 | avg=296000.93 | 48.9s (ETA 1255s)
+  [GBPUSD] Gen 07/30 | best=0.1751 | avg=306000.92 | 46.5s (ETA 1184s)
+  [GBPUSD] Gen 08/30 | best=0.1751 | avg=300000.90 | 44.6s (ETA 1113s)
+  [GBPUSD] Gen 09/30 | best=0.1751 | avg=326000.75 | 45.3s (ETA 1050s)
+  [GBPUSD] Gen 10/30 | best=0.1751 | avg=342000.79 | 43.7s (ETA 988s)
+  [GBPUSD] Gen 11/30 | best=0.1743 | avg=332000.76 | 44.2s (ETA 929s)
+  [GBPUSD] Gen 12/30 | best=0.1743 | avg=316000.68 | 43.2s (ETA 872s)
+  [GBPUSD] Gen 13/30 | best=0.1743 | avg=320000.78 | 45.1s (ETA 819s)
+  [GBPUSD] Gen 14/30 | best=0.1743 | avg=322000.82 | 46.0s (ETA 768s)
+  [GBPUSD] Gen 15/30 | best=0.1743 | avg=338000.78 | 44.9s (ETA 717s)
+  [GBPUSD] Gen 16/30 | best=0.1743 | avg=368000.63 | 46.4s (ETA 668s)
+  [GBPUSD] Gen 17/30 | best=0.1743 | avg=356000.86 | 45.3s (ETA 619s)
+  [GBPUSD] Gen 18/30 | best=0.1743 | avg=338000.58 | 44.1s (ETA 569s)
+  [GBPUSD] Gen 19/30 | best=0.1743 | avg=352000.59 | 45.5s (ETA 520s)
+  [GBPUSD] Gen 20/30 | best=0.1743 | avg=376000.41 | 42.5s (ETA 470s)
+  [GBPUSD] Gen 21/30 | best=0.1743 | avg=356000.44 | 43.5s (ETA 422s)
+  [GBPUSD] Gen 22/30 | best=0.1743 | avg=400000.62 | 43.1s (ETA 374s)
+  [GBPUSD] Gen 23/30 | best=0.1743 | avg=412000.39 | 47.8s (ETA 327s)
+  [GBPUSD] Gen 24/30 | best=0.1743 | avg=412000.29 | 44.4s (ETA 280s)
+  [GBPUSD] Gen 25/30 | best=0.1743 | avg=374000.40 | 46.6s (ETA 233s)
+  [GBPUSD] Gen 26/30 | best=0.1743 | avg=384000.72 | 48.0s (ETA 187s)
+  [GBPUSD] Gen 27/30 | best=0.1743 | avg=400000.52 | 46.9s (ETA 140s)
+  [GBPUSD] Gen 28/30 | best=0.1743 | avg=452000.40 | 46.9s (ETA 93s)
+  [GBPUSD] Gen 29/30 | best=0.1743 | avg=458000.37 | 47.1s (ETA 47s)
+  [GBPUSD] Gen 30/30 | best=0.1743 | avg=444000.29 | 48.4s (ETA 0s)
+
+GBPUSD validation best: HoF #9, fitness=19.8710
+
+============================================================
+TRAINING: AUDUSD
+============================================================
+  [AUDUSD] Gen 01/30 | best=0.3647 | avg=892000.45 | 45.1s (ETA 2762s)
+  [AUDUSD] Gen 02/30 | best=0.2599 | avg=794000.76 | 44.5s (ETA 1957s)
+  [AUDUSD] Gen 03/30 | best=0.2053 | avg=664001.13 | 46.3s (ETA 1675s)
+  [AUDUSD] Gen 04/30 | best=0.2053 | avg=524001.28 | 45.0s (ETA 1502s)
+  [AUDUSD] Gen 05/30 | best=0.2053 | avg=372001.41 | 46.2s (ETA 1387s)
+  [AUDUSD] Gen 06/30 | best=0.1999 | avg=260001.13 | 46.2s (ETA 1294s)
+  [AUDUSD] Gen 07/30 | best=0.1999 | avg=274001.03 | 47.6s (ETA 1219s)
+  [AUDUSD] Gen 08/30 | best=0.1999 | avg=298000.87 | 48.4s (ETA 1154s)
+  [AUDUSD] Gen 09/30 | best=0.1999 | avg=238000.70 | 46.8s (ETA 1088s)
+  [AUDUSD] Gen 10/30 | best=0.1999 | avg=252000.69 | 46.2s (ETA 1025s)
+  [AUDUSD] Gen 11/30 | best=0.1999 | avg=286000.57 | 48.3s (ETA 969s)
+  [AUDUSD] Gen 12/30 | best=0.1864 | avg=294000.55 | 47.1s (ETA 912s)
+  [AUDUSD] Gen 13/30 | best=0.1825 | avg=262000.49 | 45.7s (ETA 855s)
+  [AUDUSD] Gen 14/30 | best=0.1825 | avg=298000.37 | 50.9s (ETA 805s)
+  [AUDUSD] Gen 15/30 | best=0.1825 | avg=314000.39 | 47.6s (ETA 752s)
+  [AUDUSD] Gen 16/30 | best=0.1825 | avg=304000.39 | 47.5s (ETA 700s)
+  [AUDUSD] Gen 17/30 | best=0.1825 | avg=328000.36 | 48.1s (ETA 648s)
+  [AUDUSD] Gen 18/30 | best=0.1825 | avg=310000.24 | 49.2s (ETA 598s)
+  [AUDUSD] Gen 19/30 | best=0.1825 | avg=344000.19 | 47.2s (ETA 547s)
+  [AUDUSD] Gen 20/30 | best=0.1825 | avg=360000.23 | 47.0s (ETA 496s)
+  [AUDUSD] Gen 21/30 | best=0.1825 | avg=362000.16 | 43.8s (ETA 444s)
+  [AUDUSD] Gen 22/30 | best=0.1825 | avg=392000.16 | 41.7s (ETA 392s)
+  [AUDUSD] Gen 23/30 | best=0.1825 | avg=424000.13 | 41.5s (ETA 340s)
+  [AUDUSD] Gen 24/30 | best=0.1825 | avg=378000.38 | 43.3s (ETA 290s)
+  [AUDUSD] Gen 25/30 | best=0.1825 | avg=336000.26 | 43.3s (ETA 241s)
+  [AUDUSD] Gen 26/30 | best=0.1825 | avg=382000.18 | 43.0s (ETA 192s)
+  [AUDUSD] Gen 27/30 | best=0.1825 | avg=446000.14 | 45.4s (ETA 144s)
+  [AUDUSD] Gen 28/30 | best=0.1825 | avg=374000.21 | 42.9s (ETA 95s)
+  [AUDUSD] Gen 29/30 | best=0.1825 | avg=366000.19 | 40.9s (ETA 47s)
+  [AUDUSD] Gen 30/30 | best=0.1825 | avg=428000.19 | 40.9s (ETA 0s)
+
+AUDUSD validation best: HoF #7, fitness=0.8884
+
+============================================================
+TRAINING: USDJPY
+============================================================
+  [USDJPY] Gen 01/30 | best=0.7254 | avg=888000.35 | 43.1s (ETA 2616s)
+  [USDJPY] Gen 02/30 | best=0.6812 | avg=788000.60 | 41.4s (ETA 1843s)
+  [USDJPY] Gen 03/30 | best=0.4830 | avg=646000.74 | 45.3s (ETA 1592s)
+  [USDJPY] Gen 04/30 | best=0.4017 | avg=466000.91 | 41.7s (ETA 1421s)
+  [USDJPY] Gen 05/30 | best=0.3883 | avg=352001.00 | 50.5s (ETA 1345s)
+  [USDJPY] Gen 06/30 | best=0.3636 | avg=292000.90 | 48.6s (ETA 1271s)
+  [USDJPY] Gen 07/30 | best=0.2773 | avg=338000.78 | 49.5s (ETA 1206s)
+  [USDJPY] Gen 08/30 | best=0.2773 | avg=326000.84 | 42.6s (ETA 1127s)
+  [USDJPY] Gen 09/30 | best=0.2773 | avg=314001.00 | 45.7s (ETA 1063s)
+  [USDJPY] Gen 10/30 | best=0.2773 | avg=300000.85 | 44.4s (ETA 1000s)
+  [USDJPY] Gen 11/30 | best=0.1941 | avg=300000.67 | 43.9s (ETA 939s)
+  [USDJPY] Gen 12/30 | best=0.1941 | avg=364000.64 | 44.5s (ETA 883s)
+  [USDJPY] Gen 13/30 | best=0.1941 | avg=336000.82 | 45.8s (ETA 829s)
+  [USDJPY] Gen 14/30 | best=0.1941 | avg=308000.72 | 45.7s (ETA 777s)
+  [USDJPY] Gen 15/30 | best=0.1903 | avg=328000.69 | 44.5s (ETA 724s)
+  [USDJPY] Gen 16/30 | best=0.1903 | avg=328000.71 | 42.2s (ETA 671s)
+  [USDJPY] Gen 17/30 | best=0.1903 | avg=328000.81 | 45.6s (ETA 621s)
+  [USDJPY] Gen 18/30 | best=0.1849 | avg=332000.88 | 45.5s (ETA 572s)
+  [USDJPY] Gen 19/30 | best=0.1794 | avg=322000.78 | 42.3s (ETA 521s)
+  [USDJPY] Gen 20/30 | best=0.1794 | avg=318000.72 | 41.9s (ETA 471s)
+  [USDJPY] Gen 21/30 | best=0.1279 | avg=348000.70 | 42.9s (ETA 422s)
+  [USDJPY] Gen 22/30 | best=0.1279 | avg=370000.71 | 43.4s (ETA 374s)
+  [USDJPY] Gen 23/30 | best=0.1267 | avg=378000.59 | 42.6s (ETA 326s)
+  [USDJPY] Gen 24/30 | best=0.1267 | avg=422000.63 | 43.7s (ETA 279s)
+  [USDJPY] Gen 25/30 | best=0.1267 | avg=352000.68 | 40.7s (ETA 231s)
+  [USDJPY] Gen 26/30 | best=0.1267 | avg=382000.77 | 41.3s (ETA 184s)
+  [USDJPY] Gen 27/30 | best=0.1267 | avg=394000.79 | 40.7s (ETA 137s)
+  [USDJPY] Gen 28/30 | best=0.1267 | avg=348000.89 | 41.4s (ETA 91s)
+  [USDJPY] Gen 29/30 | best=0.1267 | avg=424000.64 | 41.3s (ETA 46s)
+  [USDJPY] Gen 30/30 | best=0.1267 | avg=386000.87 | 42.1s (ETA 0s)
+
+USDJPY validation best: HoF #10, fitness=0.2434
+
+
+============================================================
+OUT-OF-SAMPLE TEST RESULTS
+============================================================
+
+=== TEST EURUSD ===
+  Return:    -28.01%
+  Sharpe:    -0.682
+  Max DD:    -55.68%
+  Trades:    466
+  Tree Size: 5 nodes
+
+=== TRAIN EURUSD ===
+  Return:    152.33%
+  Sharpe:    2.677
+  Max DD:    -11.45%
+  Trades:    516
+  Tree Size: 5 nodes
+
+=== TEST GBPUSD ===
+  Return:    -26.61%
+  Sharpe:    -0.959
+  Max DD:    -40.71%
+  Trades:    450
+  Tree Size: 4 nodes
+
+=== TRAIN GBPUSD ===
+  Return:    169.24%
+  Sharpe:    2.331
+  Max DD:    -16.17%
+  Trades:    504
+  Tree Size: 4 nodes
+
+=== TEST AUDUSD ===
+  Return:    8.88%
+  Sharpe:    0.474
+  Max DD:    -22.04%
+  Trades:    1160
+  Tree Size: 4 nodes
+
+=== TRAIN AUDUSD ===
+  Return:    127.38%
+  Sharpe:    2.270
+  Max DD:    -12.44%
+  Trades:    1458
+  Tree Size: 4 nodes
+
+=== TEST USDJPY ===
+  Return:    300.39%
+  Sharpe:    3.610
+  Max DD:    -16.12%
+  Trades:    115
+  Tree Size: 7 nodes
+
+=== TRAIN USDJPY ===
+  Return:    681.18%
+  Sharpe:    3.547
+  Max DD:    -32.17%
+  Trades:    246
+  Tree Size: 7 nodes
+
+==================================================
+=== TEST — COMBINED PORTFOLIO (4 pairs) ===
+==================================================
+  Return:    28.69%
+  Sharpe:    1.674
+  Max DD:    -9.37%
+
+==================================================
+=== TRAIN — COMBINED PORTFOLIO (4 pairs) ===
+==================================================
+  Return:    246.96%
+  Sharpe:    4.546
+  Max DD:    -3.88%
+
+Saved best_models_multi_pair.dill

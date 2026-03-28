@@ -1,0 +1,1186 @@
+[2026-03-15 11:38:41] Connected to MT5
+[2026-03-15 11:38:41]   Account: 1521202534
+[2026-03-15 11:38:41]   Server:  FTMO-Demo2
+[2026-03-15 11:38:41]   Balance: 9938.40 USD
+[2026-03-15 11:38:41]   Leverage: 1:100
+[2026-03-15 11:38:41]   Mode: Demo
+[2026-03-15 11:38:41] Symbol: EURUSD (suffix='')
+[2026-03-15 11:38:41]   Lot size: 0.1
+[2026-03-15 11:38:41]   Digits: 5, Point: 1e-05
+[2026-03-15 11:38:41]   Dry run: True
+[2026-03-15 11:38:43] Model loaded: best_eurusd_ml_v4.dill (v4 TRIPLE ENSEMBLE)
+[2026-03-15 11:38:43]   LightGBM + XGBoost + CNN-GRU Neural Network
+[2026-03-15 11:38:44]   Weights: LGB=0.4, XGB=0.3, NN=0.3
+[2026-03-15 11:38:44]   Features: 156
+[2026-03-15 11:38:44]   Config: TP=5 SL=7 conf=0.6
+[2026-03-15 11:38:44]   Trading: TP=5 SL=7 conf=0.6
+[2026-03-15 11:38:44]   Max hold: 24 bars (120 min)
+[2026-03-15 11:38:44] 
+Bot started. Waiting for market open...
+[2026-03-15 11:38:44] Session hours: 07:00-17:00 UTC
+[2026-03-15 11:38:59] MT5 disconnected.
+[2026-03-15 11:39:45] Connected to MT5
+[2026-03-15 11:39:45]   Account: 1521202534
+[2026-03-15 11:39:45]   Server:  FTMO-Demo2
+[2026-03-15 11:39:45]   Balance: 9938.40 USD
+[2026-03-15 11:39:45]   Leverage: 1:100
+[2026-03-15 11:39:45]   Mode: Demo
+[2026-03-15 11:39:45] Symbol: EURUSD (suffix='')
+[2026-03-15 11:39:45]   Lot size: 0.1
+[2026-03-15 11:39:45]   Digits: 5, Point: 1e-05
+[2026-03-15 11:39:45]   Dry run: True
+[2026-03-15 11:39:46] Model loaded: best_eurusd_ml_v4.dill (v4 TRIPLE ENSEMBLE)
+[2026-03-15 11:39:46]   LightGBM + XGBoost + CNN-GRU Neural Network
+[2026-03-15 11:39:46]   Weights: LGB=0.4, XGB=0.3, NN=0.3
+[2026-03-15 11:39:46]   Features: 156
+[2026-03-15 11:39:46]   Config: TP=5 SL=7 conf=0.6
+[2026-03-15 11:39:46]   Trading: TP=5 SL=7 conf=0.6
+[2026-03-15 11:39:46]   Max hold: 24 bars (120 min)
+[2026-03-15 11:39:46] 
+Bot started. Waiting for market open...
+[2026-03-15 11:39:46] Session hours: 07:00-17:00 UTC
+[2026-03-15 12:07:59] Connected to MT5
+[2026-03-15 12:07:59]   Account: 1521202534
+[2026-03-15 12:07:59]   Server:  FTMO-Demo2
+[2026-03-15 12:07:59]   Balance: 9938.40 USD
+[2026-03-15 12:07:59]   Leverage: 1:100
+[2026-03-15 12:07:59]   Mode: Demo
+[2026-03-15 12:07:59] Symbol: EURUSD (suffix='')
+[2026-03-15 12:07:59]   Lot size: 0.1
+[2026-03-15 12:07:59]   Digits: 5, Point: 1e-05
+[2026-03-15 12:07:59]   Dry run: True
+[2026-03-15 12:08:01] Model loaded: best_eurusd_ml_v4.dill (v4 TRIPLE ENSEMBLE)
+[2026-03-15 12:08:01]   LightGBM + XGBoost + CNN-GRU Neural Network
+[2026-03-15 12:08:01]   Weights: LGB=0.4, XGB=0.3, NN=0.3
+[2026-03-15 12:08:01]   Features: 156
+[2026-03-15 12:08:01]   Config: TP=5 SL=7 conf=0.6
+[2026-03-15 12:08:01]   Trading: TP=5 SL=7 conf=0.6
+[2026-03-15 12:08:01]   Max hold: 24 bars (120 min)
+[2026-03-15 12:08:01] 
+Bot started. Waiting for market open...
+[2026-03-15 12:08:01] Session hours: 07:00-17:00 UTC
+[2026-03-15 12:10:02] Connected to MT5
+[2026-03-15 12:10:02]   Account: 1521202534
+[2026-03-15 12:10:02]   Server:  FTMO-Demo2
+[2026-03-15 12:10:02]   Balance: 9938.40 USD
+[2026-03-15 12:10:02]   Leverage: 1:100
+[2026-03-15 12:10:02]   Mode: Demo
+[2026-03-15 12:10:02] Symbol: EURUSD (suffix='')
+[2026-03-15 12:10:02]   Lot size: 0.1
+[2026-03-15 12:10:02]   Digits: 5, Point: 1e-05
+[2026-03-15 12:10:02]   Dry run: True
+[2026-03-15 12:10:03] Model loaded: best_eurusd_ml_v4.dill (v4 TRIPLE ENSEMBLE)
+[2026-03-15 12:10:03]   LightGBM + XGBoost + CNN-GRU Neural Network
+[2026-03-15 12:10:03]   Weights: LGB=0.4, XGB=0.3, NN=0.3
+[2026-03-15 12:10:03]   Features: 156
+[2026-03-15 12:10:03]   Config: TP=5 SL=7 conf=0.6
+[2026-03-15 12:10:03]   Trading: TP=5 SL=7 conf=0.6
+[2026-03-15 12:10:03]   Max hold: 24 bars (120 min)
+[2026-03-15 12:10:03] 
+Bot started. Waiting for market open...
+[2026-03-15 12:10:03] Session hours: 07:00-17:00 UTC
+[2026-03-15 12:45:07] Connected to MT5
+[2026-03-15 12:45:07]   Account: 1521202534
+[2026-03-15 12:45:07]   Server:  FTMO-Demo2
+[2026-03-15 12:45:07]   Balance: 9938.40 USD
+[2026-03-15 12:45:07]   Leverage: 1:100
+[2026-03-15 12:45:07]   Mode: Demo
+[2026-03-15 12:45:07] Symbol: EURUSD (suffix='')
+[2026-03-15 12:45:07]   Lot size: 0.1
+[2026-03-15 12:45:07]   Digits: 5, Point: 1e-05
+[2026-03-15 12:45:07]   Dry run: False
+[2026-03-15 12:45:08] Model loaded: best_eurusd_ml_v4.dill (v4 TRIPLE ENSEMBLE)
+[2026-03-15 12:45:08]   LightGBM + XGBoost + CNN-GRU Neural Network
+[2026-03-15 12:45:08]   Weights: LGB=0.4, XGB=0.3, NN=0.3
+[2026-03-15 12:45:08]   Features: 156
+[2026-03-15 12:45:08]   Config: TP=5 SL=7 conf=0.6
+[2026-03-15 12:45:08]   Trading: TP=5 SL=7 conf=0.6
+[2026-03-15 12:45:08]   Max hold: 24 bars (120 min)
+[2026-03-15 12:45:08] 
+Bot started. Waiting for market open...
+[2026-03-15 12:45:08] Session hours: 07:00-17:00 UTC
+[2026-03-15 12:49:48] Connected to MT5
+[2026-03-15 12:49:48]   Account: 1521202534
+[2026-03-15 12:49:48]   Server:  FTMO-Demo2
+[2026-03-15 12:49:48]   Balance: 9938.40 USD
+[2026-03-15 12:49:48]   Leverage: 1:100
+[2026-03-15 12:49:48]   Mode: Demo
+[2026-03-15 12:49:48] Symbol: EURUSD (suffix='')
+[2026-03-15 12:49:48]   Lot size: 0.1
+[2026-03-15 12:49:48]   Digits: 5, Point: 1e-05
+[2026-03-15 12:49:48]   Dry run: False
+[2026-03-15 12:49:49] Model loaded: best_eurusd_ml_v4.dill (v4 TRIPLE ENSEMBLE)
+[2026-03-15 12:49:49]   LightGBM + XGBoost + CNN-GRU Neural Network
+[2026-03-15 12:49:49]   Weights: LGB=0.4, XGB=0.3, NN=0.3
+[2026-03-15 12:49:49]   Features: 156
+[2026-03-15 12:49:49]   Config: TP=5 SL=7 conf=0.6
+[2026-03-15 12:49:49]   Trading: TP=5 SL=7 conf=0.6
+[2026-03-15 12:49:49]   Max hold: 24 bars (120 min)
+[2026-03-15 12:49:49] 
+Bot started. Waiting for market open...
+[2026-03-15 12:49:49] Session hours: 22:00-17:00 UTC (Asian+London+NY)
+[2026-03-15 12:53:39] Connected to MT5
+[2026-03-15 12:53:39]   Account: 1521202534
+[2026-03-15 12:53:39]   Server:  FTMO-Demo2
+[2026-03-15 12:53:39]   Balance: 9938.40 USD
+[2026-03-15 12:53:39]   Leverage: 1:100
+[2026-03-15 12:53:39]   Mode: Demo
+[2026-03-15 12:53:39] Symbol: EURUSD (suffix='')
+[2026-03-15 12:53:39]   Lot size: 1.0
+[2026-03-15 12:53:39]   Digits: 5, Point: 1e-05
+[2026-03-15 12:53:39]   Dry run: False
+[2026-03-15 12:53:40] Model loaded: best_eurusd_ml_v4.dill (v4 TRIPLE ENSEMBLE)
+[2026-03-15 12:53:40]   LightGBM + XGBoost + CNN-GRU Neural Network
+[2026-03-15 12:53:40]   Weights: LGB=0.4, XGB=0.3, NN=0.3
+[2026-03-15 12:53:40]   Features: 156
+[2026-03-15 12:53:40]   Config: TP=5 SL=7 conf=0.6
+[2026-03-15 12:53:40]   Trading: TP=5 SL=7 conf=0.6
+[2026-03-15 12:53:40]   Max hold: 24 bars (120 min)
+[2026-03-15 12:53:40] 
+Bot started. Waiting for market open...
+[2026-03-15 12:53:40] Session hours: 22:00-17:00 UTC (Asian+London+NY)
+[2026-03-15 21:11:51] Connected to MT5
+[2026-03-15 21:11:51]   Account: 1521202534
+[2026-03-15 21:11:51]   Server:  FTMO-Demo2
+[2026-03-15 21:11:51]   Balance: 9938.40 USD
+[2026-03-15 21:11:51]   Leverage: 1:100
+[2026-03-15 21:11:51]   Mode: Demo
+[2026-03-15 21:11:51] Symbol: EURUSD (suffix='')
+[2026-03-15 21:11:51]   Lot size: 1.0
+[2026-03-15 21:11:51]   Digits: 5, Point: 1e-05
+[2026-03-15 21:11:51]   Dry run: False
+[2026-03-15 21:11:56] Model loaded: best_eurusd_ml_v4.dill (v4 TRIPLE ENSEMBLE)
+[2026-03-15 21:11:56]   LightGBM + XGBoost + CNN-GRU Neural Network
+[2026-03-15 21:11:56]   Weights: LGB=0.4, XGB=0.3, NN=0.3
+[2026-03-15 21:11:56]   Features: 156
+[2026-03-15 21:11:56]   Config: TP=5 SL=7 conf=0.6
+[2026-03-15 21:11:56]   Trading: TP=5 SL=7 conf=0.6
+[2026-03-15 21:11:56]   Max hold: 24 bars (120 min)
+[2026-03-15 21:11:56] 
+Bot started. Waiting for market open...
+[2026-03-15 21:11:56] Trading 24hrs whenever market is open
+[2026-03-15 21:14:47] Connected to MT5
+[2026-03-15 21:14:47]   Account: 1521202534
+[2026-03-15 21:14:47]   Server:  FTMO-Demo2
+[2026-03-15 21:14:47]   Balance: 9938.40 USD
+[2026-03-15 21:14:47]   Leverage: 1:100
+[2026-03-15 21:14:47]   Mode: Demo
+[2026-03-15 21:14:47] Symbol: EURUSD (suffix='')
+[2026-03-15 21:14:47]   Lot size: 1.0
+[2026-03-15 21:14:47]   Digits: 5, Point: 1e-05
+[2026-03-15 21:14:47]   Dry run: False
+[2026-03-15 21:14:48] Model loaded: best_eurusd_ml_v4.dill (v4 TRIPLE ENSEMBLE)
+[2026-03-15 21:14:48]   LightGBM + XGBoost + CNN-GRU Neural Network
+[2026-03-15 21:14:48]   Weights: LGB=0.4, XGB=0.3, NN=0.3
+[2026-03-15 21:14:48]   Features: 156
+[2026-03-15 21:14:48]   Config: TP=5 SL=7 conf=0.6
+[2026-03-15 21:14:48]   Trading: TP=5 SL=7 conf=0.6
+[2026-03-15 21:14:48]   Max hold: 24 bars (120 min)
+[2026-03-15 21:14:48] 
+Bot started. Waiting for market open...
+[2026-03-15 21:14:48] Trading 24hrs whenever market is open
+[2026-03-15 21:17:29] Connected to MT5
+[2026-03-15 21:17:29]   Account: 1521202534
+[2026-03-15 21:17:29]   Server:  FTMO-Demo2
+[2026-03-15 21:17:29]   Balance: 9938.40 USD
+[2026-03-15 21:17:29]   Leverage: 1:100
+[2026-03-15 21:17:29]   Mode: Demo
+[2026-03-15 21:17:29] Symbol: EURUSD (suffix='')
+[2026-03-15 21:17:29]   Lot size: 1.0
+[2026-03-15 21:17:29]   Digits: 5, Point: 1e-05
+[2026-03-15 21:17:29]   Dry run: False
+[2026-03-15 21:17:30] Model loaded: best_eurusd_ml_v4.dill (v4 TRIPLE ENSEMBLE)
+[2026-03-15 21:17:30]   LightGBM + XGBoost + CNN-GRU Neural Network
+[2026-03-15 21:17:30]   Weights: LGB=0.4, XGB=0.3, NN=0.3
+[2026-03-15 21:17:30]   Features: 156
+[2026-03-15 21:17:30]   Config: TP=5 SL=7 conf=0.6
+[2026-03-15 21:17:30]   Trading: TP=5 SL=7 conf=0.6
+[2026-03-15 21:17:30]   Max hold: 24 bars (120 min)
+[2026-03-15 21:17:30] 
+Bot started. Waiting for market open...
+[2026-03-15 21:17:30] Trading 24hrs whenever market is open
+[2026-03-15 21:17:45] New bar: 2026-03-16 00:15:00+00:00 | Close=1.14215
+[2026-03-15 21:18:21] Connected to MT5
+[2026-03-15 21:18:21]   Account: 1521202534
+[2026-03-15 21:18:21]   Server:  FTMO-Demo2
+[2026-03-15 21:18:21]   Balance: 9938.40 USD
+[2026-03-15 21:18:21]   Leverage: 1:100
+[2026-03-15 21:18:21]   Mode: Demo
+[2026-03-15 21:18:21] Symbol: EURUSD (suffix='')
+[2026-03-15 21:18:21]   Lot size: 1.0
+[2026-03-15 21:18:21]   Digits: 5, Point: 1e-05
+[2026-03-15 21:18:21]   Dry run: False
+[2026-03-15 21:18:23] Model loaded: best_eurusd_ml_v4.dill (v4 TRIPLE ENSEMBLE)
+[2026-03-15 21:18:23]   LightGBM + XGBoost + CNN-GRU Neural Network
+[2026-03-15 21:18:23]   Weights: LGB=0.4, XGB=0.3, NN=0.3
+[2026-03-15 21:18:23]   Features: 156
+[2026-03-15 21:18:23]   Config: TP=5 SL=7 conf=0.6
+[2026-03-15 21:18:23]   Trading: TP=5 SL=7 conf=0.6
+[2026-03-15 21:18:23]   Max hold: 24 bars (120 min)
+[2026-03-15 21:18:23] 
+Bot started. Waiting for market open...
+[2026-03-15 21:18:23] Trading 24hrs whenever market is open
+[2026-03-15 21:18:38] New bar: 2026-03-16 00:15:00+00:00 | Close=1.14228
+[2026-03-15 21:18:38] SIGNAL: SELL | conf=0.606 vs 0.459 | price=1.14228 | spread=4.6p
+[2026-03-15 21:18:38] ORDER: SELL 1.0 lot EURUSD @ 1.14228 SL=1.14298 TP=1.14178 (spread: 4.6p)
+[2026-03-15 23:30:05] Connected to MT5
+[2026-03-15 23:30:05]   Account: 1521202534
+[2026-03-15 23:30:05]   Server:  FTMO-Demo2
+[2026-03-15 23:30:05]   Balance: 9863.40 USD
+[2026-03-15 23:30:05]   Leverage: 1:100
+[2026-03-15 23:30:05]   Mode: Demo
+[2026-03-15 23:30:05] Symbol: EURUSD (suffix='')
+[2026-03-15 23:30:05]   Lot size: 1.0
+[2026-03-15 23:30:05]   Digits: 5, Point: 1e-05
+[2026-03-15 23:30:05]   Dry run: False
+[2026-03-15 23:30:07] Model loaded: best_eurusd_ml_v4.dill (v4 TRIPLE ENSEMBLE)
+[2026-03-15 23:30:07]   LightGBM + XGBoost + CNN-GRU Neural Network
+[2026-03-15 23:30:07]   Weights: LGB=0.4, XGB=0.3, NN=0.3
+[2026-03-15 23:30:07]   Features: 156
+[2026-03-15 23:30:07]   Config: TP=5 SL=7 conf=0.6
+[2026-03-15 23:30:07]   Trading: TP=5 SL=7 conf=0.6
+[2026-03-15 23:30:07]   Max hold: 24 bars (120 min)
+[2026-03-15 23:30:07] 
+Bot started. Waiting for market open...
+[2026-03-15 23:30:07] Trading 24hrs whenever market is open
+[2026-03-15 23:30:47] Connected to MT5
+[2026-03-15 23:30:47]   Account: 1521202534
+[2026-03-15 23:30:47]   Server:  FTMO-Demo2
+[2026-03-15 23:30:47]   Balance: 9863.40 USD
+[2026-03-15 23:30:47]   Leverage: 1:100
+[2026-03-15 23:30:47]   Mode: Demo
+[2026-03-15 23:30:47] Symbol: EURUSD (suffix='')
+[2026-03-15 23:30:47]   Lot size: 1.0
+[2026-03-15 23:30:47]   Digits: 5, Point: 1e-05
+[2026-03-15 23:30:47]   Dry run: False
+[2026-03-15 23:30:48] Model loaded: best_eurusd_ml_v4.dill (v4 TRIPLE ENSEMBLE)
+[2026-03-15 23:30:48]   LightGBM + XGBoost + CNN-GRU Neural Network
+[2026-03-15 23:30:48]   Weights: LGB=0.4, XGB=0.3, NN=0.3
+[2026-03-15 23:30:48]   Features: 156
+[2026-03-15 23:30:48]   Config: TP=5 SL=7 conf=0.6
+[2026-03-15 23:30:48]   Trading: TP=5 SL=7 conf=0.6
+[2026-03-15 23:30:48]   Max hold: 24 bars (120 min)
+[2026-03-15 23:30:48] 
+Bot started. Waiting for market open...
+[2026-03-15 23:30:48] Trading 24hrs whenever market is open
+[2026-03-15 23:31:03] New bar: 2026-03-16 02:30:00+00:00 | Close=1.14299
+[2026-03-15 23:31:03] SIGNAL: SELL | conf=0.639 vs 0.476 | price=1.14299 | spread=0.5p
+[2026-03-15 23:31:04] ORDER: SELL 1.0 lot EURUSD @ 1.14299 SL=1.14369 TP=1.14249 (spread: 0.5p)
+[2026-03-15 23:32:13] Connected to MT5
+[2026-03-15 23:32:13]   Account: 1521202534
+[2026-03-15 23:32:13]   Server:  FTMO-Demo2
+[2026-03-15 23:32:13]   Balance: 9860.90 USD
+[2026-03-15 23:32:13]   Leverage: 1:100
+[2026-03-15 23:32:13]   Mode: Demo
+[2026-03-15 23:32:13] Symbol: EURUSD (suffix='')
+[2026-03-15 23:32:13]   Lot size: 1.0
+[2026-03-15 23:32:13]   Digits: 5, Point: 1e-05
+[2026-03-15 23:32:13]   Dry run: False
+[2026-03-15 23:32:15] Model loaded: best_eurusd_ml_v4.dill (v4 TRIPLE ENSEMBLE)
+[2026-03-15 23:32:15]   LightGBM + XGBoost + CNN-GRU Neural Network
+[2026-03-15 23:32:15]   Weights: LGB=0.4, XGB=0.3, NN=0.3
+[2026-03-15 23:32:15]   Features: 156
+[2026-03-15 23:32:15]   Config: TP=5 SL=7 conf=0.6
+[2026-03-15 23:32:15]   Trading: TP=5 SL=7 conf=0.6
+[2026-03-15 23:32:15]   Max hold: 24 bars (120 min)
+[2026-03-15 23:32:15] 
+Bot started. Waiting for market open...
+[2026-03-15 23:32:15] Trading 24hrs whenever market is open
+[2026-03-15 23:32:30] New bar: 2026-03-16 02:30:00+00:00 | Close=1.14299
+[2026-03-15 23:32:30]   Building features...
+[2026-03-15 23:32:30]   Features built: (120, 156)
+:30]   Building features...
+[2026-03-15 23:32:30]   Features built: (120, 156)
+[2026-03-15 23:34:02] Connected to MT5
+[2026-03-15 23:34:02]   Account: 1521202534
+[2026-03-15 23:34:02]   Server:  FTMO-Demo2
+[2026-03-15 23:34:02]   Balance: 9860.90 USD
+[2026-03-15 23:34:02]   Leverage: 1:100
+[2026-03-15 23:34:02]   Mode: Demo
+[2026-03-15 23:34:02] Symbol: EURUSD (suffix='')
+[2026-03-15 23:34:02]   Lot size: 1.0
+[2026-03-15 23:34:02]   Digits: 5, Point: 1e-05
+[2026-03-15 23:34:02]   Dry run: False
+[2026-03-15 23:34:04] Model loaded: best_eurusd_ml_v4.dill (v4 TRIPLE ENSEMBLE)
+[2026-03-15 23:34:04]   LightGBM + XGBoost + CNN-GRU Neural Network
+[2026-03-15 23:34:04]   Weights: LGB=0.4, XGB=0.3, NN=0.3
+[2026-03-15 23:34:04]   Features: 156
+[2026-03-15 23:34:04]   Config: TP=5 SL=7 conf=0.6
+[2026-03-15 23:34:04]   Trading: TP=5 SL=7 conf=0.6
+[2026-03-15 23:34:04]   Max hold: 24 bars (120 min)
+[2026-03-15 23:34:04] 
+Bot started. Waiting for market open...
+[2026-03-15 23:34:04] Trading 24hrs whenever market is open
+[2026-03-15 23:34:19] New bar: 2026-03-16 02:30:00+00:00 | Close=1.14302
+[2026-03-15 23:34:19]   Building features...
+[2026-03-15 23:34:19]   Features built: (120, 156)
+[2026-03-15 23:34:19]   Getting signal...
+[2026-03-15 23:35:04] New bar: 2026-03-16 02:35:00+00:00 | Close=1.14294
+[2026-03-15 23:35:04]   Building features...
+[2026-03-15 23:35:04]   Features built: (120, 156)
+[2026-03-15 23:35:04]   Getting signal...
+[2026-03-16 08:19:18] Connected to MT5
+[2026-03-16 08:19:18]   Account: 1521202534
+[2026-03-16 08:19:18]   Server:  FTMO-Demo2
+[2026-03-16 08:19:18]   Balance: 9788.40 USD
+[2026-03-16 08:19:18]   Leverage: 1:100
+[2026-03-16 08:19:18]   Mode: Demo
+[2026-03-16 08:19:18] Symbol: EURUSD (suffix='')
+[2026-03-16 08:19:18]   Lot size: 1.0
+[2026-03-16 08:19:18]   Digits: 5, Point: 1e-05
+[2026-03-16 08:19:18]   Dry run: False
+[2026-03-16 08:19:23] Model loaded: best_eurusd_ml_v4.dill (v4 TRIPLE ENSEMBLE)
+[2026-03-16 08:19:23]   LightGBM + XGBoost + CNN-GRU Neural Network
+[2026-03-16 08:19:23]   Weights: LGB=0.4, XGB=0.3, NN=0.3
+[2026-03-16 08:19:23]   Features: 156
+[2026-03-16 08:19:23]   Config: TP=5 SL=7 conf=0.6
+[2026-03-16 08:19:23]   Trading: TP=5 SL=7 conf=0.6
+[2026-03-16 08:19:23]   Max hold: 24 bars (120 min)
+[2026-03-16 08:19:23] 
+Bot started. Waiting for market open...
+[2026-03-16 08:19:23] Trading 24hrs whenever market is open
+[2026-03-16 08:19:38] New bar: 2026-03-16 11:15:00+00:00 | Close=1.14299
+[2026-03-16 08:19:38]   Building features...
+[2026-03-16 08:19:39]   Features built: (120, 156)
+[2026-03-16 08:19:39]   Getting signal...
+[2026-03-16 08:19:42] SIGNAL: SELL | conf=0.726 vs 0.443 | price=1.14299 | spread=0.1p
+[2026-03-16 08:19:42] ORDER: SELL 1.0 lot EURUSD @ 1.14300 SL=1.14370 TP=1.14250 (spread: 0.1p)
+[2026-03-16 08:20:12] New bar: 2026-03-16 11:20:00+00:00 | Close=1.14327
+[2026-03-16 08:20:12]   Building features...
+[2026-03-16 08:20:12]   Features built: (120, 156)
+[2026-03-16 08:20:12]   Getting signal...
+[2026-03-16 08:24:57] New bar: 2026-03-16 11:25:00+00:00 | Close=1.14433
+[2026-03-16 08:24:57]   Building features...
+[2026-03-16 08:24:57]   Features built: (120, 156)
+[2026-03-16 08:24:57]   Getting signal...
+[2026-03-16 08:24:57] SIGNAL: SELL | conf=0.727 vs 0.368 | price=1.14433 | spread=0.0p
+[2026-03-16 08:24:57] ORDER: SELL 1.0 lot EURUSD @ 1.14429 SL=1.14499 TP=1.14379 (spread: 0.0p)
+[2026-03-16 08:30:12] New bar: 2026-03-16 11:30:00+00:00 | Close=1.14429
+[2026-03-16 08:30:12]   Building features...
+[2026-03-16 08:30:12]   Features built: (120, 156)
+[2026-03-16 08:30:13]   Getting signal...
+[2026-03-16 08:34:58] New bar: 2026-03-16 11:35:00+00:00 | Close=1.14404
+[2026-03-16 08:34:58]   Building features...
+[2026-03-16 08:34:58]   Features built: (120, 156)
+[2026-03-16 08:34:58]   Getting signal...
+[2026-03-16 08:39:58] New bar: 2026-03-16 11:40:00+00:00 | Close=1.14382
+[2026-03-16 08:39:58]   Building features...
+[2026-03-16 08:39:58]   Features built: (120, 156)
+[2026-03-16 08:39:58]   Getting signal...
+[2026-03-16 08:44:58] New bar: 2026-03-16 11:45:00+00:00 | Close=1.14393
+[2026-03-16 08:44:58]   Building features...
+[2026-03-16 08:44:58]   Features built: (120, 156)
+[2026-03-16 08:44:58]   Getting signal...
+[2026-03-16 08:44:58] SIGNAL: SELL | conf=0.621 vs 0.496 | price=1.14393 | spread=0.1p
+[2026-03-16 08:44:59] ORDER: SELL 1.0 lot EURUSD @ 1.14393 SL=1.14463 TP=1.14343 (spread: 0.1p)
+[2026-03-16 08:49:59] New bar: 2026-03-16 11:50:00+00:00 | Close=1.14417
+[2026-03-16 08:49:59]   Building features...
+[2026-03-16 08:49:59]   Features built: (120, 156)
+[2026-03-16 08:49:59]   Getting signal...
+[2026-03-16 08:54:59] New bar: 2026-03-16 11:55:00+00:00 | Close=1.14428
+[2026-03-16 08:54:59]   Building features...
+[2026-03-16 08:54:59]   Features built: (120, 156)
+[2026-03-16 08:54:59]   Getting signal...
+[2026-03-16 14:18:00] Connected to MT5
+[2026-03-16 14:18:00]   Account: 1521202534
+[2026-03-16 14:18:00]   Server:  FTMO-Demo2
+[2026-03-16 14:18:00]   Balance: 9681.40 USD
+[2026-03-16 14:18:00]   Leverage: 1:100
+[2026-03-16 14:18:00]   Mode: Demo
+[2026-03-16 14:18:00] Symbol: EURUSD (suffix='')
+[2026-03-16 14:18:00]   Lot size: 1.0
+[2026-03-16 14:18:00]   Digits: 5, Point: 1e-05
+[2026-03-16 14:18:00]   Dry run: False
+[2026-03-16 14:18:01] Model loaded: best_eurusd_ml_v5.dill (v5_market_structure)
+[2026-03-16 14:18:01]   LightGBM + XGBoost ensemble
+[2026-03-16 14:18:01]   Features: 105
+[2026-03-16 14:18:01]   Config: TP=5 SL=7 conf=0.65
+[2026-03-16 14:18:01]   Trading: TP=5 SL=7 conf=0.65
+[2026-03-16 14:18:01]   Max hold: 24 bars (120 min)
+[2026-03-16 14:18:01] 
+Bot started. Trading 24hrs whenever market is open.
+[2026-03-16 14:18:01] Bars needed: 2000 (for S/R and key level calculation)
+[2026-03-16 14:18:16] New bar: 2026-03-16 17:15:00+00:00 | Close=1.14958
+[2026-03-16 14:18:16]   Building features (2000 bars)...
+[2026-03-16 14:18:16]   Features built: (2000, 105)
+[2026-03-16 14:18:16] SIGNAL: BUY | conf=0.872 vs 0.272 | price=1.14958 | spread=0.2p
+[2026-03-16 14:18:17] ORDER: BUY 1.0 lot EURUSD @ 1.14960 SL=1.14890 TP=1.15010 (spread: 0.2p)
+[2026-03-16 14:20:02] New bar: 2026-03-16 17:20:00+00:00 | Close=1.14931
+[2026-03-16 14:20:02]   Building features (2000 bars)...
+[2026-03-16 14:20:02]   Features built: (2000, 105)
+[2026-03-16 14:25:02] New bar: 2026-03-16 17:25:00+00:00 | Close=1.14969
+[2026-03-16 14:25:02]   Building features (2000 bars)...
+[2026-03-16 14:25:02]   Features built: (2000, 105)
+[2026-03-16 14:30:02] New bar: 2026-03-16 17:30:00+00:00 | Close=1.14952
+[2026-03-16 14:30:02]   Building features (2000 bars)...
+[2026-03-16 14:30:02]   Features built: (2000, 105)
+[2026-03-16 14:35:02] New bar: 2026-03-16 17:35:00+00:00 | Close=1.14886
+[2026-03-16 14:35:02]   Building features (2000 bars)...
+[2026-03-16 14:35:02]   Features built: (2000, 105)
+[2026-03-16 14:35:02] SIGNAL: BUY | conf=0.853 vs 0.183 | price=1.14886 | spread=0.0p
+[2026-03-16 14:35:03] ORDER: BUY 1.0 lot EURUSD @ 1.14887 SL=1.14817 TP=1.14937 (spread: 0.0p)
+[2026-03-16 14:40:03] New bar: 2026-03-16 17:40:00+00:00 | Close=1.14847
+[2026-03-16 14:40:03]   Building features (2000 bars)...
+[2026-03-16 14:40:03]   Features built: (2000, 105)
+[2026-03-16 14:45:03] New bar: 2026-03-16 17:45:00+00:00 | Close=1.14842
+[2026-03-16 14:45:03]   Building features (2000 bars)...
+[2026-03-16 14:45:03]   Features built: (2000, 105)
+[2026-03-16 14:50:03] New bar: 2026-03-16 17:50:00+00:00 | Close=1.14840
+[2026-03-16 14:50:03]   Building features (2000 bars)...
+[2026-03-16 14:50:03]   Features built: (2000, 105)
+[2026-03-16 14:50:03] SIGNAL: BUY | conf=0.710 vs 0.304 | price=1.14840 | spread=0.1p
+[2026-03-16 14:50:03] ORDER: BUY 1.0 lot EURUSD @ 1.14841 SL=1.14771 TP=1.14891 (spread: 0.1p)
+[2026-03-16 14:55:03] New bar: 2026-03-16 17:55:00+00:00 | Close=1.14888
+[2026-03-16 14:55:03]   Building features (2000 bars)...
+[2026-03-16 14:55:03]   Features built: (2000, 105)
+[2026-03-16 15:00:04] New bar: 2026-03-16 18:00:00+00:00 | Close=1.14888
+[2026-03-16 15:00:04]   Building features (2000 bars)...
+[2026-03-16 15:00:04]   Features built: (2000, 105)
+[2026-03-16 15:00:04] SIGNAL: BUY | conf=0.840 vs 0.210 | price=1.14888 | spread=0.1p
+[2026-03-16 15:00:04] ORDER: BUY 1.0 lot EURUSD @ 1.14889 SL=1.14819 TP=1.14939 (spread: 0.1p)
+[2026-03-16 15:05:04] New bar: 2026-03-16 18:05:00+00:00 | Close=1.14905
+[2026-03-16 15:05:04]   Building features (2000 bars)...
+[2026-03-16 15:05:04]   Features built: (2000, 105)
+[2026-03-16 15:10:19] New bar: 2026-03-16 18:10:00+00:00 | Close=1.14935
+[2026-03-16 15:10:19]   Building features (2000 bars)...
+[2026-03-16 15:10:19]   Features built: (2000, 105)
+[2026-03-16 15:10:20] SIGNAL: BUY | conf=0.796 vs 0.339 | price=1.14935 | spread=0.0p
+[2026-03-16 15:10:20] ORDER: BUY 1.0 lot EURUSD @ 1.14935 SL=1.14865 TP=1.14985 (spread: 0.0p)
+[2026-03-16 15:15:05] New bar: 2026-03-16 18:15:00+00:00 | Close=1.14971
+[2026-03-16 15:15:05]   Building features (2000 bars)...
+[2026-03-16 15:15:05]   Features built: (2000, 105)
+[2026-03-16 15:20:05] New bar: 2026-03-16 18:20:00+00:00 | Close=1.14967
+[2026-03-16 15:20:05]   Building features (2000 bars)...
+[2026-03-16 15:20:05]   Features built: (2000, 105)
+[2026-03-16 15:20:05] SIGNAL: BUY | conf=0.729 vs 0.406 | price=1.14967 | spread=0.3p
+[2026-03-16 15:20:05] ORDER: BUY 1.0 lot EURUSD @ 1.14974 SL=1.14904 TP=1.15024 (spread: 0.3p)
+[2026-03-16 15:21:09] Connected to MT5
+[2026-03-16 15:21:09]   Account: 1521202534
+[2026-03-16 15:21:09]   Server:  FTMO-Demo2
+[2026-03-16 15:21:09]   Balance: 9660.90 USD
+[2026-03-16 15:21:09]   Leverage: 1:100
+[2026-03-16 15:21:09]   Mode: Demo
+[2026-03-16 15:21:09] Symbol: EURUSD (suffix='')
+[2026-03-16 15:21:09]   Lot size: 0.1
+[2026-03-16 15:21:09]   Digits: 5, Point: 1e-05
+[2026-03-16 15:21:09]   Dry run: True
+[2026-03-16 15:21:11] Model loaded: best_eurusd_ml_v5.dill (v5_market_structure)
+[2026-03-16 15:21:11]   LightGBM + XGBoost ensemble
+[2026-03-16 15:21:11]   Features: 105
+[2026-03-16 15:21:11]   Config: TP=5 SL=7 conf=0.65
+[2026-03-16 15:21:11]   Trading: TP=5 SL=7 conf=0.65
+[2026-03-16 15:21:11]   Max hold: 24 bars (120 min)
+[2026-03-16 15:21:11] 
+Bot started. Trading 24hrs whenever market is open.
+[2026-03-16 15:21:11] Bars needed: 2000 (for S/R and key level calculation)
+[2026-03-16 15:21:26] New bar: 2026-03-16 18:20:00+00:00 | Close=1.14974
+[2026-03-16 15:21:26]   Building features (2000 bars)...
+[2026-03-16 15:21:26]   Features built: (2000, 105)
+[2026-03-16 15:23:22] Connected to MT5
+[2026-03-16 15:23:22]   Account: 1521202534
+[2026-03-16 15:23:22]   Server:  FTMO-Demo2
+[2026-03-16 15:23:22]   Balance: 9660.90 USD
+[2026-03-16 15:23:22]   Leverage: 1:100
+[2026-03-16 15:23:22]   Mode: Demo
+[2026-03-16 15:23:22] Symbol: EURUSD (suffix='')
+[2026-03-16 15:23:22]   Lot size: 1.0
+[2026-03-16 15:23:22]   Digits: 5, Point: 1e-05
+[2026-03-16 15:23:22]   Dry run: False
+[2026-03-16 15:23:24] Model loaded: best_eurusd_ml_v5.dill (v5_market_structure)
+[2026-03-16 15:23:24]   LightGBM + XGBoost ensemble
+[2026-03-16 15:23:24]   Features: 105
+[2026-03-16 15:23:24]   Config: TP=5 SL=7 conf=0.65
+[2026-03-16 15:23:24]   Trading: TP=5 SL=7 conf=0.65
+[2026-03-16 15:23:24]   Max hold: 24 bars (120 min)
+[2026-03-16 15:23:24] 
+Bot started. Trading 24hrs whenever market is open.
+[2026-03-16 15:23:24] Bars needed: 2000 (for S/R and key level calculation)
+[2026-03-16 15:23:39] New bar: 2026-03-16 18:20:00+00:00 | Close=1.14976
+[2026-03-16 15:23:39]   Building features (2000 bars)...
+[2026-03-16 15:23:39]   Features built: (2000, 105)
+[2026-03-16 15:25:09] New bar: 2026-03-16 18:25:00+00:00 | Close=1.14974
+[2026-03-16 15:25:09]   Building features (2000 bars)...
+[2026-03-16 15:25:09]   Features built: (2000, 105)
+[2026-03-16 15:30:09] New bar: 2026-03-16 18:30:00+00:00 | Close=1.14923
+[2026-03-16 15:30:09]   Building features (2000 bars)...
+[2026-03-16 15:30:09]   Features built: (2000, 105)
+[2026-03-16 15:35:10] New bar: 2026-03-16 18:35:00+00:00 | Close=1.14951
+[2026-03-16 15:35:10]   Building features (2000 bars)...
+[2026-03-16 15:35:10]   Features built: (2000, 105)
+[2026-03-16 15:35:10]   In LONG for 4 bars, PnL: $-23.00
+[2026-03-16 15:40:10] New bar: 2026-03-16 18:40:00+00:00 | Close=1.14987
+[2026-03-16 15:40:10]   Building features (2000 bars)...
+[2026-03-16 15:40:10]   Features built: (2000, 105)
+[2026-03-16 15:45:10] New bar: 2026-03-16 18:45:00+00:00 | Close=1.14948
+[2026-03-16 15:45:10]   Building features (2000 bars)...
+[2026-03-16 15:45:10]   Features built: (2000, 105)
+[2026-03-16 15:50:10] New bar: 2026-03-16 18:50:00+00:00 | Close=1.14946
+[2026-03-16 15:50:10]   Building features (2000 bars)...
+[2026-03-16 15:50:10]   Features built: (2000, 105)
+[2026-03-16 15:55:10] New bar: 2026-03-16 18:55:00+00:00 | Close=1.14825
+[2026-03-16 15:55:10]   Building features (2000 bars)...
+[2026-03-16 15:55:10]   Features built: (2000, 105)
+[2026-03-16 15:55:11] SIGNAL: BUY | conf=0.840 vs 0.305 | price=1.14825 | spread=0.2p
+[2026-03-16 15:55:11] ORDER: BUY 1.0 lot EURUSD @ 1.14827 SL=1.14757 TP=1.14877 (spread: 0.2p)
+[2026-03-16 16:00:11] New bar: 2026-03-16 19:00:00+00:00 | Close=1.14856
+[2026-03-16 16:00:11]   Building features (2000 bars)...
+[2026-03-16 16:00:11]   Features built: (2000, 105)
+[2026-03-16 16:05:11] New bar: 2026-03-16 19:05:00+00:00 | Close=1.14892
+[2026-03-16 16:05:11]   Building features (2000 bars)...
+[2026-03-16 16:05:11]   Features built: (2000, 105)
+[2026-03-16 16:10:11] New bar: 2026-03-16 19:10:00+00:00 | Close=1.14914
+[2026-03-16 16:10:11]   Building features (2000 bars)...
+[2026-03-16 16:10:11]   Features built: (2000, 105)
+[2026-03-16 16:15:12] New bar: 2026-03-16 19:15:00+00:00 | Close=1.14906
+[2026-03-16 16:15:12]   Building features (2000 bars)...
+[2026-03-16 16:15:12]   Features built: (2000, 105)
+[2026-03-16 16:20:12] New bar: 2026-03-16 19:20:00+00:00 | Close=1.14906
+[2026-03-16 16:20:12]   Building features (2000 bars)...
+[2026-03-16 16:20:12]   Features built: (2000, 105)
+[2026-03-16 16:25:12] New bar: 2026-03-16 19:25:00+00:00 | Close=1.14804
+[2026-03-16 16:25:12]   Building features (2000 bars)...
+[2026-03-16 16:25:12]   Features built: (2000, 105)
+[2026-03-16 16:30:12] New bar: 2026-03-16 19:30:00+00:00 | Close=1.14797
+[2026-03-16 16:30:12]   Building features (2000 bars)...
+[2026-03-16 16:30:13]   Features built: (2000, 105)
+[2026-03-16 16:35:13] New bar: 2026-03-16 19:35:00+00:00 | Close=1.14802
+[2026-03-16 16:35:13]   Building features (2000 bars)...
+[2026-03-16 16:35:13]   Features built: (2000, 105)
+[2026-03-16 16:40:13] New bar: 2026-03-16 19:40:00+00:00 | Close=1.14893
+[2026-03-16 16:40:13]   Building features (2000 bars)...
+[2026-03-16 16:40:13]   Features built: (2000, 105)
+[2026-03-16 16:45:13] New bar: 2026-03-16 19:45:00+00:00 | Close=1.14915
+[2026-03-16 16:45:13]   Building features (2000 bars)...
+[2026-03-16 16:45:13]   Features built: (2000, 105)
+[2026-03-16 16:50:14] New bar: 2026-03-16 19:50:00+00:00 | Close=1.14959
+[2026-03-16 16:50:14]   Building features (2000 bars)...
+[2026-03-16 16:50:14]   Features built: (2000, 105)
+[2026-03-16 16:50:14] SIGNAL: SELL | conf=0.724 vs 0.309 | price=1.14959 | spread=0.1p
+[2026-03-16 16:50:14] ORDER: SELL 1.0 lot EURUSD @ 1.14959 SL=1.15029 TP=1.14909 (spread: 0.1p)
+[2026-03-16 16:55:14] New bar: 2026-03-16 19:55:00+00:00 | Close=1.14983
+[2026-03-16 16:55:14]   Building features (2000 bars)...
+[2026-03-16 16:55:14]   Features built: (2000, 105)
+[2026-03-16 16:59:59] New bar: 2026-03-16 20:00:00+00:00 | Close=1.14938
+[2026-03-16 16:59:59]   Building features (2000 bars)...
+[2026-03-16 16:59:59]   Features built: (2000, 105)
+[2026-03-16 17:05:00] New bar: 2026-03-16 20:05:00+00:00 | Close=1.14992
+[2026-03-16 17:05:00]   Building features (2000 bars)...
+[2026-03-16 17:05:00]   Features built: (2000, 105)
+[2026-03-16 17:05:00] SIGNAL: SELL | conf=0.782 vs 0.208 | price=1.14992 | spread=0.1p
+[2026-03-16 17:05:00] ORDER: SELL 1.0 lot EURUSD @ 1.14992 SL=1.15062 TP=1.14942 (spread: 0.1p)
+[2026-03-16 17:10:00] New bar: 2026-03-16 20:10:00+00:00 | Close=1.14989
+[2026-03-16 17:10:00]   Building features (2000 bars)...
+[2026-03-16 17:10:00]   Features built: (2000, 105)
+[2026-03-16 17:15:00] New bar: 2026-03-16 20:15:00+00:00 | Close=1.14999
+[2026-03-16 17:15:00]   Building features (2000 bars)...
+[2026-03-16 17:15:00]   Features built: (2000, 105)
+[2026-03-16 17:20:00] New bar: 2026-03-16 20:20:00+00:00 | Close=1.14979
+[2026-03-16 17:20:00]   Building features (2000 bars)...
+[2026-03-16 17:20:00]   Features built: (2000, 105)
+[2026-03-16 17:25:00] New bar: 2026-03-16 20:25:00+00:00 | Close=1.14986
+[2026-03-16 17:25:00]   Building features (2000 bars)...
+[2026-03-16 17:25:00]   Features built: (2000, 105)
+[2026-03-16 17:25:01]   In SHORT for 4 bars, PnL: $5.00
+[2026-03-16 17:30:01] New bar: 2026-03-16 20:30:00+00:00 | Close=1.14973
+[2026-03-16 17:30:01]   Building features (2000 bars)...
+[2026-03-16 17:30:01]   Features built: (2000, 105)
+[2026-03-16 17:35:01] New bar: 2026-03-16 20:35:00+00:00 | Close=1.14968
+[2026-03-16 17:35:01]   Building features (2000 bars)...
+[2026-03-16 17:35:01]   Features built: (2000, 105)
+[2026-03-16 17:40:01] New bar: 2026-03-16 20:40:00+00:00 | Close=1.14940
+[2026-03-16 17:40:01]   Building features (2000 bars)...
+[2026-03-16 17:40:01]   Features built: (2000, 105)
+[2026-03-16 17:45:01] New bar: 2026-03-16 20:45:00+00:00 | Close=1.14945
+[2026-03-16 17:45:01]   Building features (2000 bars)...
+[2026-03-16 17:45:01]   Features built: (2000, 105)
+[2026-03-16 17:50:01] New bar: 2026-03-16 20:50:00+00:00 | Close=1.14926
+[2026-03-16 17:50:01]   Building features (2000 bars)...
+[2026-03-16 17:50:02]   Features built: (2000, 105)
+[2026-03-16 17:55:02] New bar: 2026-03-16 20:55:00+00:00 | Close=1.14923
+[2026-03-16 17:55:02]   Building features (2000 bars)...
+[2026-03-16 17:55:02]   Features built: (2000, 105)
+[2026-03-16 18:00:02] New bar: 2026-03-16 21:00:00+00:00 | Close=1.14927
+[2026-03-16 18:00:02]   Building features (2000 bars)...
+[2026-03-16 18:00:02]   Features built: (2000, 105)
+[2026-03-16 18:05:02] New bar: 2026-03-16 21:05:00+00:00 | Close=1.14995
+[2026-03-16 18:05:02]   Building features (2000 bars)...
+[2026-03-16 18:05:02]   Features built: (2000, 105)
+[2026-03-16 18:05:02] SIGNAL: SELL | conf=0.691 vs 0.256 | price=1.14995 | spread=0.3p
+[2026-03-16 18:05:03] ORDER: SELL 1.0 lot EURUSD @ 1.14995 SL=1.15065 TP=1.14945 (spread: 0.3p)
+[2026-03-16 18:10:03] New bar: 2026-03-16 21:10:00+00:00 | Close=1.15048
+[2026-03-16 18:10:03]   Building features (2000 bars)...
+[2026-03-16 18:10:03]   Features built: (2000, 105)
+[2026-03-16 18:15:03] New bar: 2026-03-16 21:15:00+00:00 | Close=1.15053
+[2026-03-16 18:15:03]   Building features (2000 bars)...
+[2026-03-16 18:15:03]   Features built: (2000, 105)
+[2026-03-16 18:20:03] New bar: 2026-03-16 21:20:00+00:00 | Close=1.15069
+[2026-03-16 18:20:03]   Building features (2000 bars)...
+[2026-03-16 18:20:03]   Features built: (2000, 105)
+[2026-03-16 18:25:03] New bar: 2026-03-16 21:25:00+00:00 | Close=1.15124
+[2026-03-16 18:25:03]   Building features (2000 bars)...
+[2026-03-16 18:25:03]   Features built: (2000, 105)
+[2026-03-16 18:30:04] New bar: 2026-03-16 21:30:00+00:00 | Close=1.15209
+[2026-03-16 18:30:04]   Building features (2000 bars)...
+[2026-03-16 18:30:04]   Features built: (2000, 105)
+[2026-03-16 18:34:55] Connected to MT5
+[2026-03-16 18:34:55]   Account: 1521202534
+[2026-03-16 18:34:55]   Server:  FTMO-Demo2
+[2026-03-16 18:34:55]   Balance: 9524.40 USD
+[2026-03-16 18:34:55]   Leverage: 1:100
+[2026-03-16 18:34:55]   Mode: Demo
+[2026-03-16 18:34:55] Symbol: EURUSD (suffix='')
+[2026-03-16 18:34:55]   Lot size: 1.0
+[2026-03-16 18:34:55]   Digits: 5, Point: 1e-05
+[2026-03-16 18:34:55]   Dry run: False
+[2026-03-16 18:35:01] Model loaded: best_eurusd_ml_v5.dill (v5_market_structure)
+[2026-03-16 18:35:01]   LightGBM + XGBoost ensemble
+[2026-03-16 18:35:01]   Features: 105
+[2026-03-16 18:35:01]   Config: TP=5 SL=7 conf=0.65
+[2026-03-16 18:35:01]   Trading: TP=5 SL=3 conf=0.65
+[2026-03-16 18:35:01]   Max hold: 24 bars (120 min)
+[2026-03-16 18:35:01] 
+Bot started. Trading 24hrs whenever market is open.
+[2026-03-16 18:35:01] Bars needed: 2000 (for S/R and key level calculation)
+[2026-03-16 18:35:16] New bar: 2026-03-16 21:35:00+00:00 | Close=1.15203
+[2026-03-16 18:35:16]   Building features (2000 bars)...
+[2026-03-16 18:35:16]   Features built: (2000, 105)
+[2026-03-16 18:40:16] New bar: 2026-03-16 21:40:00+00:00 | Close=1.15218
+[2026-03-16 18:40:16]   Building features (2000 bars)...
+[2026-03-16 18:40:16]   Features built: (2000, 105)
+[2026-03-16 20:30:11] Connected to MT5
+[2026-03-16 20:30:11]   Account: 1521202534
+[2026-03-16 20:30:11]   Server:  FTMO-Demo2
+[2026-03-16 20:30:11]   Balance: 9524.40 USD
+[2026-03-16 20:30:11]   Leverage: 1:100
+[2026-03-16 20:30:11]   Mode: Demo
+[2026-03-16 20:30:11] Symbol: EURUSD (suffix='')
+[2026-03-16 20:30:11]   Lot size: 0.1
+[2026-03-16 20:30:11]   Digits: 5, Point: 1e-05
+[2026-03-16 20:30:11]   Dry run: True
+[2026-03-16 20:30:13] Model loaded: best_eurusd_ml_v6.dill (v6_bb_context)
+[2026-03-16 20:30:13]   LightGBM + XGBoost ensemble
+[2026-03-16 20:30:13]   Features: 39
+[2026-03-16 20:30:13]   Config: TP=4 SL=3 conf=0.6
+[2026-03-16 20:30:13]   Trading: TP=4 SL=3 conf=0.6
+[2026-03-16 20:30:13]   Max hold: 24 bars (120 min)
+[2026-03-16 20:30:13] 
+Bot started. Trading 24hrs whenever market is open.
+[2026-03-16 20:30:13] Bars needed: 200 (BB context features)
+[2026-03-16 20:30:28] New bar: 2026-03-16 23:30:00+00:00 | Close=1.15058
+[2026-03-16 20:30:28]   Building features (200 bars)...
+[2026-03-16 20:30:28]   Features built: (200, 39)
+[2026-03-16 20:30:56] Connected to MT5
+[2026-03-16 20:30:56]   Account: 1521202534
+[2026-03-16 20:30:56]   Server:  FTMO-Demo2
+[2026-03-16 20:30:56]   Balance: 9524.40 USD
+[2026-03-16 20:30:56]   Leverage: 1:100
+[2026-03-16 20:30:56]   Mode: Demo
+[2026-03-16 20:30:56] Symbol: EURUSD (suffix='')
+[2026-03-16 20:30:56]   Lot size: 1.0
+[2026-03-16 20:30:56]   Digits: 5, Point: 1e-05
+[2026-03-16 20:30:56]   Dry run: False
+[2026-03-16 20:30:58] Model loaded: best_eurusd_ml_v6.dill (v6_bb_context)
+[2026-03-16 20:30:58]   LightGBM + XGBoost ensemble
+[2026-03-16 20:30:58]   Features: 39
+[2026-03-16 20:30:58]   Config: TP=4 SL=3 conf=0.6
+[2026-03-16 20:30:58]   Trading: TP=4 SL=3 conf=0.6
+[2026-03-16 20:30:58]   Max hold: 24 bars (120 min)
+[2026-03-16 20:30:58] 
+Bot started. Trading 24hrs whenever market is open.
+[2026-03-16 20:30:58] Bars needed: 200 (BB context features)
+[2026-03-16 20:31:13] New bar: 2026-03-16 23:30:00+00:00 | Close=1.15058
+[2026-03-16 20:31:13]   Building features (200 bars)...
+[2026-03-16 20:31:13]   Features built: (200, 39)
+[2026-03-16 20:35:13] New bar: 2026-03-16 23:35:00+00:00 | Close=1.15051
+[2026-03-16 20:35:13]   Building features (200 bars)...
+[2026-03-16 20:35:13]   Features built: (200, 39)
+[2026-03-16 20:40:13] New bar: 2026-03-16 23:40:00+00:00 | Close=1.15056
+[2026-03-16 20:40:13]   Building features (200 bars)...
+[2026-03-16 20:40:13]   Features built: (200, 39)
+[2026-03-16 20:45:14] New bar: 2026-03-16 23:45:00+00:00 | Close=1.15053
+[2026-03-16 20:45:14]   Building features (200 bars)...
+[2026-03-16 20:45:14]   Features built: (200, 39)
+[2026-03-16 20:50:14] New bar: 2026-03-16 23:50:00+00:00 | Close=1.15055
+[2026-03-16 20:50:14]   Building features (200 bars)...
+[2026-03-16 20:50:14]   Features built: (200, 39)
+[2026-03-16 21:05:54] Connected to MT5
+[2026-03-16 21:05:54]   Account: 1521202534
+[2026-03-16 21:05:54]   Server:  FTMO-Demo2
+[2026-03-16 21:05:54]   Balance: 9524.40 USD
+[2026-03-16 21:05:54]   Leverage: 1:100
+[2026-03-16 21:05:54]   Mode: Demo
+[2026-03-16 21:05:54] Symbol: EURUSD (suffix='')
+[2026-03-16 21:05:54]   Lot size: 1.0
+[2026-03-16 21:05:54]   Digits: 5, Point: 1e-05
+[2026-03-16 21:05:54]   Dry run: False
+[2026-03-16 21:06:00] Model loaded: best_eurusd_ml_v6.dill (v6_bb_context)
+[2026-03-16 21:06:00]   LightGBM + XGBoost ensemble
+[2026-03-16 21:06:00]   Features: 39
+[2026-03-16 21:06:00]   Config: TP=4 SL=3 conf=0.6
+[2026-03-16 21:06:00]   Trading: TP=4 SL=3 conf=0.6
+[2026-03-16 21:06:00]   Max hold: 24 bars (120 min)
+[2026-03-16 21:06:00] 
+Bot started. Trading 24hrs whenever market is open.
+[2026-03-16 21:06:00] Bars needed: 200 (BB context features)
+[2026-03-16 21:06:15] New bar: 2026-03-17 00:05:00+00:00 | Close=1.15045
+[2026-03-16 21:06:15]   Building features (200 bars)...
+[2026-03-16 21:06:15]   Features built: (200, 39)
+[2026-03-16 21:10:15] New bar: 2026-03-17 00:10:00+00:00 | Close=1.15047
+[2026-03-16 21:10:15]   Building features (200 bars)...
+[2026-03-16 21:10:15]   Features built: (200, 39)
+[2026-03-16 21:15:00] New bar: 2026-03-17 00:15:00+00:00 | Close=1.15061
+[2026-03-16 21:15:00]   Building features (200 bars)...
+[2026-03-16 21:15:00]   Features built: (200, 39)
+[2026-03-16 21:20:01] New bar: 2026-03-17 00:20:00+00:00 | Close=1.15072
+[2026-03-16 21:20:01]   Building features (200 bars)...
+[2026-03-16 21:20:01]   Features built: (200, 39)
+[2026-03-16 21:25:16] New bar: 2026-03-17 00:25:00+00:00 | Close=1.15065
+[2026-03-16 21:25:16]   Building features (200 bars)...
+[2026-03-16 21:25:16]   Features built: (200, 39)
+[2026-03-16 21:30:16] New bar: 2026-03-17 00:30:00+00:00 | Close=1.15064
+[2026-03-16 21:30:16]   Building features (200 bars)...
+[2026-03-16 21:30:16]   Features built: (200, 39)
+[2026-03-16 21:35:16] New bar: 2026-03-17 00:35:00+00:00 | Close=1.15063
+[2026-03-16 21:35:16]   Building features (200 bars)...
+[2026-03-16 21:35:16]   Features built: (200, 39)
+[2026-03-16 21:40:17] New bar: 2026-03-17 00:40:00+00:00 | Close=1.15064
+[2026-03-16 21:40:17]   Building features (200 bars)...
+[2026-03-16 21:40:17]   Features built: (200, 39)
+[2026-03-16 21:45:02] New bar: 2026-03-17 00:45:00+00:00 | Close=1.15070
+[2026-03-16 21:45:02]   Building features (200 bars)...
+[2026-03-16 21:45:02]   Features built: (200, 39)
+[2026-03-16 21:50:02] New bar: 2026-03-17 00:50:00+00:00 | Close=1.15068
+[2026-03-16 21:50:02]   Building features (200 bars)...
+[2026-03-16 21:50:02]   Features built: (200, 39)
+[2026-03-16 21:55:17] New bar: 2026-03-17 00:55:00+00:00 | Close=1.15071
+[2026-03-16 21:55:17]   Building features (200 bars)...
+[2026-03-16 21:55:17]   Features built: (200, 39)
+[2026-03-16 22:00:03] New bar: 2026-03-17 01:00:00+00:00 | Close=1.15039
+[2026-03-16 22:00:03]   Building features (200 bars)...
+[2026-03-16 22:00:03]   Features built: (200, 39)
+[2026-03-16 22:05:03] New bar: 2026-03-17 01:05:00+00:00 | Close=1.15034
+[2026-03-16 22:05:03]   Building features (200 bars)...
+[2026-03-16 22:05:03]   Features built: (200, 39)
+[2026-03-16 22:10:10] Connected to MT5
+[2026-03-16 22:10:10]   Account: 1521202534
+[2026-03-16 22:10:10]   Server:  FTMO-Demo2
+[2026-03-16 22:10:10]   Balance: 9524.40 USD
+[2026-03-16 22:10:10]   Leverage: 1:100
+[2026-03-16 22:10:10]   Mode: Demo
+[2026-03-16 22:10:10] Symbol: EURUSD (suffix='')
+[2026-03-16 22:10:10]   Lot size: 0.1
+[2026-03-16 22:10:10]   Digits: 5, Point: 1e-05
+[2026-03-16 22:10:10]   Dry run: False
+[2026-03-16 22:10:10] Model loaded: best_eurusd_ml_v6.dill (v6_bb_context)
+[2026-03-16 22:10:10]   LightGBM + XGBoost ensemble
+[2026-03-16 22:10:10]   Features: 39
+[2026-03-16 22:10:10]   Config: TP=4 SL=3 conf=0.6
+[2026-03-16 22:10:10]   Trading: TP=4 SL=3 conf=0.6
+[2026-03-16 22:10:10]   Max hold: 24 bars (120 min)
+[2026-03-16 22:10:10] 
+Bot started. Trading 24hrs whenever market is open.
+[2026-03-16 22:10:10] Bars needed: 200 (BB context features)
+[2026-03-16 22:10:25] New bar: 2026-03-17 01:10:00+00:00 | Close=1.15043
+[2026-03-16 22:10:25]   Building features (200 bars)...
+[2026-03-16 22:10:25]   Features built: (200, 39)
+[2026-03-16 22:49:04] Connected to MT5
+[2026-03-16 22:49:04]   Account: 1521202534
+[2026-03-16 22:49:04]   Server:  FTMO-Demo2
+[2026-03-16 22:49:04]   Balance: 9524.40 USD
+[2026-03-16 22:49:04]   Leverage: 1:100
+[2026-03-16 22:49:04]   Mode: Demo
+[2026-03-16 22:49:04] Symbol: EURUSD (suffix='')
+[2026-03-16 22:49:04]   Lot size: 1.0
+[2026-03-16 22:49:04]   Digits: 5, Point: 1e-05
+[2026-03-16 22:49:04]   Dry run: False
+[2026-03-16 22:49:05] Model loaded: best_eurusd_ml_v6.dill (v6_bb_context)
+[2026-03-16 22:49:05]   LightGBM + XGBoost ensemble
+[2026-03-16 22:49:05]   Features: 39
+[2026-03-16 22:49:05]   Config: TP=4 SL=3 conf=0.6
+[2026-03-16 22:49:05]   Trading: TP=4 SL=3 conf=0.6
+[2026-03-16 22:49:05]   Max hold: 24 bars (120 min)
+[2026-03-16 22:49:05] 
+Bot started. Trading 24hrs whenever market is open.
+[2026-03-16 22:49:05] Bars needed: 200 (BB context features)
+[2026-03-16 22:49:20] New bar: 2026-03-17 01:45:00+00:00 | Close=1.15000
+[2026-03-16 22:49:20]   Building features (200 bars)...
+[2026-03-16 22:49:20]   Features built: (200, 39)
+[2026-03-16 22:50:05] New bar: 2026-03-17 01:50:00+00:00 | Close=1.14999
+[2026-03-16 22:50:05]   Building features (200 bars)...
+[2026-03-16 22:50:05]   Features built: (200, 39)
+[2026-03-16 22:50:13] Connected to MT5
+[2026-03-16 22:50:13]   Account: 1521202534
+[2026-03-16 22:50:13]   Server:  FTMO-Demo2
+[2026-03-16 22:50:13]   Balance: 9524.40 USD
+[2026-03-16 22:50:13]   Leverage: 1:100
+[2026-03-16 22:50:13]   Mode: Demo
+[2026-03-16 22:50:13] Symbol: EURUSD (suffix='')
+[2026-03-16 22:50:13]   Lot size: 1.0
+[2026-03-16 22:50:13]   Digits: 5, Point: 1e-05
+[2026-03-16 22:50:13]   Dry run: False
+[2026-03-16 22:50:14] Model loaded: best_eurusd_ml_v6.dill (v6_bb_context)
+[2026-03-16 22:50:14]   LightGBM + XGBoost ensemble
+[2026-03-16 22:50:14]   Features: 39
+[2026-03-16 22:50:14]   Config: TP=4 SL=3 conf=0.6
+[2026-03-16 22:50:14]   Trading: TP=4 SL=3 conf=0.6
+[2026-03-16 22:50:14]   Max hold: 24 bars (120 min)
+[2026-03-16 22:50:14] 
+Bot started. Trading 24hrs whenever market is open.
+[2026-03-16 22:50:14] Bars needed: 200 (BB context features)
+[2026-03-16 22:50:29] New bar: 2026-03-17 01:50:00+00:00 | Close=1.14998
+[2026-03-16 22:50:29]   Building features (200 bars)...
+[2026-03-16 22:50:29]   Features built: (200, 39)
+[2026-03-16 22:55:05] New bar: 2026-03-17 01:55:00+00:00 | Close=1.14990
+[2026-03-16 22:55:05]   Building features (200 bars)...
+[2026-03-16 22:55:05]   Features built: (200, 39)
+[2026-03-16 22:55:14] New bar: 2026-03-17 01:55:00+00:00 | Close=1.14989
+[2026-03-16 22:55:14]   Building features (200 bars)...
+[2026-03-16 22:55:14]   Features built: (200, 39)
+[2026-03-16 22:59:59] New bar: 2026-03-17 02:00:00+00:00 | Close=1.14989
+[2026-03-16 22:59:59]   Building features (200 bars)...
+[2026-03-16 22:59:59]   Features built: (200, 39)
+[2026-03-16 23:00:06] New bar: 2026-03-17 02:00:00+00:00 | Close=1.14984
+[2026-03-16 23:00:06]   Building features (200 bars)...
+[2026-03-16 23:00:06]   Features built: (200, 39)
+[2026-03-16 23:04:59] New bar: 2026-03-17 02:05:00+00:00 | Close=1.14981
+[2026-03-16 23:04:59]   Building features (200 bars)...
+[2026-03-16 23:04:59]   Features built: (200, 39)
+[2026-03-16 23:05:06] New bar: 2026-03-17 02:05:00+00:00 | Close=1.14985
+[2026-03-16 23:05:06]   Building features (200 bars)...
+[2026-03-16 23:05:06]   Features built: (200, 39)
+[2026-03-16 23:10:06] New bar: 2026-03-17 02:10:00+00:00 | Close=1.14973
+[2026-03-16 23:10:06]   Building features (200 bars)...
+[2026-03-16 23:10:06]   Features built: (200, 39)
+[2026-03-16 23:10:15] New bar: 2026-03-17 02:10:00+00:00 | Close=1.14973
+[2026-03-16 23:10:15]   Building features (200 bars)...
+[2026-03-16 23:10:15]   Features built: (200, 39)
+[2026-03-16 23:15:06] New bar: 2026-03-17 02:15:00+00:00 | Close=1.14963
+[2026-03-16 23:15:06]   Building features (200 bars)...
+[2026-03-16 23:15:06]   Features built: (200, 39)
+[2026-03-16 23:15:15] New bar: 2026-03-17 02:15:00+00:00 | Close=1.14963
+[2026-03-16 23:15:15]   Building features (200 bars)...
+[2026-03-16 23:15:15]   Features built: (200, 39)
+[2026-03-16 23:20:23] Connected to MT5
+[2026-03-16 23:20:23]   Account: 1521202534
+[2026-03-16 23:20:23]   Server:  FTMO-Demo2
+[2026-03-16 23:20:23]   Balance: 9524.40 USD
+[2026-03-16 23:20:23]   Leverage: 1:100
+[2026-03-16 23:20:23]   Mode: Demo
+[2026-03-16 23:20:23] Symbol: EURUSD (suffix='')
+[2026-03-16 23:20:23]   Lot size: 1.0
+[2026-03-16 23:20:23]   Digits: 5, Point: 1e-05
+[2026-03-16 23:20:23]   Dry run: False
+[2026-03-16 23:20:25] Model loaded: best_eurusd_ml_v6.dill (v6_bb_context)
+[2026-03-16 23:20:25]   LightGBM + XGBoost ensemble
+[2026-03-16 23:20:25]   Features: 39
+[2026-03-16 23:20:25]   Config: TP=4 SL=3 conf=0.6
+[2026-03-16 23:20:25]   Trading: TP=4 SL=3 conf=0.6
+[2026-03-16 23:20:25]   Max hold: 24 bars (120 min)
+[2026-03-16 23:20:25] 
+Bot started. Trading 24hrs whenever market is open.
+[2026-03-16 23:20:25] Bars needed: 200 (BB context features)
+[2026-03-16 23:20:40] New bar: 2026-03-17 02:20:00+00:00 | Close=1.14961
+[2026-03-16 23:20:40]   Building features (200 bars)...
+[2026-03-16 23:20:40]   Features built: (200, 39)
+[2026-03-16 23:25:10] New bar: 2026-03-17 02:25:00+00:00 | Close=1.14959
+[2026-03-16 23:25:10]   Building features (200 bars)...
+[2026-03-16 23:25:10]   Features built: (200, 39)
+[2026-03-16 23:30:10] New bar: 2026-03-17 02:30:00+00:00 | Close=1.14967
+[2026-03-16 23:30:10]   Building features (200 bars)...
+[2026-03-16 23:30:10]   Features built: (200, 39)
+[2026-03-16 23:35:10] New bar: 2026-03-17 02:35:00+00:00 | Close=1.14968
+[2026-03-16 23:35:10]   Building features (200 bars)...
+[2026-03-16 23:35:10]   Features built: (200, 39)
+[2026-03-16 23:40:11] New bar: 2026-03-17 02:40:00+00:00 | Close=1.14984
+[2026-03-16 23:40:11]   Building features (200 bars)...
+[2026-03-16 23:40:11]   Features built: (200, 39)
+[2026-03-16 23:45:11] New bar: 2026-03-17 02:45:00+00:00 | Close=1.14968
+[2026-03-16 23:45:11]   Building features (200 bars)...
+[2026-03-16 23:45:11]   Features built: (200, 39)
+[2026-03-16 23:50:11] New bar: 2026-03-17 02:50:00+00:00 | Close=1.14995
+[2026-03-16 23:50:11]   Building features (200 bars)...
+[2026-03-16 23:50:11]   Features built: (200, 39)
+[2026-03-16 23:55:11] New bar: 2026-03-17 02:55:00+00:00 | Close=1.14989
+[2026-03-16 23:55:11]   Building features (200 bars)...
+[2026-03-16 23:55:11]   Features built: (200, 39)
+[2026-03-17 00:00:11] New bar: 2026-03-17 03:00:00+00:00 | Close=1.14982
+[2026-03-17 00:00:11]   Building features (200 bars)...
+[2026-03-17 00:00:11]   Features built: (200, 39)
+[2026-03-17 00:05:12] New bar: 2026-03-17 03:05:00+00:00 | Close=1.14945
+[2026-03-17 00:05:12]   Building features (200 bars)...
+[2026-03-17 00:05:12]   Features built: (200, 39)
+[2026-03-17 00:10:12] New bar: 2026-03-17 03:10:00+00:00 | Close=1.14928
+[2026-03-17 00:10:12]   Building features (200 bars)...
+[2026-03-17 00:10:12]   Features built: (200, 39)
+[2026-03-17 00:15:12] New bar: 2026-03-17 03:15:00+00:00 | Close=1.14929
+[2026-03-17 00:15:12]   Building features (200 bars)...
+[2026-03-17 00:15:12]   Features built: (200, 39)
+[2026-03-17 00:20:12] New bar: 2026-03-17 03:20:00+00:00 | Close=1.14924
+[2026-03-17 00:20:12]   Building features (200 bars)...
+[2026-03-17 00:20:12]   Features built: (200, 39)
+[2026-03-17 00:25:13] New bar: 2026-03-17 03:25:00+00:00 | Close=1.14910
+[2026-03-17 00:25:13]   Building features (200 bars)...
+[2026-03-17 00:25:13]   Features built: (200, 39)
+[2026-03-17 00:30:13] New bar: 2026-03-17 03:30:00+00:00 | Close=1.14903
+[2026-03-17 00:30:13]   Building features (200 bars)...
+[2026-03-17 00:30:13]   Features built: (200, 39)
+[2026-03-17 00:35:13] New bar: 2026-03-17 03:35:00+00:00 | Close=1.14921
+[2026-03-17 00:35:13]   Building features (200 bars)...
+[2026-03-17 00:35:13]   Features built: (200, 39)
+[2026-03-17 00:40:13] New bar: 2026-03-17 03:40:00+00:00 | Close=1.14917
+[2026-03-17 00:40:13]   Building features (200 bars)...
+[2026-03-17 00:40:13]   Features built: (200, 39)
+[2026-03-17 00:45:14] New bar: 2026-03-17 03:45:00+00:00 | Close=1.14921
+[2026-03-17 00:45:14]   Building features (200 bars)...
+[2026-03-17 00:45:14]   Features built: (200, 39)
+[2026-03-17 00:49:59] New bar: 2026-03-17 03:50:00+00:00 | Close=1.14911
+[2026-03-17 00:49:59]   Building features (200 bars)...
+[2026-03-17 00:49:59]   Features built: (200, 39)
+[2026-03-17 00:54:59] New bar: 2026-03-17 03:55:00+00:00 | Close=1.14904
+[2026-03-17 00:54:59]   Building features (200 bars)...
+[2026-03-17 00:54:59]   Features built: (200, 39)
+[2026-03-17 00:59:59] New bar: 2026-03-17 04:00:00+00:00 | Close=1.14918
+[2026-03-17 00:59:59]   Building features (200 bars)...
+[2026-03-17 00:59:59]   Features built: (200, 39)
+[2026-03-17 01:05:14] New bar: 2026-03-17 04:05:00+00:00 | Close=1.14898
+[2026-03-17 01:05:15]   Building features (200 bars)...
+[2026-03-17 01:05:15]   Features built: (200, 39)
+[2026-03-17 01:10:00] New bar: 2026-03-17 04:10:00+00:00 | Close=1.14930
+[2026-03-17 01:10:00]   Building features (200 bars)...
+[2026-03-17 01:10:00]   Features built: (200, 39)
+[2026-03-17 01:15:00] New bar: 2026-03-17 04:15:00+00:00 | Close=1.14932
+[2026-03-17 01:15:00]   Building features (200 bars)...
+[2026-03-17 01:15:00]   Features built: (200, 39)
+[2026-03-17 01:20:15] New bar: 2026-03-17 04:20:00+00:00 | Close=1.14876
+[2026-03-17 01:20:15]   Building features (200 bars)...
+[2026-03-17 01:20:15]   Features built: (200, 39)
+[2026-03-17 01:25:00] New bar: 2026-03-17 04:25:00+00:00 | Close=1.14887
+[2026-03-17 01:25:00]   Building features (200 bars)...
+[2026-03-17 01:25:00]   Features built: (200, 39)
+[2026-03-17 01:30:01] New bar: 2026-03-17 04:30:00+00:00 | Close=1.14888
+[2026-03-17 01:30:01]   Building features (200 bars)...
+[2026-03-17 01:30:01]   Features built: (200, 39)
+[2026-03-17 01:35:16] New bar: 2026-03-17 04:35:00+00:00 | Close=1.14902
+[2026-03-17 01:35:16]   Building features (200 bars)...
+[2026-03-17 01:35:16]   Features built: (200, 39)
+[2026-03-17 01:40:01] New bar: 2026-03-17 04:40:00+00:00 | Close=1.14871
+[2026-03-17 01:40:01]   Building features (200 bars)...
+[2026-03-17 01:40:01]   Features built: (200, 39)
+[2026-03-17 01:45:01] New bar: 2026-03-17 04:45:00+00:00 | Close=1.14875
+[2026-03-17 01:45:01]   Building features (200 bars)...
+[2026-03-17 01:45:01]   Features built: (200, 39)
+[2026-03-17 01:50:17] New bar: 2026-03-17 04:50:00+00:00 | Close=1.14900
+[2026-03-17 01:50:17]   Building features (200 bars)...
+[2026-03-17 01:50:17]   Features built: (200, 39)
+[2026-03-17 01:55:02] New bar: 2026-03-17 04:55:00+00:00 | Close=1.14933
+[2026-03-17 01:55:02]   Building features (200 bars)...
+[2026-03-17 01:55:02]   Features built: (200, 39)
+[2026-03-17 02:00:02] New bar: 2026-03-17 05:00:00+00:00 | Close=1.14931
+[2026-03-17 02:00:02]   Building features (200 bars)...
+[2026-03-17 02:00:02]   Features built: (200, 39)
+[2026-03-17 02:05:02] New bar: 2026-03-17 05:05:00+00:00 | Close=1.14932
+[2026-03-17 02:05:02]   Building features (200 bars)...
+[2026-03-17 02:05:02]   Features built: (200, 39)
+[2026-03-17 02:10:02] New bar: 2026-03-17 05:10:00+00:00 | Close=1.14919
+[2026-03-17 02:10:02]   Building features (200 bars)...
+[2026-03-17 02:10:02]   Features built: (200, 39)
+[2026-03-17 02:15:03] New bar: 2026-03-17 05:15:00+00:00 | Close=1.14916
+[2026-03-17 02:15:03]   Building features (200 bars)...
+[2026-03-17 02:15:03]   Features built: (200, 39)
+[2026-03-17 02:20:03] New bar: 2026-03-17 05:20:00+00:00 | Close=1.14920
+[2026-03-17 02:20:03]   Building features (200 bars)...
+[2026-03-17 02:20:03]   Features built: (200, 39)
+[2026-03-17 02:25:03] New bar: 2026-03-17 05:25:00+00:00 | Close=1.14926
+[2026-03-17 02:25:03]   Building features (200 bars)...
+[2026-03-17 02:25:03]   Features built: (200, 39)
+[2026-03-17 02:30:03] New bar: 2026-03-17 05:30:00+00:00 | Close=1.14947
+[2026-03-17 02:30:03]   Building features (200 bars)...
+[2026-03-17 02:30:03]   Features built: (200, 39)
+[2026-03-17 02:35:04] New bar: 2026-03-17 05:35:00+00:00 | Close=1.14966
+[2026-03-17 02:35:04]   Building features (200 bars)...
+[2026-03-17 02:35:04]   Features built: (200, 39)
+[2026-03-17 02:40:04] New bar: 2026-03-17 05:40:00+00:00 | Close=1.14965
+[2026-03-17 02:40:04]   Building features (200 bars)...
+[2026-03-17 02:40:04]   Features built: (200, 39)
+[2026-03-17 02:45:04] New bar: 2026-03-17 05:45:00+00:00 | Close=1.14975
+[2026-03-17 02:45:04]   Building features (200 bars)...
+[2026-03-17 02:45:04]   Features built: (200, 39)
+[2026-03-17 02:50:04] New bar: 2026-03-17 05:50:00+00:00 | Close=1.14977
+[2026-03-17 02:50:04]   Building features (200 bars)...
+[2026-03-17 02:50:04]   Features built: (200, 39)
+[2026-03-17 02:55:05] New bar: 2026-03-17 05:55:00+00:00 | Close=1.14970
+[2026-03-17 02:55:05]   Building features (200 bars)...
+[2026-03-17 02:55:05]   Features built: (200, 39)
+[2026-03-17 03:00:05] New bar: 2026-03-17 06:00:00+00:00 | Close=1.14942
+[2026-03-17 03:00:05]   Building features (200 bars)...
+[2026-03-17 03:00:05]   Features built: (200, 39)
+[2026-03-17 03:05:05] New bar: 2026-03-17 06:05:00+00:00 | Close=1.14956
+[2026-03-17 03:05:05]   Building features (200 bars)...
+[2026-03-17 03:05:05]   Features built: (200, 39)
+[2026-03-17 03:10:05] New bar: 2026-03-17 06:10:00+00:00 | Close=1.14960
+[2026-03-17 03:10:05]   Building features (200 bars)...
+[2026-03-17 03:10:05]   Features built: (200, 39)
+[2026-03-17 03:15:06] New bar: 2026-03-17 06:15:00+00:00 | Close=1.14969
+[2026-03-17 03:15:06]   Building features (200 bars)...
+[2026-03-17 03:15:06]   Features built: (200, 39)
+[2026-03-17 03:20:06] New bar: 2026-03-17 06:20:00+00:00 | Close=1.14989
+[2026-03-17 03:20:06]   Building features (200 bars)...
+[2026-03-17 03:20:06]   Features built: (200, 39)
+[2026-03-17 03:25:06] New bar: 2026-03-17 06:25:00+00:00 | Close=1.15000
+[2026-03-17 03:25:06]   Building features (200 bars)...
+[2026-03-17 03:25:06]   Features built: (200, 39)
+[2026-03-17 03:30:06] New bar: 2026-03-17 06:30:00+00:00 | Close=1.15017
+[2026-03-17 03:30:06]   Building features (200 bars)...
+[2026-03-17 03:30:06]   Features built: (200, 39)
+[2026-03-17 03:35:07] New bar: 2026-03-17 06:35:00+00:00 | Close=1.15016
+[2026-03-17 03:35:07]   Building features (200 bars)...
+[2026-03-17 03:35:07]   Features built: (200, 39)
+[2026-03-17 03:40:07] New bar: 2026-03-17 06:40:00+00:00 | Close=1.14990
+[2026-03-17 03:40:07]   Building features (200 bars)...
+[2026-03-17 03:40:07]   Features built: (200, 39)
+[2026-03-17 03:45:07] New bar: 2026-03-17 06:45:00+00:00 | Close=1.14977
+[2026-03-17 03:45:07]   Building features (200 bars)...
+[2026-03-17 03:45:07]   Features built: (200, 39)
+[2026-03-17 03:50:07] New bar: 2026-03-17 06:50:00+00:00 | Close=1.14938
+[2026-03-17 03:50:07]   Building features (200 bars)...
+[2026-03-17 03:50:07]   Features built: (200, 39)
+[2026-03-17 03:55:08] New bar: 2026-03-17 06:55:00+00:00 | Close=1.14926
+[2026-03-17 03:55:08]   Building features (200 bars)...
+[2026-03-17 03:55:08]   Features built: (200, 39)
+[2026-03-17 04:00:08] New bar: 2026-03-17 07:00:00+00:00 | Close=1.14913
+[2026-03-17 04:00:08]   Building features (200 bars)...
+[2026-03-17 04:00:08]   Features built: (200, 39)
+[2026-03-17 04:05:08] New bar: 2026-03-17 07:05:00+00:00 | Close=1.14929
+[2026-03-17 04:05:08]   Building features (200 bars)...
+[2026-03-17 04:05:08]   Features built: (200, 39)
+[2026-03-17 04:10:08] New bar: 2026-03-17 07:10:00+00:00 | Close=1.14907
+[2026-03-17 04:10:08]   Building features (200 bars)...
+[2026-03-17 04:10:08]   Features built: (200, 39)
+[2026-03-17 04:15:09] New bar: 2026-03-17 07:15:00+00:00 | Close=1.14906
+[2026-03-17 04:15:09]   Building features (200 bars)...
+[2026-03-17 04:15:09]   Features built: (200, 39)
+[2026-03-17 04:20:09] New bar: 2026-03-17 07:20:00+00:00 | Close=1.14904
+[2026-03-17 04:20:09]   Building features (200 bars)...
+[2026-03-17 04:20:09]   Features built: (200, 39)
+[2026-03-17 04:25:09] New bar: 2026-03-17 07:25:00+00:00 | Close=1.14924
+[2026-03-17 04:25:09]   Building features (200 bars)...
+[2026-03-17 04:25:09]   Features built: (200, 39)
+[2026-03-17 04:30:09] New bar: 2026-03-17 07:30:00+00:00 | Close=1.14915
+[2026-03-17 04:30:09]   Building features (200 bars)...
+[2026-03-17 04:30:09]   Features built: (200, 39)
+[2026-03-17 04:35:09] New bar: 2026-03-17 07:35:00+00:00 | Close=1.14949
+[2026-03-17 04:35:09]   Building features (200 bars)...
+[2026-03-17 04:35:09]   Features built: (200, 39)
+[2026-03-17 04:40:10] New bar: 2026-03-17 07:40:00+00:00 | Close=1.14945
+[2026-03-17 04:40:10]   Building features (200 bars)...
+[2026-03-17 04:40:10]   Features built: (200, 39)
+[2026-03-17 04:45:10] New bar: 2026-03-17 07:45:00+00:00 | Close=1.14966
+[2026-03-17 04:45:10]   Building features (200 bars)...
+[2026-03-17 04:45:10]   Features built: (200, 39)
+[2026-03-17 04:50:10] New bar: 2026-03-17 07:50:00+00:00 | Close=1.14986
+[2026-03-17 04:50:10]   Building features (200 bars)...
+[2026-03-17 04:50:10]   Features built: (200, 39)
+[2026-03-17 04:55:10] New bar: 2026-03-17 07:55:00+00:00 | Close=1.14991
+[2026-03-17 04:55:10]   Building features (200 bars)...
+[2026-03-17 04:55:10]   Features built: (200, 39)
+[2026-03-17 05:00:11] New bar: 2026-03-17 08:00:00+00:00 | Close=1.14970
+[2026-03-17 05:00:11]   Building features (200 bars)...
+[2026-03-17 05:00:11]   Features built: (200, 39)
+[2026-03-17 05:05:11] New bar: 2026-03-17 08:05:00+00:00 | Close=1.14971
+[2026-03-17 05:05:11]   Building features (200 bars)...
+[2026-03-17 05:05:11]   Features built: (200, 39)
+[2026-03-17 05:10:11] New bar: 2026-03-17 08:10:00+00:00 | Close=1.14968
+[2026-03-17 05:10:11]   Building features (200 bars)...
+[2026-03-17 05:10:11]   Features built: (200, 39)
+[2026-03-17 05:15:11] New bar: 2026-03-17 08:15:00+00:00 | Close=1.14972
+[2026-03-17 05:15:11]   Building features (200 bars)...
+[2026-03-17 05:15:11]   Features built: (200, 39)
+[2026-03-17 05:20:11] New bar: 2026-03-17 08:20:00+00:00 | Close=1.14970
+[2026-03-17 05:20:11]   Building features (200 bars)...
+[2026-03-17 05:20:11]   Features built: (200, 39)
+[2026-03-17 05:25:12] New bar: 2026-03-17 08:25:00+00:00 | Close=1.14951
+[2026-03-17 05:25:12]   Building features (200 bars)...
+[2026-03-17 05:25:12]   Features built: (200, 39)
+[2026-03-17 05:30:12] New bar: 2026-03-17 08:30:00+00:00 | Close=1.14949
+[2026-03-17 05:30:12]   Building features (200 bars)...
+[2026-03-17 05:30:12]   Features built: (200, 39)
+[2026-03-17 05:35:12] New bar: 2026-03-17 08:35:00+00:00 | Close=1.14943
+[2026-03-17 05:35:12]   Building features (200 bars)...
+[2026-03-17 05:35:12]   Features built: (200, 39)
+[2026-03-17 05:40:12] New bar: 2026-03-17 08:40:00+00:00 | Close=1.14928
+[2026-03-17 05:40:12]   Building features (200 bars)...
+[2026-03-17 05:40:12]   Features built: (200, 39)
+[2026-03-17 05:45:12] New bar: 2026-03-17 08:45:00+00:00 | Close=1.14865
+[2026-03-17 05:45:12]   Building features (200 bars)...
+[2026-03-17 05:45:12]   Features built: (200, 39)
+[2026-03-17 05:50:13] New bar: 2026-03-17 08:50:00+00:00 | Close=1.14851
+[2026-03-17 05:50:13]   Building features (200 bars)...
+[2026-03-17 05:50:13]   Features built: (200, 39)
+[2026-03-17 05:55:13] New bar: 2026-03-17 08:55:00+00:00 | Close=1.14801
+[2026-03-17 05:55:13]   Building features (200 bars)...
+[2026-03-17 05:55:13]   Features built: (200, 39)
+[2026-03-17 06:00:13] New bar: 2026-03-17 09:00:00+00:00 | Close=1.14797
+[2026-03-17 06:00:13]   Building features (200 bars)...
+[2026-03-17 06:00:13]   Features built: (200, 39)
+[2026-03-17 06:05:13] New bar: 2026-03-17 09:05:00+00:00 | Close=1.14727
+[2026-03-17 06:05:13]   Building features (200 bars)...
+[2026-03-17 06:05:13]   Features built: (200, 39)
+[2026-03-17 06:09:58] New bar: 2026-03-17 09:10:00+00:00 | Close=1.14692
+[2026-03-17 06:09:58]   Building features (200 bars)...
+[2026-03-17 06:09:58]   Features built: (200, 39)
+[2026-03-17 06:14:59] New bar: 2026-03-17 09:15:00+00:00 | Close=1.14696
+[2026-03-17 06:14:59]   Building features (200 bars)...
+[2026-03-17 06:14:59]   Features built: (200, 39)
+[2026-03-17 06:19:59] New bar: 2026-03-17 09:20:00+00:00 | Close=1.14712
+[2026-03-17 06:19:59]   Building features (200 bars)...
+[2026-03-17 06:19:59]   Features built: (200, 39)
+[2026-03-17 06:24:59] New bar: 2026-03-17 09:25:00+00:00 | Close=1.14746
+[2026-03-17 06:24:59]   Building features (200 bars)...
+[2026-03-17 06:24:59]   Features built: (200, 39)
+[2026-03-17 06:30:14] New bar: 2026-03-17 09:30:00+00:00 | Close=1.14754
+[2026-03-17 06:30:14]   Building features (200 bars)...
+[2026-03-17 06:30:14]   Features built: (200, 39)
+[2026-03-17 06:35:00] New bar: 2026-03-17 09:35:00+00:00 | Close=1.14765
+[2026-03-17 06:35:00]   Building features (200 bars)...
+[2026-03-17 06:35:00]   Features built: (200, 39)
+[2026-03-17 06:40:15] New bar: 2026-03-17 09:40:00+00:00 | Close=1.14768
+[2026-03-17 06:40:15]   Building features (200 bars)...
+[2026-03-17 06:40:15]   Features built: (200, 39)
+[2026-03-17 06:45:00] New bar: 2026-03-17 09:45:00+00:00 | Close=1.14785
+[2026-03-17 06:45:00]   Building features (200 bars)...
+[2026-03-17 06:45:00]   Features built: (200, 39)
+[2026-03-17 06:50:00] New bar: 2026-03-17 09:50:00+00:00 | Close=1.14750
+[2026-03-17 06:50:00]   Building features (200 bars)...
+[2026-03-17 06:50:00]   Features built: (200, 39)
+[2026-03-17 06:55:01] New bar: 2026-03-17 09:55:00+00:00 | Close=1.14777
+[2026-03-17 06:55:01]   Building features (200 bars)...
+[2026-03-17 06:55:01]   Features built: (200, 39)
+[2026-03-17 07:00:01] New bar: 2026-03-17 10:00:00+00:00 | Close=1.14816
+[2026-03-17 07:00:01]   Building features (200 bars)...
+[2026-03-17 07:00:01]   Features built: (200, 39)
+]   Server:  FTMO-Demo2
+[2026-03-17 06:58:59]   Balance: 9524.40 USD
+[2026-03-17 06:58:59]   Leverage: 1:100
+[2026-03-17 06:58:59]   Mode: Demo
+[2026-03-17 06:58:59] Symbol: EURUSD (suffix='')
+[2026-03-17 06:58:59]   Lot size: 1.0
+[2026-03-17 06:58:59]   Digits: 5, Point: 1e-05
+[2026-03-17 06:58:59]   Dry run: False
+[2026-03-17 06:59:03] Model loaded: best_eurusd_ml_v6.dill (v6_bb_context)
+[2026-03-17 06:59:03]   LightGBM + XGBoost ensemble
+[2026-03-17 06:59:03]   Features: 39
+[2026-03-17 06:59:03]   Config: TP=4 SL=3 conf=0.6
+[2026-03-17 06:59:03]   Trading: TP=4 SL=3 conf=0.6
+[2026-03-17 06:59:03]   Max hold: 24 bars (120 min)
+[2026-03-17 06:59:03] 
+Bot started. Trading 24hrs whenever market is open.
+[2026-03-17 06:59:03] Bars needed: 200 (BB context features)
+[2026-03-17 06:59:18] New bar: 2026-03-17 09:55:00+00:00 | Close=1.14815
+[2026-03-17 06:59:18]   Building features (200 bars)...
+[2026-03-17 06:59:18]   Features built: (200, 39)
+[2026-03-17 07:00:01] New bar: 2026-03-17 10:00:00+00:00 | Close=1.14816
+[2026-03-17 07:00:01]   Building features (200 bars)...
+[2026-03-17 07:00:01]   Features built: (200, 39)
+[2026-03-17 07:00:03] New bar: 2026-03-17 10:00:00+00:00 | Close=1.14828
+[2026-03-17 07:00:03]   Building features (200 bars)...
+[2026-03-17 07:00:03]   Features built: (200, 39)

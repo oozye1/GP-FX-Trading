@@ -1,0 +1,126 @@
+============================================================
+EURUSD ML SCALPER v5 - Market Structure + AI
+============================================================
+Models: LightGBM + XGBoost (no NN for faster/simpler deployment)
+Spread: 0.5pip | Walk-forward: 5 windows
+Loading EURUSD_Candlestick_5_M_BID_05.07.2022-05.07.2025.csv...
+Total bars: 411,552
+
+Building features (market structure + momentum + S/R)...
+  105 features in 2.7s
+
+============================================================
+WALK-FORWARD TRAINING
+============================================================
+
+--- TP=3, SL=5 ---
+  conf=0.52: WF avg=1137p, wins=5/5, T/day=11.1, worst=958p, pnls=['1219', '1151', '1192', '958', '1165']
+  conf=0.55: WF avg=1159p, wins=5/5, T/day=11.1, worst=991p, pnls=['1220', '1208', '1199', '991', '1178']
+  conf=0.58: WF avg=1165p, wins=5/5, T/day=11.0, worst=1002p, pnls=['1220', '1181', '1230', '1002', '1192']
+  conf=0.6: WF avg=1192p, wins=5/5, T/day=11.0, worst=1028p, pnls=['1249', '1213', '1228', '1028', '1241']
+  conf=0.63: WF avg=1240p, wins=5/5, T/day=11.0, worst=1102p, pnls=['1224', '1292', '1280', '1102', '1302']
+  conf=0.65: WF avg=1244p, wins=5/5, T/day=10.9, worst=1064p, pnls=['1223', '1360', '1257', '1064', '1315']
+
+--- TP=4, SL=6 ---
+  conf=0.52: WF avg=1297p, wins=5/5, T/day=9.0, worst=1134p, pnls=['1214', '1331', '1336', '1134', '1468']
+  conf=0.55: WF avg=1310p, wins=5/5, T/day=9.0, worst=1145p, pnls=['1253', '1291', '1353', '1145', '1507']
+  conf=0.58: WF avg=1377p, wins=5/5, T/day=9.0, worst=1241p, pnls=['1374', '1335', '1353', '1241', '1580']
+  conf=0.6: WF avg=1419p, wins=5/5, T/day=9.0, worst=1318p, pnls=['1401', '1379', '1339', '1318', '1657']
+  conf=0.63: WF avg=1446p, wins=5/5, T/day=8.9, worst=1302p, pnls=['1470', '1369', '1455', '1302', '1637']
+  conf=0.65: WF avg=1466p, wins=5/5, T/day=8.8, worst=1274p, pnls=['1485', '1459', '1495', '1274', '1618']
+
+--- TP=4, SL=7 ---
+  conf=0.52: WF avg=1291p, wins=5/5, T/day=8.8, worst=1135p, pnls=['1182', '1280', '1364', '1135', '1493']
+  conf=0.55: WF avg=1280p, wins=5/5, T/day=8.7, worst=1115p, pnls=['1179', '1268', '1351', '1115', '1488']
+  conf=0.58: WF avg=1317p, wins=5/5, T/day=8.7, worst=1153p, pnls=['1226', '1344', '1364', '1153', '1499']
+  conf=0.6: WF avg=1326p, wins=5/5, T/day=8.6, worst=1178p, pnls=['1254', '1304', '1424', '1178', '1473']
+  conf=0.63: WF avg=1386p, wins=5/5, T/day=8.7, worst=1151p, pnls=['1363', '1362', '1471', '1151', '1584']
+  conf=0.65: WF avg=1458p, wins=5/5, T/day=8.7, worst=1256p, pnls=['1396', '1526', '1561', '1256', '1550']
+
+--- TP=5, SL=7 ---
+  conf=0.52: WF avg=1432p, wins=5/5, T/day=7.5, worst=1240p, pnls=['1481', '1434', '1404', '1240', '1602']
+  conf=0.55: WF avg=1477p, wins=5/5, T/day=7.5, worst=1282p, pnls=['1527', '1422', '1495', '1282', '1658']
+  conf=0.58: WF avg=1504p, wins=5/5, T/day=7.5, worst=1381p, pnls=['1441', '1519', '1523', '1381', '1655']
+  conf=0.6: WF avg=1523p, wins=5/5, T/day=7.3, worst=1310p, pnls=['1560', '1540', '1545', '1310', '1659']
+  conf=0.63: WF avg=1551p, wins=5/5, T/day=7.3, worst=1330p, pnls=['1537', '1559', '1577', '1330', '1752']
+  conf=0.65: WF avg=1598p, wins=5/5, T/day=7.2, worst=1312p, pnls=['1604', '1745', '1531', '1312', '1800']
+
+--- TP=5, SL=8 ---
+  conf=0.52: WF avg=1339p, wins=5/5, T/day=7.3, worst=1212p, pnls=['1335', '1280', '1392', '1212', '1478']
+  conf=0.55: WF avg=1383p, wins=5/5, T/day=7.3, worst=1254p, pnls=['1384', '1307', '1425', '1254', '1546']
+  conf=0.58: WF avg=1433p, wins=5/5, T/day=7.3, worst=1302p, pnls=['1391', '1380', '1451', '1302', '1642']
+  conf=0.6: WF avg=1413p, wins=5/5, T/day=7.2, worst=1300p, pnls=['1411', '1356', '1417', '1300', '1583']
+  conf=0.63: WF avg=1447p, wins=5/5, T/day=7.1, worst=1269p, pnls=['1481', '1378', '1531', '1269', '1574']
+  conf=0.65: WF avg=1478p, wins=5/5, T/day=7.0, worst=1301p, pnls=['1503', '1371', '1483', '1301', '1734']
+
+--- TP=6, SL=8 ---
+  conf=0.52: WF avg=1432p, wins=5/5, T/day=6.4, worst=1116p, pnls=['1503', '1462', '1510', '1116', '1571']
+  conf=0.55: WF avg=1468p, wins=5/5, T/day=6.3, worst=1201p, pnls=['1545', '1550', '1496', '1201', '1548']
+  conf=0.58: WF avg=1473p, wins=5/5, T/day=6.3, worst=1249p, pnls=['1478', '1574', '1479', '1249', '1587']
+  conf=0.6: WF avg=1556p, wins=5/5, T/day=6.2, worst=1320p, pnls=['1579', '1672', '1577', '1320', '1630']
+  conf=0.63: WF avg=1624p, wins=5/5, T/day=6.2, worst=1282p, pnls=['1632', '1846', '1664', '1282', '1695']
+  conf=0.65: WF avg=1672p, wins=5/5, T/day=6.1, worst=1351p, pnls=['1645', '1846', '1723', '1351', '1797']
+
+============================================================
+HOLDOUT TEST (2024-07-05 to 2025-07-05) - COMPLETELY UNSEEN
+============================================================
+Testing top 8 configs...
+  TP=5 SL=7 conf=0.58: holdout=5135.5p, T/day=6.4, WR=80.1%, PF=2.64, MaxDD=37.5p (WF=1504) [51s]
+  TP=6 SL=8 conf=0.65: holdout=5383.9p, T/day=5.1, WR=80.5%, PF=2.96, MaxDD=37.0p (WF=1672) [51s]
+  TP=5 SL=7 conf=0.63: holdout=5242.9p, T/day=6.3, WR=80.8%, PF=2.73, MaxDD=30.0p (WF=1551) [51s]
+  TP=6 SL=8 conf=0.6: holdout=5228.2p, T/day=5.3, WR=79.1%, PF=2.72, MaxDD=40.0p (WF=1556) [51s]
+  TP=4 SL=6 conf=0.6: holdout=4804.5p, T/day=7.7, WR=81.2%, PF=2.56, MaxDD=39.0p (WF=1419) [50s]
+  TP=5 SL=7 conf=0.65: holdout=5481.0p, T/day=6.3, WR=82.0%, PF=2.94, MaxDD=30.0p (WF=1598) [51s]
+  TP=5 SL=7 conf=0.6: holdout=5092.5p, T/day=6.4, WR=80.1%, PF=2.61, MaxDD=37.5p (WF=1523) [50s]
+  TP=4 SL=6 conf=0.63: holdout=5019.7p, T/day=7.6, WR=82.2%, PF=2.73, MaxDD=44.5p (WF=1446) [50s]
+
+============================================================
+BEST HOLDOUT RESULT
+============================================================
+  Config: TP=5 SL=7 conf=0.65
+
+=== HOLDOUT ===
+  total_pnl_pips            5481.0
+  trades                    2285
+  trades_per_day            6.3
+  win_rate                  82.0
+  avg_win                   4.4
+  avg_loss                  -6.9
+  profit_factor             2.94
+  avg_hold_min              31.0
+  pnl_per_trade             2.4
+  max_drawdown_pips         30.0
+  exits                     {'TP': 1825, 'SL': 360, 'TIME': 100}
+
+Top 15 features (LGB LONG):
+  ema_slope_24                        1383
+  dist_ema_24                         1115
+  dist_swing_high_48                  661
+  dist_swing_low_12                   599
+  dist_swing_high_12                  580
+  dist_week_low                       567
+  dist_round_100                      563
+  dist_swing_low_48                   557
+  dist_week_high                      540
+  minute_of_day                       525
+  dist_swing_high_24                  515
+  pos_in_week_range                   513
+  resistance_count_288                463
+  dist_session_open                   460
+  adx_96                              447
+
+Saved best_eurusd_ml_v5.dill
+
+All holdout results:
+  TP=5 SL=7 conf=0.65: 5481.0p, T/day=6.3, WR=82.0%, PF=2.94, DD=30.0p
+  TP=6 SL=8 conf=0.65: 5383.9p, T/day=5.1, WR=80.5%, PF=2.96, DD=37.0p
+  TP=5 SL=7 conf=0.63: 5242.9p, T/day=6.3, WR=80.8%, PF=2.73, DD=30.0p
+  TP=6 SL=8 conf=0.6: 5228.2p, T/day=5.3, WR=79.1%, PF=2.72, DD=40.0p
+  TP=5 SL=7 conf=0.58: 5135.5p, T/day=6.4, WR=80.1%, PF=2.64, DD=37.5p
+  TP=5 SL=7 conf=0.6: 5092.5p, T/day=6.4, WR=80.1%, PF=2.61, DD=37.5p
+  TP=4 SL=6 conf=0.63: 5019.7p, T/day=7.6, WR=82.2%, PF=2.73, DD=44.5p
+  TP=4 SL=6 conf=0.6: 4804.5p, T/day=7.7, WR=81.2%, PF=2.56, DD=39.0p
+
+============================================================
+DONE
+============================================================

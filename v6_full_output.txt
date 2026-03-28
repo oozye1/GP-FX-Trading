@@ -1,0 +1,22 @@
+============================================================
+EURUSD ML SCALPER v6 - BB Context Model
+============================================================
+Features: BB position, width dynamics, arrival speed,
+  band walk, candle conviction, momentum context
+Spread: 0.5pip | Walk-forward: 5 windows
+Loading EURUSD_Candlestick_5_M_BID_05.07.2022-05.07.2025.csv...
+Total bars: 411,552
+
+Building features...
+  39 features in 1.0s
+  Features: ['bb_pos_20', 'dist_upper_bb_20', 'dist_lower_bb_20', 'bb_width_20', 'bb_width_roc_20', 'bb_width_vs_avg_20', 'bb_squeeze_20', 'bb_pos_30', 'dist_upper_bb_30', 'dist_lower_bb_30', 'bb_width_30', 'bb_width_roc_30', 'bb_width_vs_avg_30', 'bb_squeeze_30', 'move_speed_3', 'move_speed_6', 'move_speed_12', 'move_smoothness_6', 'move_smoothness_12', 'consec_direction', 'upper_walk_4', 'lower_walk_4', 'upper_walk_8', 'lower_walk_8', 'body_ratio', 'direction', 'avg_conviction_3', 'avg_body_dir_3', 'avg_conviction_6', 'avg_body_dir_6', 'rejection_up', 'rejection_down', 'bar_size_vs_avg', 'dist_ema20', 'dist_ema50', 'ema_trend', 'rsi_14', 'hour_sin', 'hour_cos']
+
+============================================================
+WALK-FORWARD TRAINING
+============================================================
+
+--- TP=3, SL=3 ---
+  conf=0.5: WF avg=260p, wins=5/5, T/day=12.2, worst=212p, pnls=['261', '327', '216', '212', '287']
+  conf=0.52: WF avg=273p, wins=5/5, T/day=12.0, worst=229p, pnls=['257', '329', '257', '229', '295']
+  conf=0.55: WF avg=312p, wins=5/5, T/day=11.5, worst=237p, pnls=['285', '431', '237', '291', '318']
+  conf=0.58: WF avg=359p, wins=5/5, T/day=10.9, worst=328p, pnls=['388', '351', '328', '343', '386']

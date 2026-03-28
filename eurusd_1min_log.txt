@@ -1,0 +1,75 @@
+============================================================
+EURUSD 1-MINUTE SCALPER
+============================================================
+Spread: 0.5 pip | Min trades/day: 2.0
+Session: 07:00-17:00 UTC (London+NY)
+Downloading 1-min EURUSD from MT5 (in 3-month chunks)...
+  Chunk: 2022-07-01 to 2022-10-01...
+    Warning: no data ((-2, 'Terminal: Invalid params'))
+  Chunk: 2022-10-01 to 2023-01-01...
+    Warning: no data ((-2, 'Terminal: Invalid params'))
+  Chunk: 2023-01-01 to 2023-04-01...
+    Warning: no data ((-2, 'Terminal: Invalid params'))
+  Chunk: 2023-04-01 to 2023-07-01...
+    Warning: no data ((-2, 'Terminal: Invalid params'))
+  Chunk: 2023-07-01 to 2023-10-01...
+    Warning: no data ((-2, 'Terminal: Invalid params'))
+  Chunk: 2023-10-01 to 2024-01-01...
+    Warning: no data ((-2, 'Terminal: Invalid params'))
+  Chunk: 2024-01-01 to 2024-04-01...
+    Warning: no data ((-2, 'Terminal: Invalid params'))
+  Chunk: 2024-04-01 to 2024-07-01...
+    Warning: no data ((-2, 'Terminal: Invalid params'))
+  Chunk: 2024-07-01 to 2024-10-01...
+    Warning: no data ((-2, 'Terminal: Invalid params'))
+  Chunk: 2024-10-01 to 2025-01-01...
+    Warning: no data ((-2, 'Terminal: Invalid params'))
+  Chunk: 2025-01-01 to 2025-04-01...
+    Warning: no data ((-2, 'Terminal: Invalid params'))
+  Chunk: 2025-04-01 to 2025-07-01...
+    Warning: no data ((-2, 'Terminal: Invalid params'))
+  Chunk: 2025-07-01 to 2025-07-05...
+    Got 1 bars
+  Total: 1 bars (2025-12-03 19:57:00+00:00 to 2025-12-03 19:57:00+00:00)
+  Saved to EURUSD_1min_3yr.csv
+Total 1-min bars: 1
+
+Pre-slicing walk-forward windows...
+  2023-01-02 to 2023-04-01: 0 bars
+  2023-04-02 to 2023-07-01: 0 bars
+  2023-07-02 to 2023-10-01: 0 bars
+  2023-10-02 to 2024-01-01: 0 bars
+  2024-01-02 to 2024-04-01: 0 bars
+  2024-04-02 to 2024-07-01: 0 bars
+
+Grid: 11,424 parameter combos
+  500/11,424 | best=-9999.0p | valid=0 | ETA 0s
+  1,000/11,424 | best=-9999.0p | valid=0 | ETA 0s
+  1,500/11,424 | best=-9999.0p | valid=0 | ETA 0s
+  2,000/11,424 | best=-9999.0p | valid=0 | ETA 0s
+  2,500/11,424 | best=-9999.0p | valid=0 | ETA 0s
+  3,000/11,424 | best=-9999.0p | valid=0 | ETA 0s
+  3,500/11,424 | best=-9999.0p | valid=0 | ETA 0s
+  4,000/11,424 | best=-9999.0p | valid=0 | ETA 0s
+  4,500/11,424 | best=-9999.0p | valid=0 | ETA 0s
+  5,000/11,424 | best=-9999.0p | valid=0 | ETA 0s
+  5,500/11,424 | best=-9999.0p | valid=0 | ETA 0s
+  6,000/11,424 | best=-9999.0p | valid=0 | ETA 0s
+  6,500/11,424 | best=-9999.0p | valid=0 | ETA 0s
+  7,000/11,424 | best=-9999.0p | valid=0 | ETA 0s
+  7,500/11,424 | best=-9999.0p | valid=0 | ETA 0s
+  8,000/11,424 | best=-9999.0p | valid=0 | ETA 0s
+  8,500/11,424 | best=-9999.0p | valid=0 | ETA 0s
+  9,000/11,424 | best=-9999.0p | valid=0 | ETA 0s
+  9,500/11,424 | best=-9999.0p | valid=0 | ETA 0s
+  10,000/11,424 | best=-9999.0p | valid=0 | ETA 0s
+  10,500/11,424 | best=-9999.0p | valid=0 | ETA 0s
+  11,000/11,424 | best=-9999.0p | valid=0 | ETA 0s
+
+Done in 0s | Valid: 0 | Best WF: -9999.0 pips
+
+*** NO VALID PARAMS FOUND at 2+ trades/day ***
+Retrying with relaxed frequency (1+ trades/day)...
+  Relaxed search done | Valid: 0
+
+Still no profitable params. Need different approach.

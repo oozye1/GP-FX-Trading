@@ -1,0 +1,28 @@
+C:\Users\oozye\AppData\Roaming\Python\Python314\site-packages\deap\gp.py:257: RuntimeWarning: Ephemeral rand function cannot be pickled because its generating function is a lambda function. Use functools.partial instead.
+  warnings.warn("Ephemeral {name} function cannot be "
+[2026-03-10 15:18:25] Connected to MT5
+[2026-03-10 15:18:25]   Account: 1521202534
+[2026-03-10 15:18:25]   Server:  FTMO-Demo2
+[2026-03-10 15:18:25]   Balance: 9903.73 USD
+[2026-03-10 15:18:25]   Leverage: 1:100
+[2026-03-10 15:18:25]   Trade mode: Demo
+[2026-03-10 15:18:25] Detected symbol suffix: ''
+[2026-03-10 15:18:25] Trading: USDJPY
+[2026-03-10 15:18:25]   Lot size: 1.0
+[2026-03-10 15:18:25]   Min lot: 0.01, Max lot: 50.0
+[2026-03-10 15:18:25]   Point: 0.001, Digits: 3
+[2026-03-10 15:18:25]   Dry run: False
+[2026-03-10 15:18:25]   SL: 15 pips, TP: 10 pips
+[2026-03-10 15:18:25]   Trailing: activate at 5 pips, step 3 pips
+[2026-03-10 15:18:25] Model loaded: best_individual.dill (5 nodes)
+[2026-03-10 15:18:25] 
+Bot started. Waiting for bars...
+[2026-03-10 15:18:25] 15:18:25 | 157.69700 | signal=+1.000 | old=+0.000 | TRADE
+[2026-03-10 15:18:25] Closed 1.0 lot USDJPY (ticket 106264308)
+[2026-03-10 15:18:25] ORDER: BUY 1.0 lot USDJPY @ 157.68600, SL=157.536, TP=157.786
+[2026-03-10 15:18:45] Position closed by SL/TP, re-evaluating signal...
+[2026-03-10 15:18:45] 15:18:45 | 157.69700 | signal=+1.000 | old=+0.000 | TRADE
+[2026-03-10 15:18:45] ORDER: BUY 1.0 lot USDJPY @ 157.66800, SL=157.518, TP=157.768
+[2026-03-10 15:18:55] Position closed by SL/TP, re-evaluating signal...
+[2026-03-10 15:18:55] 15:18:55 | 157.69700 | signal=+1.000 | old=+0.000 | TRADE
+[2026-03-10 15:18:55] ORDER: BUY 1.0 lot USDJPY @ 157.67500, SL=157.525, TP=157.775

@@ -1,0 +1,510 @@
+[2026-03-18 10:32:29] Connected to MT5
+[2026-03-18 10:32:29]   Account: 1521202534
+[2026-03-18 10:32:29]   Server:  FTMO-Demo2
+[2026-03-18 10:32:29]   Balance: 9418.15 USD
+[2026-03-18 10:32:29]   Mode: Demo
+[2026-03-18 10:32:29] Symbol: XAUUSD
+[2026-03-18 10:32:29]   Lot size: 0.1
+[2026-03-18 10:32:29]   Dry run: False
+[2026-03-18 10:32:29]   Buy only: False
+[2026-03-18 10:32:29] 
+[2026-03-18 10:32:29] BB OFFSET SCALPER
+[2026-03-18 10:32:29]   BB(20, 2) offset +10
+[2026-03-18 10:32:29]   SL: $3.0
+[2026-03-18 10:32:29]   Max hold: 60 bars
+[2026-03-18 10:32:29]   Cooldown: 3 bars
+[2026-03-18 10:32:29]   Polling every 5s
+[2026-03-18 10:32:29] SIGNAL BUY: price 4983.12 < offset lower BB 4986.84 | mid=4986.95 | spread=$0.64
+[2026-03-18 10:32:29] ORDER: BUY 0.1 lot XAUUSD @ 4983.76 SL=4980.12 (spread: $0.64)
+[2026-03-18 10:32:29]   ORDER OK: ticket=107695264
+[2026-03-18 10:35:11] Connected to MT5
+[2026-03-18 10:35:11]   Account: 1521202534
+[2026-03-18 10:35:11]   Server:  FTMO-Demo2
+[2026-03-18 10:35:11]   Balance: 9379.65 USD
+[2026-03-18 10:35:11]   Mode: Demo
+[2026-03-18 10:35:11] Symbol: XAUUSD
+[2026-03-18 10:35:11]   Lot size: 0.1
+[2026-03-18 10:35:11]   Dry run: False
+[2026-03-18 10:35:11]   Buy only: False
+[2026-03-18 10:35:11] 
+[2026-03-18 10:35:11] BB OFFSET SCALPER
+[2026-03-18 10:35:11]   BB(20, 2) offset +10
+[2026-03-18 10:35:11]   SL: $3.0
+[2026-03-18 10:35:11]   Max hold: 60 bars
+[2026-03-18 10:35:11]   Cooldown: 3 bars
+[2026-03-18 10:35:11]   Polling every 5s
+[2026-03-18 10:35:11] SIGNAL BUY: closed 4980.30 < offset lower BB 4986.78 | mid=4986.01 | spread=$0.64
+[2026-03-18 10:35:11] ORDER: BUY 0.1 lot XAUUSD @ 4979.67 SL=4976.67 (spread: $0.64)
+[2026-03-18 10:35:11]   ORDER OK: ticket=107695628
+[2026-03-18 10:38:01] SIGNAL BUY: closed 4970.45 < offset lower BB 4985.64 | mid=4983.24 | spread=$0.63
+[2026-03-18 10:38:01] ORDER: BUY 0.1 lot XAUUSD @ 4971.05 SL=4968.05 (spread: $0.63)
+[2026-03-18 10:38:02]   ORDER OK: ticket=107697251
+[2026-03-18 10:46:37] EXIT BUY: price 4978.59 >= middle BB 4978.52 | PnL=$75.30 | 8 bars
+[2026-03-18 10:46:37]   CLOSE OK: ticket=107697251
+[2026-03-18 10:49:02] WAIT: close=4978.18 | offBB=[4968.60, 4996.52] | mid=4977.60 | to_lower=$9.58 to_upper=$18.34
+[2026-03-18 10:54:02] WAIT: close=4973.40 | offBB=[4967.60, 4991.63] | mid=4975.55 | to_lower=$5.80 to_upper=$18.23
+[2026-03-18 10:58:02] SIGNAL BUY: closed 4962.50 < offset lower BB 4968.38 | mid=4974.95 | spread=$0.63
+[2026-03-18 10:58:02] ORDER: BUY 0.1 lot XAUUSD @ 4963.62 SL=4960.62 (spread: $0.63)
+[2026-03-18 10:58:02]   ORDER OK: ticket=107700260
+[2026-03-18 11:04:03] SIGNAL BUY: closed 4959.66 < offset lower BB 4968.30 | mid=4971.43 | spread=$0.63
+[2026-03-18 11:04:03] ORDER: BUY 0.1 lot XAUUSD @ 4959.75 SL=4956.75 (spread: $0.63)
+[2026-03-18 11:04:03]   ORDER OK: ticket=107701099
+[2026-03-18 11:06:58] SIGNAL BUY: closed 4952.87 < offset lower BB 4969.07 | mid=4968.11 | spread=$0.63
+[2026-03-18 11:06:58] ORDER: BUY 0.1 lot XAUUSD @ 4953.49 SL=4950.49 (spread: $0.63)
+[2026-03-18 11:06:58]   ORDER OK: ticket=107701994
+[2026-03-18 11:09:58] SIGNAL BUY: closed 4957.08 < offset lower BB 4964.34 | mid=4964.67 | spread=$0.63
+[2026-03-18 11:09:58] ORDER: BUY 0.1 lot XAUUSD @ 4957.83 SL=4954.83 (spread: $0.63)
+[2026-03-18 11:09:58]   ORDER OK: ticket=107702686
+[2026-03-18 11:11:30] Connected to MT5
+[2026-03-18 11:11:30]   Account: 1521202534
+[2026-03-18 11:11:30]   Server:  FTMO-Demo2
+[2026-03-18 11:11:30]   Balance: 9288.50 USD
+[2026-03-18 11:11:30]   Mode: Demo
+[2026-03-18 11:11:30] Symbol: XAUUSD
+[2026-03-18 11:11:30]   Lot size: 0.1
+[2026-03-18 11:11:30]   Dry run: False
+[2026-03-18 11:11:30]   Buy only: False
+[2026-03-18 11:11:30] 
+[2026-03-18 11:11:30] BB OFFSET SCALPER
+[2026-03-18 11:11:30]   BB(20, 2) offset +10
+[2026-03-18 11:11:30]   SL: $3.0
+[2026-03-18 11:11:30]   Max hold: 60 bars
+[2026-03-18 11:11:30]   Cooldown: 3 bars
+[2026-03-18 11:11:30]   Polling every 5s
+[2026-03-18 11:14:00] EXIT BUY: price 4962.32 >= middle BB 4961.84 | PnL=$44.60 | 4 bars
+[2026-03-18 11:14:00]   CLOSE OK: ticket=107702686
+[2026-03-18 11:15:00] WAIT: close=4970.07 | offBB=[4957.76, 4983.18] | mid=4961.72 | ema_slope=$-4.79 | to_lower=$12.31 to_upper=$13.11
+[2026-03-18 11:20:00] WAIT: close=4971.75 | offBB=[4949.76, 4979.58] | mid=4962.58 | ema_slope=$-1.24 | to_lower=$21.99 to_upper=$7.83
+[2026-03-18 11:25:00] WAIT: close=4966.07 | offBB=[4950.22, 4973.21] | mid=4964.22 | ema_slope=$-0.05 | to_lower=$15.85 to_upper=$7.14
+[2026-03-18 11:28:00] SKIP BUY: closed 4947.76 < lower BB 4949.86 but EMA50 falling (slope=$-1.73)
+[2026-03-18 11:29:00] SKIP BUY: closed 4946.39 < lower BB 4949.71 but EMA50 falling (slope=$-2.66)
+[2026-03-18 11:30:00] SKIP BUY: closed 4948.48 < lower BB 4949.43 but EMA50 falling (slope=$-3.50)
+[2026-03-18 11:35:00] WAIT: close=4955.77 | offBB=[4949.76, 4978.68] | mid=4962.52 | ema_slope=$-4.73 | to_lower=$6.01 to_upper=$22.91
+[2026-03-18 11:37:00] SKIP BUY: closed 4948.27 < lower BB 4951.00 but EMA50 falling (slope=$-4.41)
+[2026-03-18 11:38:01] SKIP BUY: closed 4946.73 < lower BB 4949.02 but EMA50 falling (slope=$-4.22)
+[2026-03-18 11:40:01] WAIT: close=4947.29 | offBB=[4945.98, 4981.11] | mid=4957.03 | ema_slope=$-4.18 | to_lower=$1.31 to_upper=$33.82
+[2026-03-18 11:41:01] SKIP BUY: closed 4942.54 < lower BB 4945.37 but EMA50 falling (slope=$-4.56)
+[2026-03-18 11:42:01] SKIP BUY: closed 4942.82 < lower BB 4945.30 but EMA50 falling (slope=$-5.07)
+[2026-03-18 11:43:01] SKIP BUY: closed 4941.76 < lower BB 4945.37 but EMA50 falling (slope=$-5.60)
+[2026-03-18 11:44:01] SKIP BUY: closed 4939.03 < lower BB 4945.27 but EMA50 falling (slope=$-6.04)
+[2026-03-18 11:45:01] SKIP BUY: closed 4938.86 < lower BB 4944.56 but EMA50 falling (slope=$-6.32)
+[2026-03-18 11:46:01] SKIP BUY: closed 4939.95 < lower BB 4943.57 but EMA50 falling (slope=$-6.40)
+[2026-03-18 11:47:01] SKIP BUY: closed 4936.37 < lower BB 4942.10 but EMA50 falling (slope=$-6.55)
+[2026-03-18 11:48:01] SKIP BUY: closed 4933.93 < lower BB 4940.48 but EMA50 falling (slope=$-6.89)
+[2026-03-18 11:49:01] SKIP BUY: closed 4935.17 < lower BB 4939.56 but EMA50 falling (slope=$-7.09)
+[2026-03-18 11:50:01] SKIP BUY: closed 4938.85 < lower BB 4938.86 but EMA50 falling (slope=$-6.96)
+[2026-03-18 11:51:01] SKIP BUY: closed 4933.80 < lower BB 4937.82 but EMA50 falling (slope=$-7.04)
+[2026-03-18 11:54:01] SKIP BUY: closed 4931.75 < lower BB 4936.00 but EMA50 falling (slope=$-6.66)
+[2026-03-18 11:55:01] SKIP BUY: closed 4932.11 < lower BB 4935.40 but EMA50 falling (slope=$-6.71)
+[2026-03-18 11:56:01] SKIP BUY: closed 4932.24 < lower BB 4935.19 but EMA50 falling (slope=$-6.60)
+[2026-03-18 11:59:01] SKIP BUY: closed 4926.03 < lower BB 4930.07 but EMA50 falling (slope=$-6.43)
+[2026-03-18 12:00:01] WAIT: close=4930.01 | offBB=[4929.27, 4962.79] | mid=4935.97 | ema_slope=$-6.33 | to_lower=$0.74 to_upper=$32.78
+[2026-03-18 12:02:01] SKIP BUY: closed 4922.17 < lower BB 4927.68 but EMA50 falling (slope=$-6.85)
+[2026-03-18 12:03:01] SKIP BUY: closed 4926.78 < lower BB 4928.35 but EMA50 falling (slope=$-6.77)
+[2026-03-18 12:04:01] SKIP BUY: closed 4922.98 < lower BB 4928.56 but EMA50 falling (slope=$-6.86)
+[2026-03-18 12:05:01] WAIT: close=4929.61 | offBB=[4928.58, 4952.15] | mid=4932.23 | ema_slope=$-6.70 | to_lower=$1.03 to_upper=$22.54
+[2026-03-18 12:06:01] SKIP BUY: closed 4927.43 < lower BB 4928.44 but EMA50 falling (slope=$-6.69)
+[2026-03-18 12:07:01] SKIP BUY: closed 4923.29 < lower BB 4928.32 but EMA50 falling (slope=$-6.82)
+[2026-03-18 12:08:01] SKIP BUY: closed 4917.43 < lower BB 4928.12 but EMA50 falling (slope=$-6.89)
+[2026-03-18 12:09:01] SKIP BUY: closed 4916.09 < lower BB 4927.01 but EMA50 falling (slope=$-7.16)
+[2026-03-18 12:10:01] SKIP BUY: closed 4913.38 < lower BB 4927.02 but EMA50 falling (slope=$-7.49)
+[2026-03-18 12:11:01] SKIP BUY: closed 4911.92 < lower BB 4926.35 but EMA50 falling (slope=$-7.59)
+[2026-03-18 12:12:01] SKIP BUY: closed 4916.69 < lower BB 4924.27 but EMA50 falling (slope=$-7.69)
+[2026-03-18 12:13:02] SKIP BUY: closed 4910.96 < lower BB 4923.65 but EMA50 falling (slope=$-7.86)
+[2026-03-18 12:14:02] SKIP BUY: closed 4906.62 < lower BB 4922.15 but EMA50 falling (slope=$-8.46)
+[2026-03-18 12:15:02] SKIP BUY: closed 4907.80 < lower BB 4922.02 but EMA50 falling (slope=$-8.89)
+[2026-03-18 12:16:02] SKIP BUY: closed 4907.08 < lower BB 4921.87 but EMA50 falling (slope=$-9.18)
+[2026-03-18 12:17:02] SKIP BUY: closed 4902.44 < lower BB 4920.81 but EMA50 falling (slope=$-9.41)
+[2026-03-18 12:18:02] SKIP BUY: closed 4902.00 < lower BB 4918.44 but EMA50 falling (slope=$-9.59)
+[2026-03-18 12:19:02] SKIP BUY: closed 4898.81 < lower BB 4916.18 but EMA50 falling (slope=$-9.79)
+[2026-03-18 12:20:02] SKIP BUY: closed 4904.98 < lower BB 4913.94 but EMA50 falling (slope=$-9.67)
+[2026-03-18 12:21:02] SKIP BUY: closed 4903.23 < lower BB 4911.43 but EMA50 falling (slope=$-9.82)
+[2026-03-18 12:22:02] SKIP BUY: closed 4899.45 < lower BB 4910.74 but EMA50 falling (slope=$-9.89)
+[2026-03-18 12:23:02] SKIP BUY: closed 4901.63 < lower BB 4909.25 but EMA50 falling (slope=$-9.70)
+[2026-03-18 12:24:02] SKIP BUY: closed 4904.12 < lower BB 4906.48 but EMA50 falling (slope=$-9.46)
+[2026-03-18 12:25:04] SKIP BUY: closed 4899.02 < lower BB 4904.50 but EMA50 falling (slope=$-9.40)
+[2026-03-18 12:26:04] SKIP BUY: closed 4901.50 < lower BB 4902.77 but EMA50 falling (slope=$-9.07)
+[2026-03-18 12:27:04] SKIP BUY: closed 4895.54 < lower BB 4900.60 but EMA50 falling (slope=$-8.97)
+[2026-03-18 12:30:04] WAIT: close=4900.94 | offBB=[4895.43, 4934.29] | mid=4903.72 | ema_slope=$-8.20 | to_lower=$5.51 to_upper=$33.35
+[2026-03-18 12:31:04] SKIP BUY: closed 4892.24 < lower BB 4894.66 but EMA50 falling (slope=$-8.16)
+[2026-03-18 12:33:04] SKIP BUY: closed 4889.00 < lower BB 4892.37 but EMA50 falling (slope=$-8.44)
+[2026-03-18 12:34:04] SKIP BUY: closed 4887.16 < lower BB 4892.04 but EMA50 falling (slope=$-8.57)
+[2026-03-18 12:35:04] SKIP BUY: closed 4887.49 < lower BB 4892.31 but EMA50 falling (slope=$-8.78)
+[2026-03-18 12:36:04] SKIP BUY: closed 4887.52 < lower BB 4893.30 but EMA50 falling (slope=$-8.75)
+[2026-03-18 12:37:04] SKIP BUY: closed 4887.00 < lower BB 4893.07 but EMA50 falling (slope=$-8.94)
+[2026-03-18 12:38:04] SKIP BUY: closed 4881.52 < lower BB 4893.17 but EMA50 falling (slope=$-9.28)
+[2026-03-18 12:39:04] SKIP BUY: closed 4882.99 < lower BB 4893.22 but EMA50 falling (slope=$-9.62)
+[2026-03-18 12:40:04] SKIP BUY: closed 4883.56 < lower BB 4893.36 but EMA50 falling (slope=$-9.58)
+[2026-03-18 12:41:04] SKIP BUY: closed 4888.40 < lower BB 4891.93 but EMA50 falling (slope=$-9.40)
+[2026-03-18 12:42:04] SKIP BUY: closed 4887.75 < lower BB 4892.15 but EMA50 falling (slope=$-9.08)
+[2026-03-18 12:43:04] SKIP BUY: closed 4879.50 < lower BB 4890.56 but EMA50 falling (slope=$-9.03)
+[2026-03-18 12:44:04] SKIP BUY: closed 4874.79 < lower BB 4888.38 but EMA50 falling (slope=$-9.17)
+[2026-03-18 12:45:04] SKIP BUY: closed 4878.02 < lower BB 4886.86 but EMA50 falling (slope=$-9.18)
+[2026-03-18 12:46:04] SKIP BUY: closed 4878.12 < lower BB 4885.64 but EMA50 falling (slope=$-9.17)
+[2026-03-18 12:47:04] SKIP BUY: closed 4874.18 < lower BB 4884.22 but EMA50 falling (slope=$-9.10)
+[2026-03-18 12:48:04] SKIP BUY: closed 4874.79 < lower BB 4881.75 but EMA50 falling (slope=$-9.06)
+[2026-03-18 12:49:04] SKIP BUY: closed 4874.22 < lower BB 4879.94 but EMA50 falling (slope=$-9.07)
+[2026-03-18 12:50:04] SKIP BUY: closed 4873.82 < lower BB 4878.83 but EMA50 falling (slope=$-9.29)
+[2026-03-18 12:51:04] SKIP BUY: closed 4872.52 < lower BB 4878.59 but EMA50 falling (slope=$-9.52)
+[2026-03-18 12:55:04] WAIT: close=4886.89 | offBB=[4873.30, 4904.49] | mid=4881.08 | ema_slope=$-6.89 | to_lower=$13.59 to_upper=$17.60
+[2026-03-18 13:00:00] WAIT: close=4881.43 | offBB=[4869.87, 4895.67] | mid=4880.46 | ema_slope=$-4.17 | to_lower=$11.56 to_upper=$14.24
+[2026-03-18 13:01:00] SKIP BUY: closed 4860.82 < lower BB 4868.92 but EMA50 falling (slope=$-4.84)
+[2026-03-18 13:02:00] SKIP BUY: closed 4857.44 < lower BB 4869.55 but EMA50 falling (slope=$-5.74)
+[2026-03-18 13:03:00] SKIP BUY: closed 4861.95 < lower BB 4869.77 but EMA50 falling (slope=$-6.57)
+[2026-03-18 13:04:00] SKIP BUY: closed 4859.73 < lower BB 4869.64 but EMA50 falling (slope=$-7.37)
+[2026-03-18 13:05:00] SKIP BUY: closed 4860.47 < lower BB 4869.68 but EMA50 falling (slope=$-8.01)
+[2026-03-18 13:06:00] SKIP BUY: closed 4863.14 < lower BB 4869.82 but EMA50 falling (slope=$-8.53)
+[2026-03-18 13:07:00] SKIP BUY: closed 4860.68 < lower BB 4869.93 but EMA50 falling (slope=$-8.93)
+[2026-03-18 13:08:00] SKIP BUY: closed 4864.09 < lower BB 4869.81 but EMA50 falling (slope=$-9.24)
+[2026-03-18 13:09:00] SKIP BUY: closed 4863.84 < lower BB 4869.76 but EMA50 falling (slope=$-9.56)
+[2026-03-18 13:10:00] SKIP BUY: closed 4861.59 < lower BB 4869.73 but EMA50 falling (slope=$-9.16)
+[2026-03-18 13:11:00] SKIP BUY: closed 4860.20 < lower BB 4865.85 but EMA50 falling (slope=$-8.69)
+[2026-03-18 13:12:00] SKIP BUY: closed 4852.46 < lower BB 4861.82 but EMA50 falling (slope=$-8.72)
+[2026-03-18 13:13:00] SKIP BUY: closed 4857.72 < lower BB 4859.50 but EMA50 falling (slope=$-8.46)
+[2026-03-18 13:15:00] WAIT: close=4858.50 | offBB=[4855.09, 4895.03] | mid=4865.78 | ema_slope=$-7.90 | to_lower=$3.41 to_upper=$36.53
+[2026-03-18 13:16:00] SKIP BUY: closed 4845.32 < lower BB 4853.71 but EMA50 falling (slope=$-8.19)
+[2026-03-18 13:17:00] SKIP BUY: closed 4844.16 < lower BB 4852.15 but EMA50 falling (slope=$-8.65)
+[2026-03-18 13:18:00] SKIP BUY: closed 4840.99 < lower BB 4851.21 but EMA50 falling (slope=$-9.20)
+[2026-03-18 13:19:00] SKIP BUY: closed 4843.61 < lower BB 4850.31 but EMA50 falling (slope=$-9.55)
+[2026-03-18 13:20:00] WAIT: close=4850.82 | offBB=[4849.18, 4894.76] | mid=4856.52 | ema_slope=$-9.54 | to_lower=$1.64 to_upper=$43.94
+[2026-03-18 13:25:00] WAIT: close=4857.91 | offBB=[4845.76, 4885.81] | mid=4856.21 | ema_slope=$-7.14 | to_lower=$12.15 to_upper=$27.90
+[2026-03-18 13:30:00] WAIT: close=4861.23 | offBB=[4841.54, 4871.50] | mid=4855.69 | ema_slope=$-3.43 | to_lower=$19.69 to_upper=$10.27
+[2026-03-18 13:35:00] WAIT: close=4857.64 | offBB=[4841.38, 4871.05] | mid=4855.12 | ema_slope=$-3.66 | to_lower=$16.26 to_upper=$13.41
+[2026-03-18 13:40:01] WAIT: close=4867.21 | offBB=[4841.60, 4869.77] | mid=4859.38 | ema_slope=$-2.33 | to_lower=$25.61 to_upper=$2.56
+[2026-03-18 13:41:01] SIGNAL SELL: closed 4872.07 > offset upper BB 4869.33 | mid=4860.23 | ema_slope=$-1.66 | spread=$0.60
+[2026-03-18 13:41:01] ORDER: SELL 0.1 lot XAUUSD @ 4873.53 SL=4876.53 (spread: $0.60)
+[2026-03-18 13:41:01]   ORDER OK: ticket=107739567
+[2026-03-18 13:44:01] SIGNAL SELL: closed 4872.17 > offset upper BB 4868.75 | mid=4862.79 | ema_slope=$0.93 | spread=$0.60
+[2026-03-18 13:44:01] ORDER: SELL 0.1 lot XAUUSD @ 4872.24 SL=4875.24 (spread: $0.60)
+[2026-03-18 13:44:01]   ORDER OK: ticket=107740718
+[2026-03-18 13:45:01] WAIT: close=4872.73 | offBB=[4841.57, 4868.67] | mid=4863.53 | ema_slope=$1.33 | to_lower=$31.16 to_upper=$-4.06
+[2026-03-18 13:47:01] SKIP SELL: closed 4873.16 > upper BB 4868.53 but EMA50 rising (slope=$2.16)
+[2026-03-18 13:48:01] SKIP SELL: closed 4878.40 > upper BB 4866.95 but EMA50 rising (slope=$2.70)
+[2026-03-18 13:49:01] SKIP SELL: closed 4870.48 > upper BB 4865.37 but EMA50 rising (slope=$2.73)
+[2026-03-18 13:50:01] SKIP SELL: closed 4871.02 > upper BB 4866.21 but EMA50 rising (slope=$2.58)
+[2026-03-18 13:55:01] WAIT: close=4871.46 | offBB=[4847.51, 4879.55] | mid=4869.20 | ema_slope=$0.67 | to_lower=$23.95 to_upper=$8.09
+[2026-03-18 14:00:02] WAIT: close=4878.27 | offBB=[4849.21, 4883.87] | mid=4872.21 | ema_slope=$1.01 | to_lower=$29.06 to_upper=$5.60
+[2026-03-18 14:04:02] SKIP SELL: closed 4884.51 > upper BB 4882.01 but EMA50 rising (slope=$2.52)
+[2026-03-18 14:05:03] SKIP SELL: closed 4883.77 > upper BB 4881.74 but EMA50 rising (slope=$2.84)
+[2026-03-18 14:06:03] SKIP SELL: closed 4892.25 > upper BB 4881.90 but EMA50 rising (slope=$3.63)
+[2026-03-18 14:07:04] SKIP SELL: closed 4892.46 > upper BB 4881.34 but EMA50 rising (slope=$4.23)
+[2026-03-18 14:08:04] SKIP SELL: closed 4890.66 > upper BB 4880.95 but EMA50 rising (slope=$4.63)
+[2026-03-18 14:09:04] SKIP SELL: closed 4892.31 > upper BB 4881.02 but EMA50 rising (slope=$5.00)
+[2026-03-18 14:10:04] SKIP SELL: closed 4892.06 > upper BB 4881.77 but EMA50 rising (slope=$5.39)
+[2026-03-18 14:11:00] SKIP SELL: closed 4884.96 > upper BB 4882.26 but EMA50 rising (slope=$5.61)
+[2026-03-18 14:13:00] SKIP SELL: closed 4885.51 > upper BB 4880.51 but EMA50 rising (slope=$5.41)
+[2026-03-18 14:15:00] WAIT: close=4880.69 | offBB=[4861.75, 4884.52] | mid=4882.02 | ema_slope=$4.46 | to_lower=$18.94 to_upper=$3.83
+[2026-03-18 14:20:00] WAIT: close=4872.58 | offBB=[4858.15, 4897.81] | mid=4882.53 | ema_slope=$1.04 | to_lower=$14.43 to_upper=$25.23
+[2026-03-18 14:25:00] SKIP BUY: closed 4866.73 < lower BB 4867.46 but EMA50 falling (slope=$-1.81)
+[2026-03-18 14:26:00] SKIP BUY: closed 4862.55 < lower BB 4868.43 but EMA50 falling (slope=$-2.35)
+[2026-03-18 14:27:00] SKIP BUY: closed 4859.92 < lower BB 4870.09 but EMA50 falling (slope=$-2.88)
+[2026-03-18 14:28:00] SKIP BUY: closed 4864.60 < lower BB 4870.51 but EMA50 falling (slope=$-3.12)
+[2026-03-18 14:29:00] SKIP BUY: closed 4863.81 < lower BB 4870.03 but EMA50 falling (slope=$-3.34)
+[2026-03-18 14:30:00] SKIP BUY: closed 4860.60 < lower BB 4869.08 but EMA50 falling (slope=$-3.49)
+[2026-03-18 14:31:00] SKIP BUY: closed 4860.10 < lower BB 4867.25 but EMA50 falling (slope=$-3.63)
+[2026-03-18 14:32:00] SKIP BUY: closed 4857.24 < lower BB 4865.85 but EMA50 falling (slope=$-3.88)
+[2026-03-18 14:33:00] SKIP BUY: closed 4858.91 < lower BB 4864.26 but EMA50 falling (slope=$-4.06)
+[2026-03-18 14:35:00] WAIT: close=4861.55 | offBB=[4860.62, 4898.48] | mid=4866.54 | ema_slope=$-3.87 | to_lower=$0.93 to_upper=$36.93
+[2026-03-18 14:36:00] SKIP BUY: closed 4857.85 < lower BB 4858.67 but EMA50 falling (slope=$-3.79)
+[2026-03-18 14:40:00] WAIT: close=4859.69 | offBB=[4855.35, 4888.92] | mid=4862.42 | ema_slope=$-3.53 | to_lower=$4.34 to_upper=$29.23
+[2026-03-18 14:45:00] WAIT: close=4860.77 | offBB=[4853.35, 4879.73] | mid=4860.94 | ema_slope=$-2.66 | to_lower=$7.42 to_upper=$18.96
+[2026-03-18 14:50:01] WAIT: close=4865.58 | offBB=[4855.25, 4869.60] | mid=4862.13 | ema_slope=$-1.01 | to_lower=$10.33 to_upper=$4.02
+[2026-03-18 14:55:01] WAIT: close=4863.60 | offBB=[4856.52, 4865.37] | mid=4863.10 | ema_slope=$-0.44 | to_lower=$7.08 to_upper=$1.77
+[2026-03-18 14:56:01] SIGNAL SELL: closed 4866.38 > offset upper BB 4866.04 | mid=4863.52 | ema_slope=$-0.40 | spread=$0.63
+[2026-03-18 14:56:01] ORDER: SELL 0.1 lot XAUUSD @ 4866.90 SL=4869.90 (spread: $0.63)
+[2026-03-18 14:56:01]   ORDER OK: ticket=107761817
+[2026-03-18 14:59:01] SIGNAL SELL: closed 4871.80 > offset upper BB 4868.88 | mid=4864.94 | ema_slope=$-0.13 | spread=$0.56
+[2026-03-18 14:59:01] ORDER: SELL 0.1 lot XAUUSD @ 4871.13 SL=4874.13 (spread: $0.56)
+[2026-03-18 14:59:01]   ORDER OK: ticket=107762285
+[2026-03-18 15:05:01] WAIT: close=4868.40 | offBB=[4856.21, 4869.99] | mid=4867.51 | ema_slope=$0.95 | to_lower=$12.19 to_upper=$1.59
+[2026-03-18 15:06:01] SKIP SELL: closed 4871.97 > upper BB 4870.09 but EMA50 rising (slope=$1.09)
+[2026-03-18 15:07:01] SKIP SELL: closed 4875.21 > upper BB 4870.34 but EMA50 rising (slope=$1.27)
+[2026-03-18 15:08:01] SKIP SELL: closed 4876.62 > upper BB 4870.83 but EMA50 rising (slope=$1.41)
+[2026-03-18 15:09:01] SKIP SELL: closed 4877.31 > upper BB 4872.00 but EMA50 rising (slope=$1.66)
+[2026-03-18 15:10:06] SKIP SELL: closed 4877.67 > upper BB 4872.29 but EMA50 rising (slope=$1.70)
+[2026-03-18 15:13:01] SKIP SELL: closed 4874.32 > upper BB 4874.10 but EMA50 rising (slope=$2.06)
+[2026-03-18 15:15:02] SKIP SELL: closed 4875.08 > upper BB 4873.65 but EMA50 rising (slope=$2.21)
+[2026-03-18 15:16:02] SKIP SELL: closed 4876.37 > upper BB 4874.22 but EMA50 rising (slope=$2.17)
+[2026-03-18 15:18:02] SKIP SELL: closed 4879.73 > upper BB 4876.57 but EMA50 rising (slope=$2.02)
+[2026-03-18 15:20:02] WAIT: close=4875.51 | offBB=[4860.22, 4879.16] | mid=4873.81 | ema_slope=$1.91 | to_lower=$15.29 to_upper=$3.65
+[2026-03-18 15:25:02] WAIT: close=4873.98 | offBB=[4864.91, 4879.11] | mid=4874.06 | ema_slope=$0.86 | to_lower=$9.07 to_upper=$5.13
+[2026-03-18 15:30:02] WAIT: close=4871.77 | offBB=[4867.10, 4880.53] | mid=4872.86 | ema_slope=$-0.02 | to_lower=$4.67 to_upper=$8.76
+[2026-03-18 15:35:02] WAIT: close=4873.08 | offBB=[4868.28, 4879.83] | mid=4872.61 | ema_slope=$0.33 | to_lower=$4.80 to_upper=$6.75
+[2026-03-18 15:40:02] WAIT: close=4873.04 | offBB=[4867.19, 4878.52] | mid=4871.89 | ema_slope=$0.64 | to_lower=$5.85 to_upper=$5.48
+[2026-03-18 15:42:02] SIGNAL BUY: closed 4866.71 < offset lower BB 4867.10 | mid=4871.78 | ema_slope=$0.36 | spread=$0.63
+[2026-03-18 15:42:02] ORDER: BUY 0.1 lot XAUUSD @ 4868.64 SL=4865.64 (spread: $0.63)
+[2026-03-18 15:42:03]   ORDER OK: ticket=107769460
+[2026-03-18 15:45:03] SIGNAL BUY: closed 4864.32 < offset lower BB 4867.09 | mid=4871.11 | ema_slope=$-0.46 | spread=$0.63
+[2026-03-18 15:45:03] ORDER: BUY 0.1 lot XAUUSD @ 4864.62 SL=4861.62 (spread: $0.63)
+[2026-03-18 15:45:03]   ORDER OK: ticket=107769792
+[2026-03-18 15:48:03] SKIP BUY: closed 4862.42 < lower BB 4868.17 but EMA50 falling (slope=$-1.61)
+[2026-03-18 15:49:03] SKIP BUY: closed 4862.84 < lower BB 4868.23 but EMA50 falling (slope=$-1.95)
+[2026-03-18 15:50:03] SKIP BUY: closed 4862.82 < lower BB 4868.44 but EMA50 falling (slope=$-2.21)
+[2026-03-18 15:51:03] SKIP BUY: closed 4863.14 < lower BB 4868.47 but EMA50 falling (slope=$-2.26)
+[2026-03-18 15:52:03] SKIP BUY: closed 4863.24 < lower BB 4867.82 but EMA50 falling (slope=$-2.33)
+[2026-03-18 15:53:03] SKIP BUY: closed 4865.38 < lower BB 4867.47 but EMA50 falling (slope=$-2.35)
+[2026-03-18 15:54:03] SKIP BUY: closed 4863.08 < lower BB 4867.08 but EMA50 falling (slope=$-2.31)
+[2026-03-18 15:55:03] SKIP BUY: closed 4864.69 < lower BB 4865.70 but EMA50 falling (slope=$-2.20)
+[2026-03-18 16:07:30] Connected to MT5
+[2026-03-18 16:07:30]   Account: 1521202534
+[2026-03-18 16:07:30]   Server:  FTMO-Demo2
+[2026-03-18 16:07:30]   Balance: 9137.77 USD
+[2026-03-18 16:07:30]   Mode: Demo
+[2026-03-18 16:07:30] Symbol: XAUUSD
+[2026-03-18 16:07:30]   Lot size: 0.1
+[2026-03-18 16:07:30]   Dry run: False
+[2026-03-18 16:07:30]   Buy only: True
+[2026-03-18 16:07:30] 
+[2026-03-18 16:07:30] BB OFFSET SCALPER
+[2026-03-18 16:07:30]   BB(20, 2) offset +10
+[2026-03-18 16:07:30]   SL: $6.0
+[2026-03-18 16:07:30]   Max hold: 60 bars
+[2026-03-18 16:07:30]   Cooldown: 3 bars
+[2026-03-18 16:07:30]   Polling every 5s
+[2026-03-18 16:11:00] WAIT: close=4871.23 | offBB=[4860.44, 4867.75] | mid=4865.77 | ema_slope=$0.44 | to_lower=$10.79 to_upper=$-3.48
+[2026-03-18 16:16:00] WAIT: close=4875.65 | offBB=[4859.98, 4867.95] | mid=4868.68 | ema_slope=$1.94 | to_lower=$15.67 to_upper=$-7.70
+[2026-03-18 16:21:01] WAIT: close=4876.06 | offBB=[4859.78, 4871.75] | mid=4871.89 | ema_slope=$2.61 | to_lower=$16.28 to_upper=$-4.31
+[2026-03-18 16:26:01] WAIT: close=4877.86 | offBB=[4858.16, 4879.19] | mid=4874.80 | ema_slope=$2.20 | to_lower=$19.70 to_upper=$1.33
+[2026-03-18 16:31:01] WAIT: close=4882.07 | offBB=[4862.01, 4881.77] | mid=4877.64 | ema_slope=$2.75 | to_lower=$20.06 to_upper=$-0.30
+[2026-03-18 16:36:01] WAIT: close=4873.33 | offBB=[4868.17, 4881.43] | mid=4878.32 | ema_slope=$2.34 | to_lower=$5.16 to_upper=$8.10
+[2026-03-18 16:41:01] WAIT: close=4876.88 | offBB=[4872.62, 4882.65] | mid=4878.65 | ema_slope=$1.19 | to_lower=$4.26 to_upper=$5.77
+[2026-03-18 16:46:01] WAIT: close=4884.01 | offBB=[4873.25, 4883.40] | mid=4879.68 | ema_slope=$1.77 | to_lower=$10.76 to_upper=$-0.61
+[2026-03-18 16:51:01] WAIT: close=4881.53 | offBB=[4873.84, 4883.46] | mid=4879.86 | ema_slope=$2.07 | to_lower=$7.69 to_upper=$1.93
+[2026-03-18 16:56:01] WAIT: close=4888.94 | offBB=[4874.46, 4884.90] | mid=4881.65 | ema_slope=$2.37 | to_lower=$14.48 to_upper=$-4.04
+[2026-03-18 17:01:02] WAIT: close=4886.43 | offBB=[4874.46, 4885.26] | mid=4884.28 | ema_slope=$3.11 | to_lower=$11.97 to_upper=$-1.17
+[2026-03-18 17:06:02] WAIT: close=4887.65 | offBB=[4874.67, 4888.62] | mid=4885.94 | ema_slope=$2.70 | to_lower=$12.98 to_upper=$0.97
+[2026-03-18 17:11:02] WAIT: close=4885.21 | offBB=[4877.57, 4890.99] | mid=4887.30 | ema_slope=$2.15 | to_lower=$7.64 to_upper=$5.78
+[2026-03-18 17:16:02] WAIT: close=4885.42 | offBB=[4879.80, 4892.08] | mid=4887.17 | ema_slope=$1.20 | to_lower=$5.62 to_upper=$6.66
+[2026-03-18 17:21:02] WAIT: close=4887.88 | offBB=[4883.42, 4891.17] | mid=4887.13 | ema_slope=$1.28 | to_lower=$4.46 to_upper=$3.29
+[2026-03-18 17:26:02] WAIT: close=4895.27 | offBB=[4883.74, 4890.59] | mid=4888.32 | ema_slope=$2.28 | to_lower=$11.53 to_upper=$-4.68
+[2026-03-18 17:31:02] WAIT: close=4889.73 | offBB=[4883.92, 4890.34] | mid=4889.56 | ema_slope=$2.56 | to_lower=$5.81 to_upper=$0.61
+[2026-03-18 17:36:03] WAIT: close=4898.26 | offBB=[4881.77, 4894.87] | mid=4891.37 | ema_slope=$1.92 | to_lower=$16.49 to_upper=$-3.39
+[2026-03-18 17:41:03] WAIT: close=4897.38 | offBB=[4882.31, 4896.81] | mid=4893.71 | ema_slope=$2.77 | to_lower=$15.07 to_upper=$-0.57
+[2026-03-18 17:46:03] WAIT: close=4894.67 | offBB=[4884.80, 4897.94] | mid=4893.99 | ema_slope=$2.16 | to_lower=$9.87 to_upper=$3.27
+[2026-03-18 17:51:03] WAIT: close=4889.67 | offBB=[4886.92, 4900.51] | mid=4893.91 | ema_slope=$0.80 | to_lower=$2.75 to_upper=$10.84
+[2026-03-18 17:56:03] WAIT: close=4890.91 | offBB=[4887.79, 4900.18] | mid=4893.50 | ema_slope=$0.10 | to_lower=$3.12 to_upper=$9.27
+[2026-03-18 18:01:03] WAIT: close=4896.30 | offBB=[4887.58, 4900.25] | mid=4892.25 | ema_slope=$0.24 | to_lower=$8.72 to_upper=$3.95
+[2026-03-18 18:04:03] SKIP BUY: closed 4884.24 < lower BB 4888.25 but penetration only $4.01 (need $5.0)
+[2026-03-18 18:06:03] SIGNAL BUY: closed 4881.55 < offset lower BB 4887.71 | penetration=$6.16 | mid=4890.55 | ema_slope=$-0.50 | spread=$0.63
+[2026-03-18 18:06:03] ORDER: BUY 0.1 lot XAUUSD @ 4883.19 SL=4877.19 (spread: $0.63)
+[2026-03-18 18:06:03]   ORDER OK: ticket=107790195
+[2026-03-18 18:12:54] EXIT BUY: price 4888.50 >= middle BB 4887.81 | PnL=$53.10 | 6 bars
+[2026-03-18 18:12:54]   CLOSE OK: ticket=107790195
+[2026-03-18 18:16:04] SKIP BUY: closed 4879.46 < lower BB 4884.10 but EMA50 falling (slope=$-1.61)
+[2026-03-18 18:21:04] WAIT: close=4884.87 | offBB=[4879.41, 4897.20] | mid=4885.13 | ema_slope=$-1.01 | to_lower=$5.46 to_upper=$12.33
+[2026-03-18 18:26:04] WAIT: close=4880.24 | offBB=[4877.75, 4896.20] | mid=4883.92 | ema_slope=$-1.47 | to_lower=$2.49 to_upper=$15.96
+[2026-03-18 18:30:59] WAIT: close=4886.53 | offBB=[4878.77, 4891.49] | mid=4884.36 | ema_slope=$-1.20 | to_lower=$7.76 to_upper=$4.96
+[2026-03-18 18:32:59] SKIP BUY: closed 4878.73 < lower BB 4879.18 but EMA50 falling (slope=$-1.37)
+[2026-03-18 18:33:59] SKIP BUY: closed 4874.06 < lower BB 4879.03 but EMA50 falling (slope=$-1.58)
+[2026-03-18 18:34:59] SKIP BUY: closed 4876.75 < lower BB 4878.87 but EMA50 falling (slope=$-1.65)
+[2026-03-18 18:35:59] WAIT: close=4879.37 | offBB=[4878.64, 4889.21] | mid=4882.48 | ema_slope=$-1.77 | to_lower=$0.73 to_upper=$9.84
+[2026-03-18 18:38:59] SKIP BUY: closed 4877.58 < lower BB 4878.89 but EMA50 falling (slope=$-1.97)
+[2026-03-18 18:39:59] SKIP BUY: closed 4875.88 < lower BB 4878.97 but EMA50 falling (slope=$-2.31)
+[2026-03-18 18:41:00] SKIP BUY: closed 4878.17 < lower BB 4879.30 but EMA50 falling (slope=$-2.34)
+[2026-03-18 18:42:02] Connected to MT5
+[2026-03-18 18:42:02]   Account: 1521202534
+[2026-03-18 18:42:02]   Server:  FTMO-Demo2
+[2026-03-18 18:42:02]   Balance: 9190.19 USD
+[2026-03-18 18:42:02]   Mode: Demo
+[2026-03-18 18:42:02] Symbol: XAUUSD
+[2026-03-18 18:42:02]   Lot size: 0.1
+[2026-03-18 18:42:02]   Dry run: False
+[2026-03-18 18:42:02]   Buy only: True
+[2026-03-18 18:42:02] 
+[2026-03-18 18:42:02] BB OFFSET SCALPER
+[2026-03-18 18:42:02]   BB(20, 2) offset +10
+[2026-03-18 18:42:02]   SL: $6.0
+[2026-03-18 18:42:02]   Max hold: 60 bars
+[2026-03-18 18:42:02]   Cooldown: 3 bars
+[2026-03-18 18:42:02]   Polling every 5s
+[2026-03-18 18:42:02] SKIP BUY: closed 4878.14 < lower BB 4879.04 but penetration only $0.90 (need $3.0)
+[2026-03-18 18:46:02] SKIP BUY: closed 4874.78 < lower BB 4875.89 but penetration only $1.11 (need $3.0)
+[2026-03-18 18:47:02] SKIP BUY: closed 4873.04 < lower BB 4875.89 but penetration only $2.85 (need $3.0)
+[2026-03-18 18:48:02] SKIP BUY: closed 4873.49 < lower BB 4875.80 but penetration only $2.31 (need $3.0)
+[2026-03-18 18:49:02] SIGNAL BUY: closed 4871.42 < offset lower BB 4875.24 | penetration=$3.82 | mid=4878.41 | ema_slope=$-2.39 | spread=$0.57
+[2026-03-18 18:49:02] ORDER: BUY 0.1 lot XAUUSD @ 4871.55 SL=4865.55 (spread: $0.57)
+[2026-03-18 18:49:02]   ORDER OK: ticket=107799340
+[2026-03-18 18:57:02] SKIP BUY: closed 4861.99 < lower BB 4871.91 but EMA50 falling (slope=$-4.94)
+[2026-03-18 18:58:02] SKIP BUY: closed 4860.70 < lower BB 4871.18 but EMA50 falling (slope=$-5.17)
+[2026-03-18 18:59:02] SKIP BUY: closed 4858.39 < lower BB 4870.22 but EMA50 falling (slope=$-5.37)
+[2026-03-18 19:00:02] SKIP BUY: closed 4852.76 < lower BB 4868.97 but EMA50 falling (slope=$-5.67)
+[2026-03-18 19:01:02] SKIP BUY: closed 4849.89 < lower BB 4867.52 but EMA50 falling (slope=$-6.22)
+[2026-03-18 19:02:02] SKIP BUY: closed 4850.99 < lower BB 4866.69 but EMA50 falling (slope=$-6.50)
+[2026-03-18 19:03:02] SKIP BUY: closed 4850.67 < lower BB 4864.75 but EMA50 falling (slope=$-6.79)
+[2026-03-18 19:04:02] SKIP BUY: closed 4850.13 < lower BB 4863.28 but EMA50 falling (slope=$-7.08)
+[2026-03-18 19:05:02] SKIP BUY: closed 4856.62 < lower BB 4861.79 but EMA50 falling (slope=$-7.06)
+[2026-03-18 19:06:02] SKIP BUY: closed 4854.30 < lower BB 4860.33 but EMA50 falling (slope=$-7.09)
+[2026-03-18 19:07:02] SKIP BUY: closed 4857.64 < lower BB 4859.40 but EMA50 falling (slope=$-6.93)
+[2026-03-18 19:08:02] SKIP BUY: closed 4854.79 < lower BB 4858.04 but EMA50 falling (slope=$-6.80)
+[2026-03-18 19:09:02] SKIP BUY: closed 4854.86 < lower BB 4856.26 but EMA50 falling (slope=$-6.45)
+[2026-03-18 19:11:03] WAIT: close=4851.88 | offBB=[4850.37, 4884.99] | mid=4857.45 | ema_slope=$-5.64 | to_lower=$1.51 to_upper=$33.11
+[2026-03-18 19:16:03] WAIT: close=4863.27 | offBB=[4845.41, 4877.08] | mid=4855.90 | ema_slope=$-3.69 | to_lower=$17.86 to_upper=$13.81
+[2026-03-18 19:21:03] WAIT: close=4859.98 | offBB=[4845.90, 4869.00] | mid=4856.98 | ema_slope=$-1.93 | to_lower=$14.08 to_upper=$9.02
+[2026-03-18 19:24:03] SKIP BUY: closed 4846.06 < lower BB 4847.43 but penetration only $1.37 (need $3.0)
+[2026-03-18 19:25:03] SKIP BUY: closed 4846.92 < lower BB 4847.89 but penetration only $0.97 (need $3.0)
+[2026-03-18 19:26:03] SKIP BUY: closed 4847.50 < lower BB 4847.89 but penetration only $0.39 (need $3.0)
+[2026-03-18 19:27:03] SKIP BUY: closed 4847.45 < lower BB 4848.01 but penetration only $0.56 (need $3.0)
+[2026-03-18 19:28:03] SKIP BUY: closed 4846.25 < lower BB 4848.01 but EMA50 falling (slope=$-4.31)
+[2026-03-18 19:31:03] SKIP BUY: closed 4848.33 < lower BB 4848.96 but EMA50 falling (slope=$-4.97)
+[2026-03-18 19:36:03] WAIT: close=4856.80 | offBB=[4846.11, 4866.49] | mid=4853.16 | ema_slope=$-3.03 | to_lower=$10.69 to_upper=$9.69
+[2026-03-19 11:20:44] Connected to MT5
+[2026-03-19 11:20:44]   Account: 1512817230
+[2026-03-19 11:20:44]   Server:  FTMO-Demo
+[2026-03-19 11:20:44]   Balance: 9759.52 USD
+[2026-03-19 11:20:44]   Mode: Demo
+[2026-03-19 11:20:44] Symbol: XAUUSD
+[2026-03-19 11:20:44]   Lot size: 0.1
+[2026-03-19 11:20:44]   Dry run: False
+[2026-03-19 11:20:44]   Buy only: False
+[2026-03-19 11:20:44] 
+[2026-03-19 11:20:44] BB OFFSET SCALPER
+[2026-03-19 11:20:44]   BB(20, 2) offset +10
+[2026-03-19 11:20:44]   SL: $4.0
+[2026-03-19 11:20:44]   Max hold: 60 bars
+[2026-03-19 11:20:44]   Cooldown: 3 bars
+[2026-03-19 11:20:44]   Polling every 5s
+[2026-03-19 11:24:04] WAIT: close=4691.83 | offBB=[4669.50, 4701.47] | mid=4687.63 | ema_slope=$-0.63 | to_lower=$22.33 to_upper=$9.64
+[2026-03-19 11:29:04] WAIT: close=4680.01 | offBB=[4677.10, 4697.84] | mid=4686.71 | ema_slope=$-0.30 | to_lower=$2.91 to_upper=$17.83
+[2026-03-19 11:34:04] WAIT: close=4687.69 | offBB=[4679.86, 4695.41] | mid=4686.20 | ema_slope=$-0.22 | to_lower=$7.83 to_upper=$7.72
+[2026-03-19 11:36:05] SIGNAL BUY: closed 4674.37 < offset lower BB 4679.67 | penetration=$5.30 | mid=4685.70 | ema_slope=$-0.63 | spread=$0.67
+[2026-03-19 11:36:05] ORDER: BUY 0.1 lot XAUUSD @ 4674.71 SL=4670.81 (spread: $0.67)
+[2026-03-19 11:36:05]   ORDER OK: ticket=405427238
+[2026-03-19 11:42:00] SIGNAL BUY: closed 4670.51 < offset lower BB 4677.79 | penetration=$7.28 | mid=4683.33 | ema_slope=$-2.78 | spread=$0.67
+[2026-03-19 11:42:00] ORDER: BUY 0.1 lot XAUUSD @ 4671.27 SL=4667.27 (spread: $0.67)
+[2026-03-19 11:42:00]   ORDER OK: ticket=405431894
+[2026-03-19 11:44:00] WAIT: close=4661.01 | offBB=[4678.33, 4694.07] | mid=4680.32 | ema_slope=$-4.46 | to_lower=$-17.32 to_upper=$33.06
+[2026-03-19 11:45:00] SKIP BUY: closed 4663.89 < lower BB 4678.08 but EMA50 falling (slope=$-4.70)
+[2026-03-19 11:46:00] SKIP BUY: closed 4663.39 < lower BB 4676.33 but EMA50 falling (slope=$-4.95)
+[2026-03-19 11:47:00] SKIP BUY: closed 4657.07 < lower BB 4674.83 but EMA50 falling (slope=$-5.48)
+[2026-03-19 11:48:00] SKIP BUY: closed 4660.93 < lower BB 4673.94 but EMA50 falling (slope=$-6.11)
+[2026-03-19 11:49:00] SKIP BUY: closed 4667.60 < lower BB 4673.89 but EMA50 falling (slope=$-6.36)
+[2026-03-19 11:50:00] SKIP BUY: closed 4661.00 < lower BB 4673.37 but EMA50 falling (slope=$-6.75)
+[2026-03-19 11:51:00] SKIP BUY: closed 4655.41 < lower BB 4672.49 but EMA50 falling (slope=$-7.08)
+[2026-03-19 11:52:00] SKIP BUY: closed 4656.96 < lower BB 4670.29 but EMA50 falling (slope=$-6.93)
+[2026-03-19 11:53:01] SKIP BUY: closed 4655.90 < lower BB 4665.64 but EMA50 falling (slope=$-6.86)
+[2026-03-19 11:54:01] SKIP BUY: closed 4652.97 < lower BB 4662.33 but EMA50 falling (slope=$-7.02)
+[2026-03-19 11:55:01] SKIP BUY: closed 4652.38 < lower BB 4660.09 but EMA50 falling (slope=$-7.18)
+[2026-03-19 11:56:01] SKIP BUY: closed 4655.80 < lower BB 4658.01 but EMA50 falling (slope=$-6.95)
+[2026-03-19 11:58:58] Connected to MT5
+[2026-03-19 11:58:58]   Account: 1512817230
+[2026-03-19 11:58:58]   Server:  FTMO-Demo
+[2026-03-19 11:58:58]   Balance: 9676.50 USD
+[2026-03-19 11:58:58]   Mode: Demo
+[2026-03-19 11:58:58] Symbol: XAUUSD
+[2026-03-19 11:58:58]   Lot size: 0.1
+[2026-03-19 11:58:58]   Dry run: False
+[2026-03-19 11:58:58]   Buy only: False
+[2026-03-19 11:58:58] 
+[2026-03-19 11:58:58] BB OFFSET SCALPER
+[2026-03-19 11:58:58]   BB(20, 2) offset +10
+[2026-03-19 11:58:58]   SL: $4.0
+[2026-03-19 11:58:58]   Max hold: 60 bars
+[2026-03-19 11:58:58]   Cooldown: 3 bars
+[2026-03-19 11:58:58]   Polling every 5s
+[2026-03-19 12:02:03] SKIP BUY: closed 4642.20 < lower BB 4648.52 but EMA50 falling (slope=$-6.97)
+[2026-03-19 12:03:03] SKIP BUY: closed 4639.75 < lower BB 4647.98 but EMA50 falling (slope=$-7.22)
+[2026-03-19 12:04:03] SKIP BUY: closed 4627.64 < lower BB 4647.25 but EMA50 falling (slope=$-7.90)
+[2026-03-19 12:05:03] SKIP BUY: closed 4630.75 < lower BB 4646.32 but EMA50 falling (slope=$-8.58)
+[2026-03-19 12:06:03] SKIP BUY: closed 4635.24 < lower BB 4645.47 but EMA50 falling (slope=$-9.20)
+[2026-03-19 12:07:03] SKIP BUY: closed 4634.05 < lower BB 4645.27 but EMA50 falling (slope=$-9.74)
+[2026-03-19 12:08:03] SKIP BUY: closed 4633.20 < lower BB 4645.05 but EMA50 falling (slope=$-10.17)
+[2026-03-19 12:09:03] SKIP BUY: closed 4632.71 < lower BB 4645.94 but EMA50 falling (slope=$-10.55)
+[2026-03-19 12:10:03] SKIP BUY: closed 4629.23 < lower BB 4646.95 but EMA50 falling (slope=$-10.98)
+[2026-03-19 12:11:03] SKIP BUY: closed 4621.36 < lower BB 4648.04 but EMA50 falling (slope=$-11.37)
+[2026-03-19 12:12:04] SKIP BUY: closed 4615.51 < lower BB 4645.85 but EMA50 falling (slope=$-11.88)
+[2026-03-19 12:13:04] SKIP BUY: closed 4621.35 < lower BB 4642.54 but EMA50 falling (slope=$-11.66)
+[2026-03-19 12:14:04] SKIP BUY: closed 4618.37 < lower BB 4636.07 but EMA50 falling (slope=$-11.68)
+[2026-03-19 12:15:04] SKIP BUY: closed 4619.17 < lower BB 4632.18 but EMA50 falling (slope=$-11.86)
+[2026-03-19 12:16:04] SKIP BUY: closed 4613.90 < lower BB 4630.02 but EMA50 falling (slope=$-12.18)
+[2026-03-19 12:17:04] SKIP BUY: closed 4625.59 < lower BB 4627.72 but EMA50 falling (slope=$-12.00)
+[2026-03-19 12:19:04] SKIP BUY: closed 4620.07 < lower BB 4624.72 but EMA50 falling (slope=$-11.67)
+[2026-03-19 12:20:04] SKIP BUY: closed 4616.36 < lower BB 4622.81 but EMA50 falling (slope=$-11.41)
+[2026-03-19 12:21:04] SKIP BUY: closed 4617.50 < lower BB 4619.22 but EMA50 falling (slope=$-10.88)
+[2026-03-19 12:22:04] SKIP BUY: closed 4611.95 < lower BB 4614.95 but EMA50 falling (slope=$-10.82)
+[2026-03-19 12:25:04] SKIP BUY: closed 4605.29 < lower BB 4607.98 but EMA50 falling (slope=$-10.42)
+[2026-03-19 12:26:04] SKIP BUY: closed 4602.94 < lower BB 4605.69 but EMA50 falling (slope=$-10.90)
+[2026-03-19 12:27:04] WAIT: close=4607.11 | offBB=[4606.36, 4659.08] | mid=4618.13 | ema_slope=$-11.24 | to_lower=$0.75 to_upper=$51.97
+[2026-03-19 12:28:04] SKIP BUY: closed 4603.64 < lower BB 4607.34 but EMA50 falling (slope=$-11.44)
+[2026-03-19 12:29:04] SKIP BUY: closed 4605.12 < lower BB 4607.74 but EMA50 falling (slope=$-11.43)
+[2026-03-19 12:30:04] SKIP BUY: closed 4606.76 < lower BB 4608.07 but EMA50 falling (slope=$-11.40)
+[2026-03-19 12:31:04] SKIP BUY: closed 4606.73 < lower BB 4609.23 but EMA50 falling (slope=$-11.16)
+[2026-03-19 12:32:04] WAIT: close=4611.63 | offBB=[4608.42, 4640.61] | mid=4613.22 | ema_slope=$-10.77 | to_lower=$3.21 to_upper=$28.98
+[2026-03-19 12:34:04] SKIP BUY: closed 4600.16 < lower BB 4606.47 but EMA50 falling (slope=$-10.01)
+[2026-03-19 12:35:04] SKIP BUY: closed 4603.67 < lower BB 4603.99 but EMA50 falling (slope=$-9.59)
+[2026-03-19 12:37:04] WAIT: close=4610.09 | offBB=[4601.15, 4635.11] | mid=4610.15 | ema_slope=$-8.57 | to_lower=$8.94 to_upper=$25.02
+[2026-03-19 12:42:04] WAIT: close=4599.02 | offBB=[4598.80, 4627.65] | mid=4606.53 | ema_slope=$-8.00 | to_lower=$0.22 to_upper=$28.63
+[2026-03-19 12:43:04] SKIP BUY: closed 4591.76 < lower BB 4598.96 but EMA50 falling (slope=$-8.01)
+[2026-03-19 12:43:59] SKIP BUY: closed 4575.68 < lower BB 4597.20 but EMA50 falling (slope=$-8.80)
+[2026-03-19 12:44:59] SKIP BUY: closed 4563.20 < lower BB 4596.38 but EMA50 falling (slope=$-10.21)
+[2026-03-19 12:45:59] SKIP BUY: closed 4550.77 < lower BB 4596.08 but EMA50 falling (slope=$-12.13)
+[2026-03-19 12:47:04] SKIP BUY: closed 4557.64 < lower BB 4597.01 but EMA50 falling (slope=$-13.70)
+[2026-03-19 12:47:59] SKIP BUY: closed 4536.58 < lower BB 4598.67 but EMA50 falling (slope=$-15.83)
+[2026-03-19 12:48:59] SKIP BUY: closed 4535.19 < lower BB 4599.03 but EMA50 falling (slope=$-17.98)
+[2026-03-19 12:49:59] SKIP BUY: closed 4557.48 < lower BB 4599.16 but EMA50 falling (slope=$-18.98)
+[2026-03-19 12:51:00] SKIP BUY: closed 4561.63 < lower BB 4599.00 but EMA50 falling (slope=$-19.70)
+[2026-03-19 12:52:00] SKIP BUY: closed 4563.34 < lower BB 4597.92 but EMA50 falling (slope=$-20.04)
+[2026-03-19 12:53:00] SKIP BUY: closed 4561.33 < lower BB 4595.12 but EMA50 falling (slope=$-19.82)
+[2026-03-19 12:54:00] SKIP BUY: closed 4566.93 < lower BB 4587.17 but EMA50 falling (slope=$-18.89)
+[2026-03-19 12:55:00] SKIP BUY: closed 4573.30 < lower BB 4577.11 but EMA50 falling (slope=$-17.27)
+[2026-03-19 12:57:00] WAIT: close=4573.40 | offBB=[4558.64, 4634.34] | mid=4573.25 | ema_slope=$-13.77 | to_lower=$14.76 to_upper=$60.94
+[2026-03-19 13:02:00] SKIP BUY: closed 4524.20 < lower BB 4529.17 but EMA50 falling (slope=$-10.13)
+[2026-03-19 13:03:00] SKIP BUY: closed 4505.06 < lower BB 4527.99 but EMA50 falling (slope=$-12.16)
+[2026-03-19 13:07:00] WAIT: close=4548.14 | offBB=[4528.61, 4617.88] | mid=4556.27 | ema_slope=$-14.45 | to_lower=$19.53 to_upper=$69.74
+[2026-03-19 13:11:00] SKIP BUY: closed 4531.02 < lower BB 4533.85 but EMA50 falling (slope=$-14.26)
+[2026-03-19 13:12:00] WAIT: close=4530.75 | offBB=[4528.50, 4597.87] | mid=4554.14 | ema_slope=$-12.70 | to_lower=$2.25 to_upper=$67.12
+[2026-03-19 13:17:00] WAIT: close=4548.27 | offBB=[4515.10, 4597.44] | mid=4546.32 | ema_slope=$-12.69 | to_lower=$33.17 to_upper=$49.17
+[2026-03-19 13:22:00] WAIT: close=4571.77 | offBB=[4511.10, 4597.18] | mid=4546.86 | ema_slope=$-5.03 | to_lower=$60.67 to_upper=$25.41
+[2026-03-19 13:27:00] WAIT: close=4557.65 | offBB=[4506.81, 4585.84] | mid=4552.16 | ema_slope=$-1.05 | to_lower=$50.84 to_upper=$28.19
+[2026-03-19 13:30:00] SIGNAL SELL: closed 4576.15 > offset upper BB 4573.27 | penetration=$2.88 | mid=4555.27 | ema_slope=$-0.42 | spread=$0.62
+[2026-03-19 13:30:00] ORDER: SELL 0.1 lot XAUUSD @ 4571.89 SL=4575.89 (spread: $0.62)
+[2026-03-19 13:30:01]   ORDER OK: ticket=405572052
+[2026-03-19 13:32:01] WAIT: close=4580.43 | offBB=[4513.15, 4580.58] | mid=4559.66 | ema_slope=$0.00 | to_lower=$67.28 to_upper=$0.15
+[2026-03-19 13:37:01] WAIT: close=4561.66 | offBB=[4523.33, 4580.98] | mid=4566.82 | ema_slope=$1.23 | to_lower=$38.33 to_upper=$19.32
+[2026-03-19 13:42:01] WAIT: close=4562.51 | offBB=[4531.61, 4587.71] | mid=4565.81 | ema_slope=$-1.05 | to_lower=$30.90 to_upper=$25.20
+[2026-03-19 13:47:01] WAIT: close=4553.91 | offBB=[4552.39, 4581.25] | mid=4565.50 | ema_slope=$-2.02 | to_lower=$1.52 to_upper=$27.34
+[2026-03-19 13:48:01] SKIP BUY: closed 4542.18 < lower BB 4552.93 but EMA50 falling (slope=$-3.02)
+[2026-03-19 13:49:01] SKIP BUY: closed 4541.26 < lower BB 4553.63 but EMA50 falling (slope=$-3.80)
+[2026-03-19 13:52:01] WAIT: close=4574.63 | offBB=[4550.71, 4580.92] | mid=4561.88 | ema_slope=$-2.23 | to_lower=$23.92 to_upper=$6.29
+[2026-03-19 13:54:01] SIGNAL SELL: closed 4591.70 > offset upper BB 4580.71 | penetration=$10.99 | mid=4563.86 | ema_slope=$-0.16 | spread=$0.60
+[2026-03-19 13:54:01] ORDER: SELL 0.1 lot XAUUSD @ 4591.21 SL=4595.21 (spread: $0.60)
+[2026-03-19 13:54:02]   ORDER OK: ticket=405612865
+[2026-03-19 13:57:02] SKIP SELL: closed 4615.07 > upper BB 4580.86 but EMA50 rising (slope=$5.73)
+[2026-03-19 13:58:02] SKIP SELL: closed 4615.49 > upper BB 4582.92 but EMA50 rising (slope=$8.42)
+[2026-03-19 13:59:02] SKIP SELL: closed 4616.83 > upper BB 4583.83 but EMA50 rising (slope=$10.29)
+[2026-03-19 14:00:02] SKIP SELL: closed 4620.34 > upper BB 4582.12 but EMA50 rising (slope=$11.85)
+[2026-03-19 14:01:02] SKIP SELL: closed 4636.27 > upper BB 4582.28 but EMA50 rising (slope=$13.80)
+[2026-03-19 14:02:02] SKIP SELL: closed 4634.26 > upper BB 4581.03 but EMA50 rising (slope=$15.39)
+[2026-03-19 14:03:02] SKIP SELL: closed 4637.01 > upper BB 4582.99 but EMA50 rising (slope=$16.57)
+[2026-03-19 14:04:02] SKIP SELL: closed 4635.69 > upper BB 4588.25 but EMA50 rising (slope=$17.43)
+[2026-03-19 14:05:02] SKIP SELL: closed 4625.88 > upper BB 4592.40 but EMA50 rising (slope=$17.81)
+[2026-03-19 14:06:02] SKIP SELL: closed 4630.52 > upper BB 4598.04 but EMA50 rising (slope=$17.71)
+[2026-03-19 14:07:02] SKIP SELL: closed 4624.75 > upper BB 4607.34 but EMA50 rising (slope=$17.38)
+[2026-03-19 14:08:02] SKIP SELL: closed 4625.87 > upper BB 4615.07 but EMA50 rising (slope=$17.06)
+[2026-03-19 14:09:02] SKIP SELL: closed 4624.02 > upper BB 4621.86 but EMA50 rising (slope=$16.53)
+[2026-03-19 14:12:02] SKIP SELL: closed 4647.37 > upper BB 4645.27 but EMA50 rising (slope=$14.53)
+[2026-03-19 14:17:02] WAIT: close=4615.42 | offBB=[4539.64, 4665.25] | mid=4627.76 | ema_slope=$11.22 | to_lower=$75.78 to_upper=$49.83
+[2026-03-19 14:22:02] WAIT: close=4604.27 | offBB=[4586.51, 4654.76] | mid=4624.57 | ema_slope=$5.37 | to_lower=$17.76 to_upper=$50.49
+[2026-03-19 14:26:02] SIGNAL BUY: closed 4608.92 < offset lower BB 4610.97 | penetration=$2.05 | mid=4619.95 | ema_slope=$2.63 | spread=$0.59
+[2026-03-19 14:26:02] ORDER: BUY 0.1 lot XAUUSD @ 4608.45 SL=4604.45 (spread: $0.59)
+[2026-03-19 14:26:03]   ORDER OK: ticket=405661612
+[2026-03-19 14:27:03] WAIT: close=4598.89 | offBB=[4611.05, 4644.47] | mid=4618.66 | ema_slope=$1.78 | to_lower=$-12.16 to_upper=$45.58
+[2026-03-19 14:29:03] SIGNAL BUY: closed 4588.92 < offset lower BB 4610.72 | penetration=$21.80 | mid=4615.22 | ema_slope=$-0.12 | spread=$0.64
+[2026-03-19 14:29:03] ORDER: BUY 0.1 lot XAUUSD @ 4592.33 SL=4588.33 (spread: $0.64)
+[2026-03-19 14:29:03]   ORDER OK: ticket=405666181
+[2026-03-19 14:32:03] SKIP BUY: closed 4593.72 < lower BB 4603.80 but EMA50 falling (slope=$-2.32)
+[2026-03-19 14:33:03] SKIP BUY: closed 4597.47 < lower BB 4602.17 but EMA50 falling (slope=$-2.60)
+[2026-03-19 14:34:03] SKIP BUY: closed 4594.59 < lower BB 4600.42 but EMA50 falling (slope=$-3.18)
+[2026-03-19 14:37:03] WAIT: close=4617.23 | offBB=[4595.05, 4642.28] | mid=4603.44 | ema_slope=$-1.42 | to_lower=$22.18 to_upper=$25.05
+[2026-03-19 14:42:03] WAIT: close=4616.74 | offBB=[4579.89, 4636.70] | mid=4604.51 | ema_slope=$3.53 | to_lower=$36.85 to_upper=$19.96
+[2026-03-19 14:47:03] WAIT: close=4607.12 | offBB=[4582.39, 4624.50] | mid=4605.19 | ema_slope=$2.88 | to_lower=$24.73 to_upper=$17.38
+[2026-03-19 14:52:03] WAIT: close=4626.93 | offBB=[4581.73, 4627.29] | mid=4611.64 | ema_slope=$2.41 | to_lower=$45.20 to_upper=$0.36
+[2026-03-19 14:57:04] WAIT: close=4614.07 | offBB=[4582.24, 4628.14] | mid=4615.52 | ema_slope=$4.18 | to_lower=$31.83 to_upper=$14.07
+[2026-03-19 15:02:04] WAIT: close=4597.06 | offBB=[4596.71, 4626.58] | mid=4612.24 | ema_slope=$0.44 | to_lower=$0.35 to_upper=$29.52
+[2026-03-19 15:06:04] SIGNAL SELL: closed 4630.05 > offset upper BB 4628.17 | penetration=$1.88 | mid=4612.84 | ema_slope=$-0.48 | spread=$0.67
+[2026-03-19 15:06:04] ORDER: SELL 0.1 lot XAUUSD @ 4632.50 SL=4636.50 (spread: $0.67)
+[2026-03-19 15:06:04]   ORDER FAILED: OrderSendResult(retcode=10017, deal=0, order=0, volume=0.0, price=0.0, bid=0.0, ask=0.0, comment='Trade disabled', request_id=3319444424, retcode_external=0, request=TradeRequest(action=1, magic=314272, order=0, symbol='XAUUSD', volume=0.1, price=4632.5, stoplimit=0.0, sl=4636.5, tp=0.0, deviation=0, type=1, type_filling=1, type_time=0, expiration=0, comment='BB offset scalp', position=0, position_by=0))
+[2026-03-19 15:07:04] SIGNAL SELL: closed 4632.77 > offset upper BB 4628.00 | penetration=$4.77 | mid=4614.12 | ema_slope=$0.47 | spread=$0.67
+[2026-03-19 15:07:04] ORDER: SELL 0.1 lot XAUUSD @ 4632.55 SL=4636.55 (spread: $0.67)
+[2026-03-19 15:07:04]   ORDER FAILED: OrderSendResult(retcode=10017, deal=0, order=0, volume=0.0, price=0.0, bid=0.0, ask=0.0, comment='Trade disabled', request_id=3319444425, retcode_external=0, request=TradeRequest(action=1, magic=314272, order=0, symbol='XAUUSD', volume=0.1, price=4632.55, stoplimit=0.0, sl=4636.55, tp=0.0, deviation=0, type=1, type_filling=1, type_time=0, expiration=0, comment='BB offset scalp', position=0, position_by=0))
+[2026-03-19 15:11:59] WAIT: close=4612.84 | offBB=[4595.35, 4629.13] | mid=4614.51 | ema_slope=$3.02 | to_lower=$17.49 to_upper=$16.29
+[2026-03-19 15:16:59] WAIT: close=4613.42 | offBB=[4593.11, 4635.13] | mid=4614.07 | ema_slope=$2.11 | to_lower=$20.31 to_upper=$21.71

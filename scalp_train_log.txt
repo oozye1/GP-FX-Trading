@@ -1,0 +1,69 @@
+C:\Users\oozye\AppData\Roaming\Python\Python314\site-packages\deap\gp.py:257: RuntimeWarning: Ephemeral rand function cannot be pickled because its generating function is a lambda function. Use functools.partial instead.
+  warnings.warn("Ephemeral {name} function cannot be "
+GP-FX SCALPING Model Training
+Pop=500, Gen=30, Depth=4, Nodes=20
+DeadBand=0.02, MinTrades=100, MaxHold=36 bars
+
+Loading data...
+Train: 157248 | Val: 53280 | Test: 105408
+
+Benchmark: 93.7ms/eval | ETA: 22 min
+
+Gen 01/30 | best=0.1198 | avg=912000.32 | 50.2s (ETA 2894s)
+Gen 02/30 | best=0.1098 | avg=860000.41 | 53.4s (ETA 2145s)
+Gen 03/30 | best=0.1098 | avg=814000.42 | 53.9s (ETA 1864s)
+Gen 04/30 | best=0.1098 | avg=736000.56 | 57.3s (ETA 1719s)
+Gen 05/30 | best=0.1098 | avg=624000.61 | 51.7s (ETA 1581s)
+Gen 06/30 | best=0.0998 | avg=526000.58 | 55.3s (ETA 1486s)
+Gen 07/30 | best=0.0803 | avg=580000.28 | 60.3s (ETA 1419s)
+Gen 08/30 | best=0.0803 | avg=540000.22 | 55.5s (ETA 1340s)
+Gen 09/30 | best=0.0803 | avg=500000.36 | 55.7s (ETA 1267s)
+Gen 10/30 | best=0.0798 | avg=552000.31 | 59.8s (ETA 1205s)
+Gen 11/30 | best=0.0775 | avg=512000.30 | 55.7s (ETA 1137s)
+Gen 12/30 | best=0.0775 | avg=500000.24 | 54.8s (ETA 1070s)
+Gen 13/30 | best=0.0775 | avg=488000.19 | 61.7s (ETA 1013s)
+Gen 14/30 | best=0.0775 | avg=542000.11 | 55.9s (ETA 950s)
+Gen 15/30 | best=0.0775 | avg=552000.18 | 50.0s (ETA 881s)
+Gen 16/30 | best=0.0775 | avg=544000.18 | 47.1s (ETA 812s)
+Gen 17/30 | best=0.0775 | avg=546000.09 | 53.7s (ETA 751s)
+Gen 18/30 | best=0.0775 | avg=570000.14 | 55.4s (ETA 691s)
+Gen 19/30 | best=0.0775 | avg=560000.23 | 55.3s (ETA 632s)
+Gen 20/30 | best=0.0775 | avg=552000.27 | 50.5s (ETA 571s)
+Gen 21/30 | best=0.0775 | avg=544000.12 | 48.4s (ETA 510s)
+Gen 22/30 | best=0.0775 | avg=530000.13 | 45.6s (ETA 450s)
+Gen 23/30 | best=0.0775 | avg=510000.15 | 45.0s (ETA 390s)
+Gen 24/30 | best=0.0775 | avg=510000.11 | 46.2s (ETA 332s)
+Gen 25/30 | best=0.0775 | avg=568000.06 | 46.0s (ETA 275s)
+Gen 26/30 | best=0.0775 | avg=540000.07 | 50.7s (ETA 219s)
+Gen 27/30 | best=0.0775 | avg=580000.05 | 49.4s (ETA 164s)
+Gen 28/30 | best=0.0775 | avg=546000.10 | 49.2s (ETA 109s)
+Gen 29/30 | best=0.0775 | avg=568000.08 | 45.6s (ETA 54s)
+Gen 30/30 | best=0.0775 | avg=566000.06 | 44.8s (ETA 0s)
+
+Validating...
+Best on validation: HoF #3, fitness=0.0469
+
+=== TEST (out-of-sample) ===
+  Return:      -55.39%
+  Sharpe:      -1.776
+  Max DD:      -59.54%
+  Trades:      3529
+  Win Rate:    58.0%
+  Avg Hold:    149 min
+  Avg Win:     10.3 pips
+  Avg Loss:    -19.1 pips
+  Tree Size:   3 nodes
+
+=== TRAIN (in-sample) ===
+  Return:      38.42%
+  Sharpe:      0.729
+  Max DD:      -23.82%
+  Trades:      5359
+  Win Rate:    58.3%
+  Avg Hold:    147 min
+  Avg Win:     12.7 pips
+  Avg Loss:    -15.7 pips
+  Tree Size:   3 nodes
+
+Saved best_scalper.dill
+Expression: gt(GBPUSD_RSI, USDJPY_BBdist)
